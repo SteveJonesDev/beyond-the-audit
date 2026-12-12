@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "ink",    "name": "Ink",    "color": "#1b1f23" },
+        { "slug": "paper",  "name": "Paper",  "color": "#ffffff" },
+        { "slug": "accent", "name": "Accent", "color": "#0b5fcc" },
+        { "slug": "muted",  "name": "Muted",  "color": "#595f66" }
+      ]
+    }
+  }
+}
