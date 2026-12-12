@@ -33,6 +33,7 @@ Note:
 ---
 
 ## What an audit hands you
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 | WCAG | Where | Finding |
 | --- | --- | --- |
@@ -53,6 +54,7 @@ Note:
 ---
 
 ## What we'll cover
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Where WordPress accessibility issues actually come from
 2. A repeatable method for taking any audit item to a verified fix
@@ -65,6 +67,7 @@ Note:
 ---
 
 ## One issue, many causes
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - One audit item can have **many causes**
 - One cause can produce **hundreds of audit items**
@@ -77,6 +80,7 @@ Note:
 ---
 
 ## Where WordPress issues start
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. **Content:** what editors type and upload
 2. **Theme:** templates, `theme.json`, CSS, JS
@@ -91,6 +95,7 @@ Note:
 ---
 
 ## The framework
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ### <span class="r-fit-text">Understand → Trace → Fix → Verify</span>
 
@@ -107,6 +112,7 @@ Note:
 ---
 
 ## <span class="r-fit-text">Act 1: One page</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With a browser extension.
 
@@ -117,6 +123,7 @@ Note:
 ---
 
 ## The tools
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - axe DevTools
 - WAVE
@@ -132,7 +139,7 @@ Note:
 ---
 
 ## Example: two images, same flag
-<!-- .slide: data-step="understand" data-issue="Alt text" -->
+<!-- .slide: data-step="understand" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <div class="example-row">
   <div class="example-image">
@@ -156,7 +163,7 @@ Note:
 ---
 
 ## Trace it: content or template?
-<!-- .slide: data-step="trace" data-issue="Alt text" -->
+<!-- .slide: data-step="trace" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - Inspect the image in DevTools
 - `wp-block-image` → a core block, so it lives in **content**
@@ -170,7 +177,7 @@ Note:
 ---
 
 ## Fix it: what is each image for?
-<!-- .slide: data-step="fix" data-issue="Alt text" -->
+<!-- .slide: data-step="fix" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - **Photo that carries meaning:** describe what it shows
 - **Decorative divider:** empty alt, not missing alt
@@ -185,7 +192,7 @@ Note:
 ---
 
 ## Verify it
-<!-- .slide: data-step="verify" data-issue="Alt text" -->
+<!-- .slide: data-step="verify" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Rerun the extension: the error is gone
 2. Listen with a screen reader: does the alt text say what the image is for?
@@ -197,6 +204,7 @@ Note:
 ---
 
 ## <span class="r-fit-text">Act 2: The whole site</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With a WordPress plugin.
 
@@ -206,7 +214,7 @@ Note:
 ---
 
 ## Reading the sitewide report
-<!-- .slide: data-step="understand" data-issue="Contrast" -->
+<!-- .slide: data-step="understand" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <div class="example-row stacked">
   <div class="example-image">
@@ -228,7 +236,7 @@ Note:
 ---
 
 ## Trace with patterns
-<!-- .slide: data-step="trace" data-issue="Contrast" -->
+<!-- .slide: data-step="trace" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - Same issue on **every page** → template or theme
 - Same issue on **one page** → content
@@ -243,7 +251,7 @@ Note:
 ---
 
 ## Same flag, different cause
-<!-- .slide: data-step="trace" data-issue="Empty link" -->
+<!-- .slide: data-step="trace" data-issue="Empty link" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <div class="example-row stacked">
   <div class="example-image">
@@ -266,6 +274,7 @@ Note:
 ---
 
 ## <span class="r-fit-text">Remember this number: 854</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 One cause: text contrast. 854 failures on 424 pages.
 
@@ -278,7 +287,7 @@ Note:
 ---
 
 ## One-click fixes
-<!-- .slide: data-step="fix" data-issue="Contrast" -->
+<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 Accessibility Checker can fix some common barriers directly:
 
@@ -295,6 +304,7 @@ Note:
 ---
 
 ## <span class="r-fit-text">Act 3: The root</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 Fixed by hand.
 
@@ -304,7 +314,7 @@ Note:
 ---
 
 ## Trace it to the source
-<!-- .slide: data-step="trace" data-issue="Contrast" -->
+<!-- .slide: data-step="trace" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```json
 // Parent theme's theme.json
@@ -323,7 +333,7 @@ Note:
 ---
 
 ## Fix it once, at the source
-<!-- .slide: data-step="fix" data-issue="Contrast" -->
+<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```json
 // Child theme.json: one value changed
@@ -343,7 +353,7 @@ Note:
 ---
 
 ## Verify it
-<!-- .slide: data-step="verify" data-issue="Contrast" -->
+<!-- .slide: data-step="verify" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ### <span class="r-fit-text">One change. 854 issues closed.</span>
 
@@ -358,7 +368,7 @@ Note:
 ---
 
 ## A green scan. A broken keyboard.
-<!-- .slide: data-step="verify" data-issue="Keyboard focus" -->
+<!-- .slide: data-step="verify" data-issue="Keyboard focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```css
 /* Parent theme's reset: no scanner sees this */
@@ -382,7 +392,7 @@ Note:
 ---
 
 ## Example: a plugin's form
-<!-- .slide: data-step="understand" data-issue="Plugin form" -->
+<!-- .slide: data-step="understand" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <div class="example-row stacked">
   <div class="example-image">
@@ -405,7 +415,7 @@ Note:
 ---
 
 ## The escalation ladder
-<!-- .slide: data-step="fix" data-issue="Plugin form" -->
+<!-- .slide: data-step="fix" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <ol class="ladder">
 <li class="fragment rung skipped"><strong>Setting:</strong> is there an option?<span class="rung-note">Labels the field, but not the icon link</span></li>
@@ -427,7 +437,7 @@ Note:
 ---
 
 ## Fix it from your own code
-<!-- .slide: data-step="fix" data-issue="Plugin form" -->
+<!-- .slide: data-step="fix" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```php
 // Child theme: functions.php
@@ -451,7 +461,7 @@ Note:
 ---
 
 ## Verify it
-<!-- .slide: data-step="verify" data-issue="Plugin form" -->
+<!-- .slide: data-step="verify" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Rescan: **Missing form label** and **Empty link** clear
 2. Screen reader: "Email address, edit text" and "RSS feed, link"
@@ -464,6 +474,7 @@ Note:
 ---
 
 ## <span class="r-fit-text">Act 4: At scale</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With AI and a remediation Skill.
 
@@ -474,6 +485,7 @@ Note:
 ---
 
 ## <span class="r-fit-text">Without the Skill: 858 → 0</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 Same site, same prompt, no Skill. Errors after a full-site scan.
 
@@ -488,7 +500,7 @@ Note:
 ---
 
 ## With the Skill
-<!-- .slide: data-step="all" data-issue="Contrast, with AI" -->
+<!-- .slide: data-step="all" data-issue="Contrast, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 **Same result. A different handoff.**
 
@@ -511,7 +523,7 @@ Note:
 ---
 
 ## Verify: rescan through MCP
-<!-- .slide: data-step="verify" data-issue="Contrast, with AI" -->
+<!-- .slide: data-step="verify" data-issue="Contrast, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - The agent triggers a rescan through the Accessibility Checker MCP
 - The count drops again: contrast from 854 to 0
@@ -524,6 +536,7 @@ Note:
 ---
 
 ## How to judge any AI remediation tool
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 Does it **follow a method**, or just **patch symptoms**?
 
@@ -538,6 +551,7 @@ Note:
 ---
 
 ## Choosing the mode
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 | Mode | Best for | Watch out for |
 | --- | --- | --- |
@@ -552,6 +566,7 @@ Note:
 ---
 
 ## Keeping it fixed
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - Re-test with keyboard, screen reader and 200%/400% zoom
 - Checks in the editor for content authors
@@ -564,6 +579,7 @@ Note:
 ---
 
 ## Key takeaways
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Where an issue comes from decides how you fix it
 2. **Understand → Trace → Fix → Verify** works with any tool
@@ -578,6 +594,7 @@ Note:
 ---
 
 ## Take it with you
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <p><a href="https://github.com/SteveJonesDev/beyond-the-audit">github.com/SteveJonesDev/beyond-the-audit</a></p>
 
@@ -594,6 +611,7 @@ Note:
 ---
 
 ## Steve Jones
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" -->
 
 <p style="margin:4px 0;"><small>Owner &amp; CTO &middot; <a href="https://x.com/SteveJonesDev" aria-label="Steve Jones on X">@SteveJonesDev</a></small></p>
 
