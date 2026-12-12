@@ -6,10 +6,10 @@
   --r-heading-line-height: 1.1;
   --r-heading-letter-spacing: 0;
   --r-heading-text-transform: none;
-  --r-link-color: #0d5f9d;
-  --r-link-color-dark: #073456;
-  --r-link-color-hover: #072446;
-  --r-selection-background-color: #3ba1ef;
+  --r-link-color: #015798;
+  --r-link-color-dark: #013559;
+  --r-link-color-hover: #012a47;
+  --r-selection-background-color: #015798;
 }
 
 /* Type as on the Accessibility Checker page: Open Sans headings (Bold for the title,
@@ -177,7 +177,7 @@
   margin-right: 8px;
   padding-right: 14px;
   border-right: 2px solid #c9d1d9;
-  color: #0d5f9d;
+  color: #015798;
   text-transform: uppercase;
   font-size: 13px;
   letter-spacing: 0.1em;
@@ -210,13 +210,13 @@
   background-size: 10px 11px;
 }
 
-.step-rail__node.is-current { color: #0d5f9d; font-size: 17px; }
+.step-rail__node.is-current { color: #015798; font-size: 17px; }
 .step-rail__node.is-current .step-rail__dot {
   width: 16px;
   height: 16px;
-  background: #0d5f9d;
-  border-color: #0d5f9d;
-  box-shadow: 0 0 0 4px rgba(13, 95, 157, 0.2);
+  background: #015798;
+  border-color: #015798;
+  box-shadow: 0 0 0 4px rgba(1, 87, 152, 0.2);
 }
 
 @media (prefers-reduced-motion: reduce) { .step-rail { transition: none; } }
@@ -244,11 +244,11 @@
 
 .rung.visible .rung-note { visibility: visible; }
 
-.rung.current-fragment { color: #0d5f9d; }
+.rung.current-fragment { color: #015798; }
 
 .reveal .slides section .fragment.rung.skipped.visible:not(.current-fragment) { opacity: 0.4; }
 
-.rung.chosen.visible:not(.current-fragment) { color: #0d5f9d; }
+.rung.chosen.visible:not(.current-fragment) { color: #015798; }
 
 .rung.chosen.visible:not(.current-fragment) strong { text-decoration: underline; text-underline-offset: 4px; }
 
@@ -306,7 +306,7 @@
 
 .reveal .controls button.navigate-left:focus-visible,
 .reveal .controls button.navigate-right:focus-visible {
-  outline: 3px solid #0d5f9d;
+  outline: 3px solid #015798;
   outline-offset: 2px;
 }
 
