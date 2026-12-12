@@ -187,3 +187,69 @@
 .rung.chosen.visible:not(.current-fragment) { color: #0d5f9d; }
 
 .rung.chosen.visible:not(.current-fragment) strong { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Navigation controls styled as the buttons on the Accessibility Checker page:
+   an outlined button (previous) and a solid black one (next), 8px radius. */
+.reveal .controls { color: #000; }
+
+.reveal .controls button.navigate-left,
+.reveal .controls button.navigate-right {
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  left: auto;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  border-radius: 8px;
+  opacity: 1;
+}
+
+.reveal .controls button.navigate-left {
+  right: 54px;
+  background: #fff;
+  color: #000;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.reveal .controls button.navigate-right {
+  right: 0;
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+}
+
+/* Reveal's built-in chevron is replaced by an arrow like the Figma buttons use. */
+.reveal .controls button.navigate-left .controls-arrow,
+.reveal .controls button.navigate-right .controls-arrow { display: none; }
+
+.reveal .controls button.navigate-left::after,
+.reveal .controls button.navigate-right::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16m0 0l-6-6m6 6l-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16m0 0l-6-6m6 6l-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.reveal .controls button.navigate-left::after { transform: scaleX(-1); }
+
+.reveal .controls button.navigate-left:focus-visible,
+.reveal .controls button.navigate-right:focus-visible {
+  outline: 3px solid #0d5f9d;
+  outline-offset: 2px;
+}
+
+.reveal .controls button.navigate-left.enabled,
+.reveal .controls button.navigate-right.enabled,
+.reveal .controls button.navigate-left.highlight,
+.reveal .controls button.navigate-right.highlight { opacity: 1 !important; }
+
+/* Keep the slide number clear of the nav buttons. */
+.reveal .slide-number { right: 116px; bottom: 22px; }
