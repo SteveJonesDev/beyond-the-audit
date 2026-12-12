@@ -82,8 +82,15 @@ Goal: show the fix worked **and** broke nothing.
 1. **Rescan** the affected pages (rescan recipe in the MCP skill), then run the audit again. The counts for that rule should drop, and no *new* rule should appear.
    - **A sitewide fix touches hundreds of pages, and you cannot rescan them all.** Rescan a sample that covers each kind of page: a post, a page, the home page, and one from the long tail. Then say plainly that every other page still shows **stale** results.
    - You cannot start Accessibility Checker's Full Site Scan from these tools. Ask the operator to run it, and tell them the result to expect (for example, the rule's count falls to 0).
+   - Save every scan result you produce, or say why you did not. A scan you ran and did not save leaves the stored results stale.
    - Until a full scan has run, report the sample, not the site total. Do not say "854 issues closed" on the strength of three pages.
-2. **Check the behavior a scanner cannot.** Tab through a page: is focus always visible, in a sensible order? Do controls work with Enter and Space? Does the fix cause a layout or console error?
+2. **Check the behavior a scanner cannot, and do it yourself if you have a browser tool.** Do not list it as "not checked" when you could have run it. With a browser tool:
+   - Open a page and press Tab repeatedly. Record, for each stop, what has focus and whether it has a visible outline (read its computed `outline`).
+   - For anything you changed that is interactive (a menu button, a form), reach it by Tab, then press Enter and Space and read back its state: `aria-expanded`, whether the panel opened and closed.
+   - Test at a narrow width (about 390px) as well as full width.
+   - Note any console errors and any layout that broke.
+   - Without a browser tool, say so, and list it as not checked.
+   - A screen reader pass still belongs to a person.
 3. **State what is left to a person.** A screen reader pass, and any judgment call (alt text, link wording). Name them. Do not claim them verified.
 4. Run the next rule. Repeat.
 
@@ -93,6 +100,7 @@ End with this, in this order:
 
 - **Before and after:** total issues and the count for each rule you worked.
 - **Changes:** each fix, its layer, the rung of the ladder, and the file or setting changed.
+- **Settings changed:** every site setting you changed, with its name and value, and whether you left it on or reverted it. Settings live in the database, not in code, so nothing else records them and they cannot be re-applied from the repository.
 - **Not checked:** screen reader, anything judged rather than measured.
 - **Still open:** issues you left, and why.
 - **Upstream:** a drafted report for each fix that belongs in someone else's code.
