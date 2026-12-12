@@ -154,7 +154,8 @@
   font-size: 0.8em;
 }
 
-/* Framework rail: Understand → Trace → Fix → Verify (see step-rail.js) */
+/* Framework rail: Understand → Trace → Fix → Verify (see step-rail.js).
+   Completed steps use the blue circle with a checkmark from the Accessibility Checker page. */
 .step-rail {
   position: fixed;
   left: 24px;
@@ -197,7 +198,17 @@
 .step-rail__link { width: 22px; height: 2px; background: #c9d1d9; }
 
 .step-rail__node.is-done { color: #4b5563; }
-.step-rail__node.is-done .step-rail__dot { background: #9aa4af; }
+.step-rail__node.is-done .step-rail__dot {
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  border: 0;
+  background-color: #015798;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='11' viewBox='0 0 9 10' fill='none'%3E%3Cpath d='M7.5 2.5L3.375 7.08333L1.5 5' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 10px 11px;
+}
 
 .step-rail__node.is-current { color: #0d5f9d; font-size: 17px; }
 .step-rail__node.is-current .step-rail__dot {
