@@ -381,7 +381,7 @@ Note:
 
 ---
 
-## Example: a plugin's signup form
+## Example: a plugin's form
 <!-- .slide: data-step="understand" data-issue="Plugin form" -->
 
 <div class="example-row stacked">
