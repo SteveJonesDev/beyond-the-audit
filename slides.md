@@ -324,7 +324,7 @@ Note:
 <!-- .slide: data-step="fix" data-issue="Contrast" -->
 
 ```json
-// Child theme's theme.json
+// Child theme.json: one value changed
 { "slug": "muted", "color": "#595f66" }
 ```
 
@@ -334,7 +334,7 @@ Note:
 - Parent theme and plugin files are overwritten on update
 
 Note:
-- Child theme.json merges over the parent: only the changed color is needed
+- Gotcha: a child palette replaces the parent's list, it does not merge. Copy all four colors, change one. With only `muted`, ink, paper and accent disappeared.
 - Ladder callback: rung 2. We'll walk the whole ladder in a minute
 - Check other places the muted color appears, not just the flagged one
 
