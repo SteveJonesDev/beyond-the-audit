@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 rm -f .wp-env.override.json
-zip=$(ls pro/*.zip 2>/dev/null | head -1 || true)
+zip=$(ls -t pro/*.zip 2>/dev/null | head -1 || true)
 
 if [ -n "$zip" ]; then
   rm -rf pro/unpacked && mkdir -p pro/unpacked
