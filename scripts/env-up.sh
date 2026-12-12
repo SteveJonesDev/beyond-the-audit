@@ -25,4 +25,11 @@ else
 fi
 
 npx --yes @wordpress/env start --update
+if [ -n "$zip" ] && [ -s pro/license-key.txt ]; then
+  key=$(tr -d '[:space:]' < pro/license-key.txt)
+  echo "Activating the Pro license (key not printed)..."
+  npx --yes @wordpress/env run cli wp edac license --action=activate --key="$key" 2>&1 \
+    | grep -v -F "$key" | tail -5 || true
+fi
+
 echo "Site: http://localhost:8900  (admin: admin / password)"
