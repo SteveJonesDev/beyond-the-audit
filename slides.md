@@ -516,12 +516,9 @@ Note:
 - The count drops again: contrast from 854 to 0
 - Then a person checks with a keyboard and screen reader
 
-<small>Preview: the MCP is not yet released.</small>
-
 Note:
 - Talk about its role in the loop, not its exact commands; those may change
 - Green scan is necessary, not sufficient
-- TODO: update if released before the talk
 
 ---
 
