@@ -50,7 +50,7 @@ function demo_content_seed() {
 		'post_status'  => 'publish',
 		'post_title'   => 'About',
 		'post_name'    => 'about',
-		'post_content' => '<!-- wp:paragraph --><p>Harbor Fieldwork collects short notes from the shoreline: tides, birds and weather.</p><!-- /wp:paragraph -->' . $photo . '<!-- wp:paragraph --><p>Our volunteers log what they see at dawn, every day of the year.</p><!-- /wp:paragraph -->' . $divider . '<!-- wp:paragraph --><p>Follow along on our shared map:</p><!-- /wp:paragraph -->' . $icon_link,
+		'post_content' => '<!-- wp:paragraph --><p>Harbor Fieldwork collects short notes from the shoreline: tides, birds and weather.</p><!-- /wp:paragraph -->' . $photo . '<!-- wp:paragraph --><p>Our volunteers log what they see at dawn, every day of the year.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>How we work</h2><!-- /wp:heading -->' . $divider . '<!-- wp:paragraph --><p>Follow along on our shared map:</p><!-- /wp:paragraph -->' . $icon_link,
 	] );
 
 	// Ladder demo: a third-party plugin's form, fixed from our own code.
@@ -59,7 +59,7 @@ function demo_content_seed() {
 		'post_status'  => 'publish',
 		'post_title'   => 'Newsletter',
 		'post_name'    => 'newsletter',
-		'post_content' => '<!-- wp:paragraph --><p>Get the weekly tide report by email.</p><!-- /wp:paragraph --><!-- wp:shortcode -->[tidewatch_signup]<!-- /wp:shortcode -->',
+		'post_content' => '<!-- wp:paragraph --><p>Get the weekly tide report by email.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Sign up</h2><!-- /wp:heading --><!-- wp:shortcode -->[tidewatch_signup]<!-- /wp:shortcode -->',
 	] );
 
 	$field_notes = wp_insert_post( [
@@ -77,7 +77,7 @@ function demo_content_seed() {
 		wp_insert_post( [
 			'post_status'  => 'publish',
 			'post_title'   => sprintf( '%s, entry %d', $subject, $i ),
-			'post_content' => '<!-- wp:paragraph --><p>' . $subject . ' observed along the north shore. Conditions were calm and visibility was good.</p><!-- /wp:paragraph -->',
+			'post_content' => '<!-- wp:paragraph --><p>' . $subject . ' observed along the north shore.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Conditions</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Conditions were calm and visibility was good.</p><!-- /wp:paragraph -->',
 			'post_date'    => gmdate( 'Y-m-d H:i:s', strtotime( '-' . $i . ' days' ) ),
 		] );
 	}

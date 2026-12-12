@@ -9,7 +9,9 @@
     "build": "npm run strip-notes && reveal-md slides.public.md --static docs && rm -f docs/slides.public.html && rm -rf docs/img && cp -r img docs/img && touch docs/.nojekyll",
     "env:up": "bash scripts/env-up.sh",
     "env:stop": "npx --yes @wordpress/env stop",
-    "env:reset": "npx --yes @wordpress/env clean all && bash scripts/env-up.sh"
+    "env:reset": "npx --yes @wordpress/env clean all && bash scripts/env-up.sh",
+    "demo:start": "bash scripts/demo-state.sh start",
+    "demo:fixed": "bash scripts/demo-state.sh fixed"
   },
   "repository": {
     "type": "git",
