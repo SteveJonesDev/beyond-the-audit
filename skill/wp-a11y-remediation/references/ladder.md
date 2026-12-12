@@ -8,6 +8,8 @@ Look first for an option that already does this. Plugin and theme settings pages
 
 Use it when: the product already has a switch for the behavior.
 
+One-click fixes are settings, but they are not magic. Many infer what to add (a label from a placeholder, for example) and some run in the browser. Try the fix on a local site, read the rendered result, and rescan. A fix may solve one issue on a page and do nothing for another, so check each. Record whether it solved the issue, solved part, or did not fit.
+
 ## 2. Filter, hook or override
 
 Your own code changes the output without touching the source.

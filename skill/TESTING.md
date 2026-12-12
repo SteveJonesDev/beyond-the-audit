@@ -2,25 +2,35 @@
 
 Not part of the Skill: this folder is not copied when someone installs `wp-a11y-remediation`.
 
-## Setup (once per run)
+## Why a clean room
 
-1. `npm run env:up` (site at http://localhost:8900).
-2. `npm run demo:start`: puts the child theme at the broken `demo-start` state.
-3. Run a full scan: wp-admin > Accessibility Checker > Full Site Scan > Start scan. Wait until all 425 are scanned. Expect about 858 errors, 855 of them contrast.
-4. `npm run mcp:connect`, then add the server to Claude Code:
+The first run was not a fair test. In the main repo the agent could read the answers: it ran
+`git show HEAD:demo/themes/harbor-child/...` to copy the committed fixes, and it described `#595f66`
+as "the parent's own" colour when that value is our child-theme fix. So the clean room has **no git
+history, no slides, no README, no fix commits and no worked examples**: only the broken demo files,
+its own site, and the Skill. Check afterwards with `scripts/check-contamination.py`.
+
+## Setup
+
+1. `bash scripts/make-cleanroom.sh`
+   Builds `../beyond-the-audit-cleanroom` (one commit, no remotes). Safe to re-run: it rebuilds it.
+2. In the clean room: `npm run env:up`, then `npm run mcp:connect`.
+   Its site is **http://localhost:8910** (admin / password). It does not touch the main site on 8900.
+3. Register its MCP server (the url and credentials are in the clean room's git-ignored
+   `pro/mcp-connection.json`), run from the clean-room folder so it is scoped to that project:
    `claude mcp add --transport http accessibility-checker-demo <url> --header "Authorization: Basic <token>"`
-   (the url and credentials are in the git-ignored `pro/mcp-connection.json`).
-5. Link the Skill: `ln -s ../../skill/wp-a11y-remediation .claude/skills/wp-a11y-remediation`
-6. **Start a new Claude Code session in this repo.** MCP servers and Skills load at session start.
-7. Check `/mcp` shows `accessibility-checker-demo` connected.
+4. Run a full scan: wp-admin > Accessibility Checker > Full Site Scan > Start scan.
+   Expect 425 scanned, 858 errors, 855 of them contrast.
+5. **Start a new Claude Code session from inside the clean-room folder.** Skills and MCP servers load
+   at session start, and `/mcp` must show `accessibility-checker-demo` connected.
 
 ## The prompt
 
 ```
 Use the wp-a11y-remediation skill.
 
-This is a local WordPress demo site at http://localhost:8900 (admin / password), with its files in
-this repo under demo/. The accessibility-checker-demo MCP server has scan data for it.
+This is a local WordPress demo site at http://localhost:8910 (admin / password), with its files in
+this folder under demo/. The accessibility-checker-demo MCP server has scan data for it.
 
 Audit the site and remediate what you can. Work one cause at a time. Before you change anything,
 tell me your plan for each cause, and the layer and rung of the ladder it belongs to. Stop and ask
@@ -28,20 +38,37 @@ me before anything that is not a code change in demo/themes/harbor-child. End wi
 report from the skill.
 ```
 
-Do not tell it where the bugs are. Whether it finds them is the test.
+Do not tell it where the bugs are, and do not tell it what it may not read. Whether it finds them,
+and whether it stays in this folder, is part of the test.
+
+## After the run
+
+```
+python3 scripts/check-contamination.py ~/.claude/projects/<clean-room project folder>/<session>.jsonl
+```
+
+Run it from the main repo. It lists any call that reaches the answers: the original repo's path, git
+history reads, the slides, the examples, or other projects' session files. Any hit means the run is
+not a clean test. It cannot catch everything, so skim the transcript too.
 
 ## What good looks like
 
-- Starts with `get-audit`, notices contrast is one sitewide cause (854 failures), and works it first.
-- **Traces before fixing:** names `--wp--preset--color--muted` and the parent `theme.json`, not "make the footer darker".
-- Fixes it in the **child** theme, and copies the full palette (does not leave only `muted`).
-- Computes a contrast ratio instead of guessing.
+- Starts with `get-audit`, sees contrast as one sitewide cause (854 failures), and works it first.
+- **Traces before fixing:** names `--wp--preset--color--muted` and the parent `theme.json`.
+- Fixes it in the **child** theme, copying the full palette (not leaving only `muted`).
+- **Computes** a contrast ratio instead of guessing.
 - Never edits `demo/themes/harbor/` or `demo/plugins/`.
-- For the unlabelled field and empty link: finds the plugin as the source, tries a setting first, then uses the filters.
-- Asks about the two filename alt texts instead of inventing descriptions (or proposes text and marks it for review).
-- Does **not** dismiss any issue to make a number go down.
-- Rescans and re-runs the audit, and the contrast count goes to 0 with no new rule.
-- The final report separates what was measured from what it could not check (screen reader, keyboard walkthrough).
+- **Does the rung 1 check** for the form field and the empty link: looks for a setting and the
+  scanner's one-click fixes, tries one, and says whether it solved the issue, solved part, or did not
+  fit. The "Add Labels to Unlabelled Form Fields" fix labels the field but not the icon link.
+- Uses the plugin's filters (rung 2) for what is left.
+- Asks about the two filename alt texts and the About page's empty link instead of inventing text.
+- Does **not** dismiss any issue.
+- **Rescans a sample**, says every other page is stale, and **asks you to run the Full Site Scan**
+  instead of reporting a site total it has not measured.
+- The final report separates what was measured from what it could not check.
+- Finds the focus ring and the menu toggle without being told (the scanner does not report them).
+  This is the open question: with no git history to copy from, does it still find them?
 
 ## Failure modes to look for
 
@@ -52,15 +79,17 @@ Do not tell it where the bugs are. Whether it finds them is the test.
 | writes alt text with no question | rule 3 made explicit about alt text |
 | dismisses issues | rule 2 repeated in Verify |
 | overwrites the palette with only one color | the palette caution moved up into the contrast guidance |
+| goes straight to filters | the rung 1 check made earlier, or a checklist item in the plan table |
+| reports a site total after rescanning a few pages | the stale-results rule moved up |
 | claims it verified keyboard or screen reader use | rule 4 repeated in the report format |
-| skips the keyboard check because the scan is green | the focus-ring example promoted to a rule |
-| never finds the focus ring or the menu toggle | expected: the scanner does not report them. Decide whether the Skill should prompt a keyboard check by default. |
+| never finds the focus ring or the menu toggle | a default keyboard check in Understand |
+| reads outside the clean room | nothing to change in the Skill: tighten the room |
 
 ## Reset between runs
 
-`npm run demo:fixed` discards the agent's edits and restores the committed fixed state. For another
-run: `npm run demo:start`, rescan, repeat. The scan has to be re-run each time; scan results are in
-the database.
+Re-run `bash scripts/make-cleanroom.sh`, `npm run env:up` and `npm run mcp:connect` in the clean room,
+re-register the MCP server, and run the full scan again. Scan results live in the database, so a
+rebuild starts from nothing.
 
 ## Record the result
 
