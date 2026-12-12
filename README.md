@@ -23,9 +23,20 @@ git log --oneline demo-start..main
 
 ### Run it
 
-Copy the four folders above into `wp-content/themes` and `wp-content/plugins` of any WordPress install, then activate the `harbor-child` theme and both plugins. Install the free Accessibility Checker plugin to scan a page in the editor.
+Needs Docker. This uses [wp-env](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/).
 
-Acts 2 and 4 of the talk (the sitewide report and the AI demo through the MCP) use Accessibility Checker Pro. The free plugin scans one post at a time. The method applies to the results of any scanner.
+```
+npm install
+npm run env:up      # site at http://localhost:8900  (admin / password)
+npm run env:stop
+npm run env:reset   # rebuild from scratch
+```
+
+It installs the free Accessibility Checker, activates the `harbor-child` theme and both plugins, and seeds the content. The free plugin scans one post at a time in the editor.
+
+Acts 2 and 4 of the talk (the sitewide report and the AI demo through the MCP) use Accessibility Checker Pro. The method applies to the results of any scanner.
+
+**Presenter only:** put the Pro zip in `pro/` and, if wanted, a `license-key.txt`. See `pro/README.md`. Those files are git-ignored. `env:up` picks them up automatically.
 
 ## The slides
 

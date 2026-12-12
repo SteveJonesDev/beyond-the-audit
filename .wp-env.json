@@ -1,0 +1,20 @@
+{
+  "core": null,
+  "port": 8900,
+  "themes": [
+    "./demo/themes/harbor",
+    "./demo/themes/harbor-child"
+  ],
+  "plugins": [
+    "https://downloads.wordpress.org/plugin/accessibility-checker.latest-stable.zip",
+    "./demo/plugins/demo-content",
+    "./demo/plugins/tidewatch-signup"
+  ],
+  "config": {
+    "WP_DEBUG": false
+  },
+  "lifecycleScripts": {
+    "afterStart": "wp-env run cli wp theme activate harbor-child"
+  },
+  "testsPort": 8899
+}

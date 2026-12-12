@@ -1,2 +1,7 @@
 node_modules/
 slides.public.md
+
+# Presenter-only Pro files: never commit the plugin zip, its unpacked copy, or the license key
+pro/*
+!pro/README.md
+.wp-env.override.json
