@@ -6,7 +6,7 @@
     "dev": "reveal-md slides.md --watch",
     "strip-notes": "node scripts/strip-notes.js",
     "pdf": "node scripts/print-pdf.js",
-    "build": "npm run strip-notes && reveal-md slides.public.md --static docs && rm -f docs/slides.public.html && rm -rf docs/img && cp -r img docs/img && touch docs/.nojekyll",
+    "build": "npm run strip-notes && reveal-md slides.public.md --static docs && rm -f docs/slides.public.html && rm -rf docs/img && cp -r img docs/img && rm -rf docs/fonts && cp -r fonts docs/fonts && touch docs/.nojekyll",
     "env:up": "bash scripts/env-up.sh",
     "env:stop": "npx --yes @wordpress/env stop",
     "env:reset": "npx --yes @wordpress/env clean all && bash scripts/env-up.sh",

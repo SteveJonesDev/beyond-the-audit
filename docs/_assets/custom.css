@@ -1,10 +1,38 @@
 :root {
-  --r-heading-color: #0d5f9d;
+  --r-heading-color: #000;
+  --r-heading-font: "Open Sans", "Source Sans Pro", Helvetica, sans-serif;
+  --r-heading-font-weight: 600;
+  --r-heading-line-height: 1.1;
+  --r-heading-letter-spacing: 0;
   --r-heading-text-transform: none;
   --r-link-color: #0d5f9d;
   --r-link-color-dark: #073456;
   --r-link-color-hover: #072446;
   --r-selection-background-color: #3ba1ef;
+}
+
+/* Headings as on the Accessibility Checker page: Open Sans, black.
+   Bold for the title, SemiBold for the rest. Self-hosted so nothing loads from a third party. */
+@font-face {
+  font-family: "Open Sans";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/open-sans-latin-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/open-sans-latin-700.woff2") format("woff2");
+}
+
+.reveal .slides > section:first-child h2 {
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
 }
 
 .reveal .slides section {
