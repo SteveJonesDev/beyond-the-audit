@@ -14,6 +14,7 @@ if [ -n "$zip" ]; then
   cat > .wp-env.override.json <<JSON
 { "plugins": [
   "https://downloads.wordpress.org/plugin/accessibility-checker.latest-stable.zip",
+  "https://downloads.wordpress.org/plugin/mcp-adapter.0.7.3.zip",
   "./demo/plugins/demo-content",
   "./demo/plugins/tidewatch-signup",
   "./pro/unpacked/$slug"
