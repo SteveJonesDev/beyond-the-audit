@@ -6,8 +6,7 @@
     "dev": "reveal-md slides.md --watch",
     "strip-notes": "node scripts/strip-notes.js",
     "pdf": "node scripts/print-pdf.js",
-    "build": "npm run strip-notes && reveal-md slides.public.md --static docs && rm -f docs/slides.public.html && rm -rf docs/img && cp -r img docs/img && touch docs/.nojekyll",
-    "site": "npx @wp-playground/cli@latest server --blueprint=blueprint.local.json --mount=./demo/themes/harbor:/wordpress/wp-content/themes/harbor --mount=./demo/themes/harbor-child:/wordpress/wp-content/themes/harbor-child --mount=./demo/plugins/demo-content:/wordpress/wp-content/plugins/demo-content --mount=./demo/plugins/tidewatch-signup:/wordpress/wp-content/plugins/tidewatch-signup --port=9400"
+    "build": "npm run strip-notes && reveal-md slides.public.md --static docs && rm -f docs/slides.public.html && rm -rf docs/img && cp -r img docs/img && touch docs/.nojekyll"
   },
   "repository": {
     "type": "git",
