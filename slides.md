@@ -36,7 +36,7 @@ Note:
 | WCAG | Where | Finding |
 | --- | --- | --- |
 | 1.1.1 | About page | Alt text is a file name (two images) |
-| 1.4.3 | 400+ pages | Text contrast below 4.5:1 |
+| 1.4.3 | 424 pages | Text contrast below 4.5:1 |
 | 2.4.4 | About, Newsletter | Link has no text |
 | 3.3.2 | Newsletter | Email field has no label |
 | 2.4.7 | Every page | No visible keyboard focus |
@@ -191,7 +191,7 @@ Note:
 
 Note:
 - A scanner can't judge meaning: "image" passes the check and is still useless
-- Transition: an extension only sees this one page. It can't tell you the same issue is on 400 others.
+- Transition: an extension only sees this one page. It can't tell you the same issue is on 423 others.
 
 ---
 
@@ -264,12 +264,13 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Remember this number: 400+</span>
+## <span class="r-fit-text">Remember this number: 854</span>
 
-One issue: text contrast. Hundreds of pages.
+One cause: text contrast. 854 failures on 424 pages.
 
 Note:
-- TODO: real number from the demo site scan (needs the Pro sitewide report)
+- Real number: Pro full site scan of the demo site in its starting state: 854 contrast failures on 424 pages (two per page: the post meta line and the footer)
+- The whole scan: 862 issues. The other 8 are the planted ones, one each
 - The issue is the footer text color, from one palette value in the parent theme
 - Plant it and move on: Act 3 pays it off
 
@@ -343,14 +344,14 @@ Note:
 ## Verify it
 <!-- .slide: data-step="verify" data-issue="Contrast" -->
 
-### <span class="r-fit-text">One change. 400+ issues closed.</span>
+### <span class="r-fit-text">One change. 854 issues closed.</span>
 
 1. Rescan the site
 2. Tab through a page with the keyboard
 
 Note:
 - THE moment of the talk: pause after the rescan
-- Show before and after counts
+- Show before and after counts: 862 issues on 425 pages before, 5 issues on 2 pages after (contrast: 854 to 0)
 - Then tab through the page: set up the next slide
 
 ---
@@ -516,7 +517,7 @@ Note:
 <!-- .slide: data-step="verify" data-issue="Contrast, with AI" -->
 
 - The agent triggers a rescan through the Accessibility Checker MCP
-- The count drops: the 400 moment again
+- The count drops again: contrast from 854 to 0
 - Then a person checks with a keyboard and screen reader
 
 <small>Preview: the MCP is not yet released.</small>
