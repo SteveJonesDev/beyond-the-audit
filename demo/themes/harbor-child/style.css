@@ -4,16 +4,3 @@ Template: harbor
 Description: Where every fix for the Harbor demo lands. Parent theme files are never edited.
 Version: 1.0.0
 */
-
-/* Keyboard focus: the parent theme's reset removes every focus outline. */
-:focus-visible {
-	outline: 3px solid currentColor;
-	outline-offset: 2px;
-}
-
-/* The toggle is now a real <button>: undo the browser's button styling. */
-button.menu-toggle {
-	background: none;
-	color: inherit;
-	font: inherit;
-}
