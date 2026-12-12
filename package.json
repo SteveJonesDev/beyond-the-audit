@@ -11,7 +11,8 @@
     "env:stop": "npx --yes @wordpress/env stop",
     "env:reset": "npx --yes @wordpress/env clean all && bash scripts/env-up.sh",
     "demo:start": "bash scripts/demo-state.sh start",
-    "demo:fixed": "bash scripts/demo-state.sh fixed"
+    "demo:fixed": "bash scripts/demo-state.sh fixed",
+    "mcp:connect": "bash scripts/mcp-connect.sh"
   },
   "repository": {
     "type": "git",
