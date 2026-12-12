@@ -38,6 +38,12 @@ Acts 2 and 4 of the talk (the sitewide report and the AI demo through the MCP) u
 
 **Presenter only:** put the Pro zip in `pro/` and, if wanted, a `license-key.txt`. See `pro/README.md`. Those files are git-ignored. `env:up` picks them up automatically.
 
+## The Skill
+
+`skill/wp-a11y-remediation/` is an agent Skill for the method: Understand, Trace, Fix, Verify, and the escalation ladder. It teaches an agent to trace an issue to its source and fix it without editing parent theme or plugin files. It works from any scanner's output. For the Accessibility Checker MCP tools themselves, pair it with the `accessibility-checker-mcp` Skill.
+
+Copy the `wp-a11y-remediation` folder into your agent's skills folder (for Claude Code, `.claude/skills/`).
+
 ## The slides
 
 ```

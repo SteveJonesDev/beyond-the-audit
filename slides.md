@@ -407,7 +407,7 @@ Note:
 <!-- .slide: data-step="fix" data-issue="Plugin form" -->
 
 <ol class="ladder">
-<li class="fragment rung skipped"><strong>Setting:</strong> is there an option?<span class="rung-note">Newsletter form: none for either issue</span></li>
+<li class="fragment rung skipped"><strong>Setting:</strong> is there an option?<span class="rung-note">Labels the field, but not the icon link</span></li>
 <li class="fragment rung chosen"><strong>Filter or hook:</strong> change its output from your own code<span class="rung-note">It exposes <code>tidewatch_signup_fields</code> and <code>tidewatch_signup_rss_label</code></span></li>
 <li class="fragment rung skipped"><strong>Replace it:</strong> if it can't be fixed<span class="rung-note">Not needed</span></li>
 <li class="fragment rung chosen"><strong>Report upstream:</strong> always<span class="rung-note">Fixes it for every site using the plugin</span></li>
@@ -417,7 +417,9 @@ Never edit parent theme or plugin files.
 
 Note:
 - Click once per rung: check it, say the result out loud, move down
-- Rungs 1 and 3 dim as skipped. Rungs 2 and 4 stay lit: that's the path we took.
+- Rung 1 is real: Accessibility Checker's one-click fix "Add Labels to Unlabelled Form Fields" labels the email field (tested). It does nothing for the icon-only link, and the vendor plugin has no option for either. So rung 2 does the link.
+- We use the filter for both so the code shows the pattern. Say so: in a real project, try the setting for the field first.
+- Rungs 1 and 3 dim. Rungs 2 and 4 stay lit: that's the path we took.
 - Reporting upstream fixes it for every site using that plugin
 - Callback: the contrast fix was also rung 2, an override from our own code
 
