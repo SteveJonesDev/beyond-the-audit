@@ -6,7 +6,6 @@
     "./demo/themes/harbor-child"
   ],
   "plugins": [
-    "https://downloads.wordpress.org/plugin/accessibility-checker.latest-stable.zip",
     "https://downloads.wordpress.org/plugin/mcp-adapter.0.7.3.zip",
     "./demo/plugins/demo-content",
     "./demo/plugins/tidewatch-signup"
@@ -15,7 +14,7 @@
     "WP_DEBUG": false
   },
   "lifecycleScripts": {
-    "afterStart": "wp-env run cli wp theme activate harbor-child"
+    "afterStart": "wp-env run cli wp plugin install accessibility-checker --activate && wp-env run cli wp theme activate harbor-child"
   },
   "testsPort": 8899
 }
