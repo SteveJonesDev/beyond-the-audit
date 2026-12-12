@@ -1,0 +1,25 @@
+{
+  "name": "beyond-the-audit",
+  "version": "1.0.0",
+  "description": "Beyond the Audit: Accessibility Remediation in WordPress",
+  "scripts": {
+    "dev": "reveal-md slides.md --watch",
+    "strip-notes": "node scripts/strip-notes.js",
+    "pdf": "node scripts/print-pdf.js",
+    "build": "npm run strip-notes && reveal-md slides.public.md --static docs && rm -f docs/slides.public.html && rm -rf docs/img && cp -r img docs/img && touch docs/.nojekyll",
+    "site": "npx @wp-playground/cli@latest server --blueprint=blueprint.local.json --mount=./demo/themes/harbor:/wordpress/wp-content/themes/harbor --mount=./demo/themes/harbor-child:/wordpress/wp-content/themes/harbor-child --mount=./demo/plugins/demo-content:/wordpress/wp-content/plugins/demo-content --mount=./demo/plugins/tidewatch-signup:/wordpress/wp-content/plugins/tidewatch-signup --port=9400"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SteveJonesDev/beyond-the-audit.git"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "reveal.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "reveal-md": "^6.1.2"
+  }
+}
