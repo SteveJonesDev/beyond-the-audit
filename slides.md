@@ -468,50 +468,44 @@ With AI and a remediation Skill.
 
 Note:
 - Chat prompt: "Who's tried AI for remediation? Did you trust it?"
+- Set up: same site, same prompt, run twice, once with the Skill and once without
 
 ---
 
-## Without the method
+## <span class="r-fit-text">Without the Skill: 858 → 0</span>
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/04-ai-without-skill.png" alt="Placeholder mockup of an AI agent without the Skill. It adds a color override to one footer element, reports the Newsletter page as fixed, and notes that 419 other pages still fail.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>Ask an AI agent to fix the issue.</p>
-    <p>It patches <strong>the symptom</strong> on the page in front of it.</p>
-  </div>
-</div>
+Same site, same prompt, no Skill. Errors after a full-site scan.
+
+It traced contrast to the parent theme, fixed it in the child theme, and found the invisible focus ring and the `<div>` menu button on its own.
 
 Note:
-- Recorded run: AI output varies, the shortcut may not happen on cue
-- Expect an inline color override on the one flagged element
-- Not wrong exactly, but it missed the root cause
+- Honest result: a capable agent reading the theme source does most of this unaided
+- Both runs ended at 0 errors and 2 warnings, parent theme and plugins untouched, nothing dismissed
+- One run each, so don't oversell it
+- Say plainly that I expected it to patch the symptom, and it did not
 
 ---
 
-## With the method
+## With the Skill
 <!-- .slide: data-step="all" data-issue="Contrast, with AI" -->
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/05-ai-with-skill.png" alt="Placeholder mockup of an AI agent with the Skill. It works through Understand, Trace, Fix and Verify: finds the shared palette color in the parent theme, overrides it in the child theme, and rescans from 420 issues to 0.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>Same agent, same issue, with the <strong>remediation Skill</strong> loaded.</p>
-    <p>It traces to the theme, fixes it at the source, and verifies.</p>
-  </div>
-</div>
+**Same result. A different handoff.**
+
+| | No Skill | With Skill |
+| --- | --- | --- |
+| Errors after scan | 0 | 0 |
+| Commits | 0 | 4 |
+| Settings checked first | No | Yes |
+| Upstream reports | None | 3 drafted |
+| Keyboard test | Simulated | Real keys |
+
+<small>One run each, same prompt, same starting site.</small>
 
 Note:
-- The Skill is the framework, packaged for an AI agent
-- Name the step as the agent works through it
+- The Skill does not make the fix possible; it makes the work reviewable
+- Framework is what you check any agent against: this is the Understand, Trace, Fix, Verify loop
+- Caveat out loud: one run each, same prompt, same starting site, scored from the transcript and repo
+- Numbers: with Skill 858 to 0 in 4 commits; without 858 to 0 uncommitted
 
 ---
 

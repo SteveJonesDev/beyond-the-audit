@@ -350,38 +350,28 @@ With AI and a remediation Skill.
 
 ---
 
-## Without the method
+## <span class="r-fit-text">Without the Skill: 858 → 0</span>
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/04-ai-without-skill.png" alt="Placeholder mockup of an AI agent without the Skill. It adds a color override to one footer element, reports the Newsletter page as fixed, and notes that 419 other pages still fail.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>Ask an AI agent to fix the issue.</p>
-    <p>It patches <strong>the symptom</strong> on the page in front of it.</p>
-  </div>
-</div>
+Same site, same prompt, no Skill. Errors after a full-site scan.
+
+It traced contrast to the parent theme, fixed it in the child theme, and found the invisible focus ring and the `<div>` menu button on its own.
 
 ---
 
-## With the method
+## With the Skill
 <!-- .slide: data-step="all" data-issue="Contrast, with AI" -->
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/05-ai-with-skill.png" alt="Placeholder mockup of an AI agent with the Skill. It works through Understand, Trace, Fix and Verify: finds the shared palette color in the parent theme, overrides it in the child theme, and rescans from 420 issues to 0.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>Same agent, same issue, with the <strong>remediation Skill</strong> loaded.</p>
-    <p>It traces to the theme, fixes it at the source, and verifies.</p>
-  </div>
-</div>
+**Same result. A different handoff.**
+
+| | No Skill | With Skill |
+| --- | --- | --- |
+| Errors after scan | 0 | 0 |
+| Commits | 0 | 4 |
+| Settings checked first | No | Yes |
+| Upstream reports | None | 3 drafted |
+| Keyboard test | Simulated | Real keys |
+
+<small>One run each, same prompt, same starting site.</small>
 
 ---
 
