@@ -1,0 +1,189 @@
+:root {
+  --r-heading-color: #0d5f9d;
+  --r-heading-text-transform: none;
+  --r-link-color: #0d5f9d;
+  --r-link-color-dark: #073456;
+  --r-link-color-hover: #072446;
+  --r-selection-background-color: #3ba1ef;
+}
+
+.reveal .slides section {
+  text-align: left;
+}
+
+.reveal a {
+  text-decoration: underline !important;
+}
+
+.browser-frame {
+  display: inline-block;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  background: #fff;
+  max-width: 100%;
+}
+
+.browser-frame-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  padding: 0 10px;
+  background: #e9e9ec;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.browser-frame-bar span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d0d0d5;
+  display: inline-block;
+}
+
+.browser-frame-bar span:nth-child(1) { background: #ec6a5e; }
+.browser-frame-bar span:nth-child(2) { background: #f4bf4f; }
+.browser-frame-bar span:nth-child(3) { background: #61c454; }
+
+.browser-frame img {
+  display: block;
+  max-width: 100%;
+}
+
+.example-row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.example-row .example-image {
+  flex: 0 0 auto;
+}
+
+.example-row .example-image .browser-frame img {
+  max-height: 440px;
+  width: auto;
+}
+
+.example-row .example-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.example-row .example-text p {
+  margin-top: 0;
+}
+
+/* Wide images: image on top, text underneath */
+.example-row.stacked {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.example-row.stacked .example-image .browser-frame img {
+  max-height: 270px;
+}
+
+.example-row.stacked .example-text {
+  font-size: 0.75em;
+}
+
+.example-row.stacked .example-text p {
+  margin-bottom: 0.25em;
+  line-height: 1.3;
+}
+
+/* Keep tables inside the slide */
+.reveal .slides table {
+  font-size: 0.8em;
+}
+
+/* Framework rail: Understand → Trace → Fix → Verify (see step-rail.js) */
+.step-rail {
+  position: fixed;
+  left: 24px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 15px/1 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+  z-index: 20;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.step-rail.is-hidden { opacity: 0; }
+
+.step-rail__issue {
+  margin-right: 8px;
+  padding-right: 14px;
+  border-right: 2px solid #c9d1d9;
+  color: #0d5f9d;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+
+.step-rail__issue:empty { display: none; }
+
+.step-rail__node { display: inline-flex; align-items: center; gap: 7px; }
+
+.step-rail__dot {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #9aa4af;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.step-rail__link { width: 22px; height: 2px; background: #c9d1d9; }
+
+.step-rail__node.is-done { color: #4b5563; }
+.step-rail__node.is-done .step-rail__dot { background: #9aa4af; }
+
+.step-rail__node.is-current { color: #0d5f9d; font-size: 17px; }
+.step-rail__node.is-current .step-rail__dot {
+  width: 16px;
+  height: 16px;
+  background: #0d5f9d;
+  border-color: #0d5f9d;
+  box-shadow: 0 0 0 4px rgba(13, 95, 157, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) { .step-rail { transition: none; } }
+
+/* Stepped escalation ladder: one rung per click (fragments) */
+.reveal .slides section .fragment.rung {
+  opacity: 1;
+  visibility: inherit;
+  transition: opacity 200ms ease, color 200ms ease;
+}
+
+.reveal ol.ladder { margin-bottom: 0.3em; }
+
+.reveal ol.ladder li { margin-bottom: 0.2em; }
+
+.rung-note {
+  display: block;
+  visibility: hidden;
+  font-size: 0.6em;
+  font-weight: 400;
+  color: #4b5563;
+  line-height: 1.3;
+  margin-top: 0.1em;
+}
+
+.rung.visible .rung-note { visibility: visible; }
+
+.rung.current-fragment { color: #0d5f9d; }
+
+.reveal .slides section .fragment.rung.skipped.visible:not(.current-fragment) { opacity: 0.4; }
+
+.rung.chosen.visible:not(.current-fragment) { color: #0d5f9d; }
+
+.rung.chosen.visible:not(.current-fragment) strong { text-decoration: underline; text-underline-offset: 4px; }
