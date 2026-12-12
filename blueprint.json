@@ -1,0 +1,66 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "accessibility-checker"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/SteveJonesDev/beyond-the-audit",
+        "ref": "demo-start",
+        "path": "demo/themes/harbor"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/SteveJonesDev/beyond-the-audit",
+        "ref": "demo-start",
+        "path": "demo/themes/harbor-child"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/SteveJonesDev/beyond-the-audit",
+        "ref": "demo-start",
+        "path": "demo/plugins/tidewatch-signup"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/SteveJonesDev/beyond-the-audit",
+        "ref": "demo-start",
+        "path": "demo/plugins/demo-content"
+      },
+      "options": {
+        "activate": true
+      }
+    }
+  ]
+}

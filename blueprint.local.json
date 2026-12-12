@@ -1,0 +1,33 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "accessibility-checker"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "activateTheme",
+      "themeFolderName": "harbor-child"
+    },
+    {
+      "step": "activatePlugin",
+      "pluginPath": "demo-content/demo-content.php"
+    },
+    {
+      "step": "activatePlugin",
+      "pluginPath": "tidewatch-signup/tidewatch-signup.php"
+    }
+  ]
+}
