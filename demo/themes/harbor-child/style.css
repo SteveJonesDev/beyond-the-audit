@@ -10,3 +10,10 @@ Version: 1.0.0
 	outline: 3px solid currentColor;
 	outline-offset: 2px;
 }
+
+/* The toggle is now a real <button>: undo the browser's button styling. */
+button.menu-toggle {
+	background: none;
+	color: inherit;
+	font: inherit;
+}
