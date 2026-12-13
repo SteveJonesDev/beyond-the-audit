@@ -37,19 +37,22 @@ Note:
 
 | WCAG | Where | Finding |
 | --- | --- | --- |
-| 1.1.1 | About page | Alt text is a file name (two images) |
-| 1.4.3 | 424 pages | Text contrast below 4.5:1 |
-| 2.4.4 | About, Newsletter | Link has no text |
-| 3.3.2 | Newsletter | Email field has no label |
-| 2.4.7 | Every page | No visible keyboard focus |
+| <a href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org">1.1.1</a> | About | Alt text is a file name (two images) |
+| <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org">1.4.3</a> | 424 pages | Text contrast below 4.5:1 |
+| <a href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org">2.4.4</a> | Newsletter | Link has no text |
+| <a href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org">3.3.2</a> | Newsletter | Email field has no label |
+| <a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org">2.4.7</a> | Every page | No visible keyboard focus |
+| <a href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org">2.1.1</a> | Every page | Menu button: no keyboard access |
 
 Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
 Note:
 - Chat prompt: "Drop in chat the most common issue from your last audit"
-- Every row is fixed on stage: alt text in Act 1, contrast and focus in Act 3, the form and the link in the escalation ladder
+- Every row is fixed on stage: alt text in Act 1, contrast, focus and the menu button in Act 3, the form and the link in the escalation ladder
+- A scan can't see the last two rows: a manual audit finds them. That is the gap Act 3's keyboard slide is about
 - Expect alt text, contrast, forms: that sets up Act 1
 - An audit is a list of symptoms, not a diagnosis
+- Each WCAG number links to the W3C Understanding page for that criterion: use them to show where the wording comes from
 
 ---
 
