@@ -89,7 +89,7 @@ function demo_content_seed() {
 		'post_status'  => 'publish',
 		'post_title'   => 'Home',
 		'post_name'    => 'home',
-		'post_content' => '<!-- wp:paragraph --><p>Welcome to Harbor Fieldwork.</p><!-- /wp:paragraph -->',
+		'post_content' => '<!-- wp:paragraph --><p>Welcome to Harbor Fieldwork.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Recent field notes</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Observations from the north shore, updated weekly.</p><!-- /wp:paragraph -->',
 	] );
 	update_option( 'page_on_front', $home );
 	flush_rewrite_rules();
