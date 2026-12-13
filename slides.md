@@ -138,9 +138,13 @@ Note:
 ---
 
 ## 1. Alt text
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 1.1.1 · source: content
+<p><small>From our audit report</small></p>
+
+| WCAG | Where | Finding | Found by | Source |
+| --- | --- | --- | --- | --- |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan | Content |
 
 Note:
 - Content: fixed in the editor, not in code
@@ -214,9 +218,13 @@ Note:
 ---
 
 ## 2. Contrast
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 1.4.3 · source: the theme
+<p><small>From our audit report</small></p>
+
+| WCAG | Where | Finding | Found by | Source |
+| --- | --- | --- | --- | --- |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 425 pages | Text contrast below 4.5:1 | Scan | Theme |
 
 Note:
 - Accessibility Checker Pro: Full Site Scan
@@ -333,9 +341,14 @@ Note:
 ---
 
 ## 3. No visible focus
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 2.4.7 and 2.1.1 · source: the theme · found by hand
+<p><small>From our audit report</small></p>
+
+| WCAG | Where | Finding | Found by | Source |
+| --- | --- | --- | --- | --- |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | All pages | No visible keyboard focus | Manual | Theme |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org, opens in a new window">2.1.1</a> | All pages | Menu button: no keyboard access | Manual | Theme |
 
 Note:
 - This is the manual audit
@@ -426,9 +439,13 @@ Note:
 ---
 
 ## 4. Missing label
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 3.3.2 · source: a plugin we can't edit
+<p><small>From our audit report</small></p>
+
+| WCAG | Where | Finding | Found by | Source |
+| --- | --- | --- | --- | --- |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan | Plugin |
 
 Note:
 - Third-party code
@@ -540,9 +557,13 @@ Note:
 ---
 
 ## 5. Empty link, fixed by AI
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 2.4.4 · sources: content and a plugin
+<p><small>From our audit report</small></p>
+
+| WCAG | Where | Finding | Found by | Source |
+| --- | --- | --- | --- | --- |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | 2 pages | Link has no text | Scan | Content and plugin |
 
 Note:
 - Same framework, run by an agent
