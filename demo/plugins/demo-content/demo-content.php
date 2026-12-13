@@ -40,7 +40,7 @@ function demo_content_seed() {
 	update_option( 'blogdescription', 'Books, programs and a place for everyone' );
 	update_option( 'permalink_structure', '/%postname%/' );
 
-	// Mode 1: one page, two images whose alt text is a file name. One is
+	// Alt text section: one page, two images whose alt text is a file name. One is
 	// informative, one is decorative, so the right fixes differ.
 	$photo   = demo_content_image( 'IMG_4021-final-v2.png' );
 	$divider = demo_content_image( 'divider-wave-2.png' );
@@ -70,7 +70,7 @@ function demo_content_seed() {
 		'post_content' => '<!-- wp:paragraph --><p>Every announcement from the library, newest first.</p><!-- /wp:paragraph -->',
 	] );
 
-	// Mode 2/3: hundreds of pages that all inherit the same theme-level cause.
+	// Contrast section: hundreds of pages that all inherit the same theme-level cause.
 	$subjects = [ 'New arrivals', 'Book club pick', 'Story time', 'Author talk', 'Chess club', 'Resume help', 'Tax help', 'Teen night', 'Local history', 'Seed library' ];
 	for ( $i = 1; $i <= DEMO_POST_COUNT; $i++ ) {
 		$subject = $subjects[ $i % count( $subjects ) ];

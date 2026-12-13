@@ -94,4 +94,4 @@ rebuild starts from nothing.
 ## Record the result
 
 Note which behaviors matched, which failed, and what you changed in the Skill. Keep the transcript:
-it is also good material for the Mode 4 slides.
+it is also good material for the AI section.

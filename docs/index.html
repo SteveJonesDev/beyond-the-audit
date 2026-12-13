@@ -49,7 +49,7 @@ By the end of the talk: **zero of both**.
 
 1. Where WordPress accessibility issues actually come from
 2. A repeatable framework for taking any audit item to a verified fix
-3. That framework applied four ways: browser extension, plugin, by hand, and AI
+3. That framework applied to each finding, with a browser extension, a plugin, by hand, and AI
 
 ---
 
@@ -103,10 +103,10 @@ Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
 ---
 
-## <span class="r-fit-text">Mode 1: Single page</span>
+## <span class="r-fit-text">1. Alt text</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With a browser extension.
+WCAG 1.1.1 · found with a browser extension: WAVE
 
 ---
 
@@ -181,10 +181,10 @@ All free, all in the browser, all scoped to **the page you're looking at**.
 
 ---
 
-## <span class="r-fit-text">Mode 2: The whole site</span>
+## <span class="r-fit-text">2. Contrast</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With a WordPress plugin: **Accessibility Checker**.
+WCAG 1.4.3 · found with a plugin: Accessibility Checker
 
 ---
 
@@ -214,32 +214,6 @@ With a WordPress plugin: **Accessibility Checker**.
 - Pages with no form or special block fail too, so **not a plugin**
 - The failing text is the same on every page: footer, post date
 - **Layer: the theme**
-
----
-
-## Fix it: hand off to the theme
-<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-- The plugin found the layer: **the theme**
-- It reports and measures. It doesn't edit your theme's colors
-- Its quick fixes are a bandage: the root stays in the theme
-- So the fix is a theme change: that's **Mode 3**
-
----
-
-## Verify it: rescan the whole site
-<!-- .slide: data-step="verify" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-1. Run the Full Site Scan again
-2. The plugin compares it with the previous scan
-3. Then check by hand: a green scan isn't proof
-
----
-
-## <span class="r-fit-text">Mode 3: The root</span>
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-Fixed by hand.
 
 ---
 
@@ -281,45 +255,82 @@ Fixed by hand.
 
 ### <span class="r-fit-text">One change. 855 issues closed.</span>
 
-1. Rescan the site
-2. Tab through a page with the keyboard
+1. Rescan the whole site
+2. The plugin compares it with the previous scan
+3. Then check by hand: a green scan isn't proof
+
+---
+
+## <span class="r-fit-text">3. Keyboard</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+WCAG 2.4.7 and 2.1.1 · found by hand
 
 ---
 
 ## A green scan. A broken keyboard.
-<!-- .slide: data-step="verify" data-issue="Keyboard focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="understand" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+- Press **Tab** through the page: no visible focus
+- The **Menu** button never gets focus, so a keyboard user can't open the menu
+- No scanner reports either one
+
+---
+
+## Trace it: two causes in the theme
+<!-- .slide: data-step="trace" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```css
-/* Parent theme's reset: no scanner sees this */
+/* Parent style.css */
 :focus { outline: none; }
 ```
 
+```html
+<!-- Parent header.php -->
+<div class="menu-toggle" id="menu-toggle">Menu</div>
+```
+
+- A reset removes the focus ring on **every** element
+- A `<div>` has no keyboard access and no expanded state
+
+---
+
+## Fix it in the child theme
+<!-- .slide: data-step="fix" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
 ```css
-/* Child theme */
+/* harbor-child/style.css */
 :focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 2px;
 }
 ```
 
+```html
+<!-- harbor-child/header.php -->
+<button type="button" class="menu-toggle"
+  id="menu-toggle" aria-expanded="false"
+  aria-controls="primary-menu">Menu</button>
+```
+
+- A real `<button>` gets Tab, Enter and Space for free
+- A small script keeps `aria-expanded` current
+
 ---
 
-## Same flag, different cause
-<!-- .slide: data-step="trace" data-issue="Empty link" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## Verify it: use the keyboard
+<!-- .slide: data-step="verify" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
-    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
-    <p>Same rule. Two layers. Two different fixes.</p>
-  </div>
-</div>
+1. Tab through the page: every link and the Menu button shows a ring
+2. On Menu: Enter or Space opens it, and a screen reader says "expanded"
+3. Don't trust the scan here: use the keys
+
+---
+
+## <span class="r-fit-text">4. Plugin form</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+WCAG 3.3.2 and 2.4.4 · a plugin we can't edit
 
 ---
 
@@ -337,6 +348,25 @@ Fixed by hand.
     <p>The email field has <strong>only a placeholder</strong>. The RSS icon has <strong>no text</strong>.</p>
     <p>It's a plugin. We can't edit it, and an update would overwrite us.</p>
     <p><strong>→ Check for a setting, then a filter</strong></p>
+  </div>
+</div>
+
+---
+
+## Same flag, different cause
+<!-- .slide: data-step="trace" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+<div class="example-row stacked">
+  <div class="example-image">
+    <div class="browser-frame">
+      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
+      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
+    </div>
+  </div>
+  <div class="example-text">
+    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
+    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
+    <p>Same rule. Two layers. Two different fixes.</p>
   </div>
 </div>
 
@@ -384,10 +414,10 @@ add_filter( 'tidewatch_signup_rss_label',
 
 ---
 
-## <span class="r-fit-text">Mode 4: At scale</span>
+## <span class="r-fit-text">5. At scale</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With AI and a remediation Skill.
+All of it again, with AI and the Skill
 
 ---
 
@@ -438,10 +468,10 @@ Does it **follow the framework**, or just **patch symptoms**?
 
 ---
 
-## Choosing the mode
+## Choosing the tool
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-| Mode | Best for | Watch out for |
+| Tool | Best for | Watch out for |
 | --- | --- | --- |
 | Browser extension | One page, quick diagnosis | Can't see patterns |
 | WordPress plugin | Sitewide patterns, monitoring | Auto-fixes can hide the cause |
@@ -480,8 +510,7 @@ Does it **follow the framework**, or just **patch symptoms**?
 - The demo site's theme, plugin and content, to run in any WordPress install
 - Every fix as its own commit, with how it was verified
 - The remediation Skill for your AI agent
-- Bonus: the mobile menu toggle fix, as its own commit
-- Modes 2 and 4 use Accessibility Checker Pro; the framework works with any scanner
+- Contrast and AI use Accessibility Checker Pro. Any scanner works
 
 ---
 

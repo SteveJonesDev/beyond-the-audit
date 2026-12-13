@@ -53,7 +53,7 @@ Note:
 
 1. Where WordPress accessibility issues actually come from
 2. A repeatable framework for taking any audit item to a verified fix
-3. That framework applied four ways: browser extension, plugin, by hand, and AI
+3. That framework applied to each finding, with a browser extension, a plugin, by hand, and AI
 
 Note:
 - Skip the why: they know
@@ -94,7 +94,7 @@ Note:
 
 Note:
 - Tease: one theme color, hundreds of failures
-- Hold it for Mode 3: The root
+- Hold it for the Contrast section
 
 ---
 
@@ -132,14 +132,15 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Mode 1: Single page</span>
+## <span class="r-fit-text">1. Alt text</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With a browser extension.
+WCAG 1.1.1 · found with a browser extension: WAVE
 
 Note:
-- Free tools, vendor-neutral
-- Zoom browser to 150 to 200%
+- One page, one tool
+- Free and vendor-neutral
+- Zoom the browser to 150 to 200%
 
 ---
 
@@ -244,10 +245,10 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Mode 2: The whole site</span>
+## <span class="r-fit-text">2. Contrast</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With a WordPress plugin: **Accessibility Checker**.
+WCAG 1.4.3 · found with a plugin: Accessibility Checker
 
 Note:
 - Accessibility Checker Pro: Full Site Scan
@@ -292,47 +293,7 @@ Note:
 - Question: where does this contrast problem live?
 - Every page, same text: theme
 - Say the number: 855
-- Next: the fix
-
----
-
-## Fix it: hand off to the theme
-<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-- The plugin found the layer: **the theme**
-- It reports and measures. It doesn't edit your theme's colors
-- Its quick fixes are a bandage: the root stays in the theme
-- So the fix is a theme change: that's **Mode 3**
-
-Note:
-- The plugin finds and measures, you fix
-- Bandage: root cause still there, report it upstream
-- The fix itself comes next mode
-
----
-
-## Verify it: rescan the whole site
-<!-- .slide: data-step="verify" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-1. Run the Full Site Scan again
-2. The plugin compares it with the previous scan
-3. Then check by hand: a green scan isn't proof
-
-Note:
-- One scan covers all 425 pages
-- Scan checks code, not people
-- We'll run it after the fix in Mode 3
-
----
-
-## <span class="r-fit-text">Mode 3: The root</span>
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-Fixed by hand.
-
-Note:
-- Plugin told us where and how big
-- Now fix it where it starts
+- Layer first, then the exact line
 
 ---
 
@@ -349,7 +310,7 @@ Note:
 - Same color, every page → one cause
 
 Note:
-- Trace 2: which line
+- Now the exact line
 - Read the code aloud
 - DevTools on footer, search theme for the slug
 - Query Monitor if it's not this easy
@@ -387,59 +348,118 @@ Note:
 
 ### <span class="r-fit-text">One change. 855 issues closed.</span>
 
-1. Rescan the site
-2. Tab through a page with the keyboard
+1. Rescan the whole site
+2. The plugin compares it with the previous scan
+3. Then check by hand: a green scan isn't proof
 
 Note:
 - THE moment: pause after the rescan
-- 862 issues on 425 pages, then zero
-- Then tab through the page
+- One scan, 425 pages, contrast to zero
+- Next: what a scan can't see
+
+---
+
+## <span class="r-fit-text">3. Keyboard</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+WCAG 2.4.7 and 2.1.1 · found by hand
+
+Note:
+- No scanner reports these
+- Resize the window narrow for the Menu button
+- Two people-found items from the audit
 
 ---
 
 ## A green scan. A broken keyboard.
-<!-- .slide: data-step="verify" data-issue="Keyboard focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="understand" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+- Press **Tab** through the page: no visible focus
+- The **Menu** button never gets focus, so a keyboard user can't open the menu
+- No scanner reports either one
+
+Note:
+- Do it live: Tab, nothing shows
+- Narrow window: Tab skips Menu
+- 2.4.7 focus visible, 2.1.1 keyboard
+- Found by hand, not by the scan
+
+---
+
+## Trace it: two causes in the theme
+<!-- .slide: data-step="trace" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```css
-/* Parent theme's reset: no scanner sees this */
+/* Parent style.css */
 :focus { outline: none; }
 ```
 
+```html
+<!-- Parent header.php -->
+<div class="menu-toggle" id="menu-toggle">Menu</div>
+```
+
+- A reset removes the focus ring on **every** element
+- A `<div>` has no keyboard access and no expanded state
+
+Note:
+- Layer: the theme
+- Inspect the Menu: it's a div
+- Both fixes go in the child theme
+
+---
+
+## Fix it in the child theme
+<!-- .slide: data-step="fix" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
 ```css
-/* Child theme */
+/* harbor-child/style.css */
 :focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 2px;
 }
 ```
 
+```html
+<!-- harbor-child/header.php -->
+<button type="button" class="menu-toggle"
+  id="menu-toggle" aria-expanded="false"
+  aria-controls="primary-menu">Menu</button>
+```
+
+- A real `<button>` gets Tab, Enter and Space for free
+- A small script keeps `aria-expanded` current
+
 Note:
-- Tab: nothing shows focus
-- Scan green, page unusable
-- Fix lives in the child theme
+- Child header.php replaces the parent's
+- Never edit the parent
+- Ladder rung 2: an override from our own code
 
 ---
 
-## Same flag, different cause
-<!-- .slide: data-step="trace" data-issue="Empty link" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## Verify it: use the keyboard
+<!-- .slide: data-step="verify" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
-    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
-    <p>Same rule. Two layers. Two different fixes.</p>
-  </div>
-</div>
+1. Tab through the page: every link and the Menu button shows a ring
+2. On Menu: Enter or Space opens it, and a screen reader says "expanded"
+3. Don't trust the scan here: use the keys
 
 Note:
-- Why Trace comes before Fix
-- Content: edit in editor. Plugin: the ladder, soon
+- Real key presses, not clicks
+- Screen reader: "Menu, button, collapsed"
+- The scan was green before and after
+
+---
+
+## <span class="r-fit-text">4. Plugin form</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+WCAG 3.3.2 and 2.4.4 · a plugin we can't edit
+
+Note:
+- Third-party code
+- Never edit the plugin
+- Use its own hooks
 
 ---
 
@@ -463,6 +483,29 @@ Note:
 Note:
 - Plugin we don't own
 - Next: where the ladder says to look
+
+---
+
+## Same flag, different cause
+<!-- .slide: data-step="trace" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+<div class="example-row stacked">
+  <div class="example-image">
+    <div class="browser-frame">
+      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
+      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
+    </div>
+  </div>
+  <div class="example-text">
+    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
+    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
+    <p>Same rule. Two layers. Two different fixes.</p>
+  </div>
+</div>
+
+Note:
+- Why Trace comes before Fix
+- Content: edit in editor. Plugin: the ladder, soon
 
 ---
 
@@ -523,14 +566,14 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Mode 4: At scale</span>
+## <span class="r-fit-text">5. At scale</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With AI and a remediation Skill.
+All of it again, with AI and the Skill
 
 Note:
-- Chat: "Who's tried AI for remediation? Trust it?"
-- Same site, same prompt, with and without the Skill
+- Same framework, run by an agent
+- Plugin scan data through MCP
 
 ---
 
@@ -598,10 +641,10 @@ Note:
 
 ---
 
-## Choosing the mode
+## Choosing the tool
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-| Mode | Best for | Watch out for |
+| Tool | Best for | Watch out for |
 | --- | --- | --- |
 | Browser extension | One page, quick diagnosis | Can't see patterns |
 | WordPress plugin | Sitewide patterns, monitoring | Auto-fixes can hide the cause |
@@ -649,8 +692,7 @@ Note:
 - The demo site's theme, plugin and content, to run in any WordPress install
 - Every fix as its own commit, with how it was verified
 - The remediation Skill for your AI agent
-- Bonus: the mobile menu toggle fix, as its own commit
-- Modes 2 and 4 use Accessibility Checker Pro; the framework works with any scanner
+- Contrast and AI use Accessibility Checker Pro. Any scanner works
 
 Note:
 - Link in chat again
