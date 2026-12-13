@@ -31,6 +31,19 @@ Note:
 
 ---
 
+## What we'll cover
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+1. Where WordPress accessibility issues actually come from
+2. A repeatable method for taking any audit item to a verified fix
+3. That method applied four ways: browser extension, plugin, by hand, and AI
+
+Note:
+- Skip the why: they know
+- Issues lead, tools follow
+
+---
+
 ## Our audit report
 <!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
@@ -52,19 +65,6 @@ Note:
 - Target 2.2 AA: A and AA both count
 - Walk through the table row by row
 - Chat: "Most common issue in your last audit?"
-
----
-
-## What we'll cover
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-1. Where WordPress accessibility issues actually come from
-2. A repeatable method for taking any audit item to a verified fix
-3. That method applied four ways: browser extension, plugin, by hand, and AI
-
-Note:
-- Skip the why: they know
-- Issues lead, tools follow
 
 ---
 
