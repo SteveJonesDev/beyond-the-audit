@@ -196,7 +196,8 @@ Note:
 - `wp-image-4`: it came from the Media Library
 - Read the `alt=`: it's the file name
 - Class names are a first clue, not proof
-- One page: likely content. Every page: likely template or plugin
+- One page: likely content, e.g. `wp-block-image`
+- Every page: likely theme or plugin, e.g. `menu-toggle` (theme), `tidewatch-rss` (plugin)
 
 ---
 
