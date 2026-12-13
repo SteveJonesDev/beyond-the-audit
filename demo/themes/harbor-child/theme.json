@@ -7,7 +7,7 @@
         { "slug": "ink",    "name": "Ink",    "color": "#1b1f23" },
         { "slug": "paper",  "name": "Paper",  "color": "#ffffff" },
         { "slug": "accent", "name": "Accent", "color": "#0b5fcc" },
-        { "slug": "muted",  "name": "Muted",  "color": "#9aa0a6" }
+        { "slug": "muted",  "name": "Muted",  "color": "#9aa0a6", "_fixed": "#595f66" }
       ]
     }
   }
