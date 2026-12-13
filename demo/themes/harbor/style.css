@@ -9,7 +9,7 @@ Text Domain: harbor
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; font: 1.125rem/1.6 system-ui, sans-serif; color: var(--wp--preset--color--ink); background: var(--wp--preset--color--paper); }
 a { color: var(--wp--preset--color--accent); }
-:focus { outline: none; }
+:focus { outline: none; } /* <-- FIND ME: this removes the focus ring everywhere */
 
 .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 1rem 1.5rem; border-bottom: 1px solid #d0d7de; }
 .site-title { font-size: 1.5rem; font-weight: 700; text-decoration: none; color: inherit; }
