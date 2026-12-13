@@ -124,10 +124,10 @@ Note:
 - **Verify:** prove the barrier is gone, not just that the scan went green
 
 Note:
-- Understand: **who**, **impact**
-- Trace: **where**, **layer**
-- Fix: **source**, **durable**
-- Verify: **prove**, **real use**
+- Understand: **who** (keyboard user)
+- Trace: **where** (plugin)
+- Fix: **source** (filter)
+- Verify: **prove** (Tab key)
 - "The tools change. The framework doesn't." Repeat at the close
 
 ---
