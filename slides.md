@@ -268,14 +268,14 @@ Note:
   </div>
   <div class="example-text">
     <p><strong>855 instances. 425 pages.</strong></p>
-    <p>Every page has it. One cause, not 855 problems.</p>
+    <p>Low-contrast text is hard to read for people with low vision.</p>
   </div>
 </div>
 
 Note:
 - Read the numbers aloud
 - 855 vs 1 or 2 for everything else
-- Every page = a shared cause
+- Ask: what does 425 pages tell you?
 
 ---
 
@@ -289,6 +289,7 @@ Note:
 Confirm with Health Check &amp; Troubleshooting mode or a default theme.
 
 Note:
+- Trace 1: which layer
 - Troubleshooting mode: your session only
 - Nobody else sees the change
 
@@ -355,6 +356,7 @@ Fixed by hand.
 Note:
 - Plugin told us where and how big
 - Now fix it where it starts
+- Trace 2: which line
 
 ---
 
