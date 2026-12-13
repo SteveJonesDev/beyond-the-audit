@@ -288,9 +288,10 @@ Note:
 
 Note:
 - Trace 1: which layer
-- If asked how to confirm: Health Check plugin's troubleshooting mode
-- It changes your session only, visitors see nothing
-- Never switch things off on a live site
+- Every page: theme. Ours: 425 pages of contrast
+- One page: content. Ours: the About image
+- One block or form: plugin. Ours: the newsletter
+- If asked to confirm: Health Check troubleshooting, session only
 
 ---
 
