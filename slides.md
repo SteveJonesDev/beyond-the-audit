@@ -263,17 +263,19 @@ Note:
   <div class="example-image">
     <div class="browser-frame">
       <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/02-sitewide-report.png" alt="The Accessibility Checker Issues Explorer grouped by check type. Insufficient Color Contrast has 855 instances on 425 pages. Empty Link has 2 instances, ARIA Hidden 2, Missing Form Label 1 and Empty Paragraph Tag 1.">
+      <img src="img/02-sitewide-report-marked.png" alt="The Accessibility Checker Issues Explorer grouped by check type. Insufficient Color Contrast is outlined in red: 855 instances on 425 pages. Empty Link has 2 instances, ARIA Hidden 2, Missing Form Label 1 and Empty Paragraph Tag 1.">
     </div>
   </div>
   <div class="example-text">
-    <p>Group by <strong>check type</strong>. Compare <strong>instances</strong> and <strong>pages</strong>.</p>
-    <p>The shape of the report is the first clue.</p>
+    <p><strong>855 instances. 425 pages.</strong></p>
+    <p>Every page has it. One cause, not 855 problems.</p>
   </div>
 </div>
 
 Note:
 - Read the numbers aloud
+- 855 vs 1 or 2 for everything else
+- Every page = a shared cause
 
 ---
 
