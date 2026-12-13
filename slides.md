@@ -94,7 +94,7 @@ Note:
 
 Note:
 - Tease: one theme color, hundreds of failures
-- Hold it for Act 3
+- Hold it for Part 3
 
 ---
 
@@ -129,7 +129,7 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Act 1: One page</span>
+## <span class="r-fit-text">Part 1: One page</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With a browser extension.
@@ -223,7 +223,7 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Act 2: The whole site</span>
+## <span class="r-fit-text">Part 2: The whole site</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With a WordPress plugin.
@@ -302,7 +302,7 @@ Note:
 - 854 contrast failures, 424 pages
 - Whole scan: 862. The other 8 are planted
 - One parent theme palette value
-- Plant it, pay off in Act 3
+- Plant it, pay off in Part 3
 
 ---
 
@@ -323,7 +323,7 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Act 3: The root</span>
+## <span class="r-fit-text">Part 3: The root</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 Fixed by hand.
@@ -491,7 +491,7 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Act 4: At scale</span>
+## <span class="r-fit-text">Part 4: At scale</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With AI and a remediation Skill.
@@ -618,7 +618,7 @@ Note:
 - Every fix as its own commit, with how it was verified
 - The remediation Skill for your AI agent
 - Bonus: the mobile menu toggle fix, as its own commit
-- Acts 2 and 4 use Accessibility Checker Pro; the framework works with any scanner
+- Parts 2 and 4 use Accessibility Checker Pro; the framework works with any scanner
 
 Note:
 - Link in chat again
