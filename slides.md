@@ -124,6 +124,10 @@ Note:
 - **Verify:** prove the barrier is gone, not just that the scan went green
 
 Note:
+- Understand: **who**
+- Trace: **where**
+- Fix: **source**
+- Verify: **prove**
 - "The tools change. The framework doesn't." Repeat at the close
 
 ---
