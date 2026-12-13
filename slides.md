@@ -212,12 +212,9 @@ Note:
 - Fix the **process**, not just the page: who uploads, and what do they know?
 
 Note:
-- Only a person knows what the image is for
 - Photo alt: "Shelves of books at Harbor Public Library"
 - Divider alt: leave empty
-- Empty alt trips "needs review": dismiss it
 - Dismiss reason: "Decorative divider: empty alt is intentional"
-- Media Library alt fills in on insert only
 
 ---
 
