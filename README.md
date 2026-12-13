@@ -55,3 +55,9 @@ npm install
 npm run dev     # live preview
 npm run build   # static copy in docs/, speaker notes stripped
 ```
+
+## License
+
+The code, the demo site, the Skill and the slides are licensed under the [GNU General Public License, version 2 or later](LICENSE) (GPL-2.0-or-later).
+
+The Equalize Digital logo and brand images in `img/` are not covered by that license and are not licensed for reuse.
