@@ -98,7 +98,7 @@ Note:
 
 ---
 
-## Where WordPress issues start
+## The layers where issues start
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. **Content:** what editors type and upload
@@ -109,7 +109,7 @@ Note:
 
 Note:
 - A map, not a model to memorize
-- Where it starts decides the fix
+- The layer decides the fix
 
 ---
 
@@ -279,19 +279,19 @@ Note:
 
 ---
 
-## Trace with patterns
+## Trace it: which layer?
 <!-- .slide: data-step="trace" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-- Same issue on **every page** → template or theme
-- Same issue on **one page** → content
-- Same issue on **pages using one block or form** → plugin
+- Contrast fails on **425 of 425 pages**
+- Not one page, so **not content**
+- Pages with no form or special block fail too, so **not a plugin**
+- The failing text is the same on every page: footer, post date
+- **Layer: the theme**
 
 Note:
-- Question: where does this problem live?
-- On every page, like our contrast: the theme
-- On one page, like the About image: the content
-- On one form, like the newsletter: a plugin
-- Next slide: a second look, with a different issue
+- Question: where does this contrast problem live?
+- Every page, same text: theme
+- Next: find the exact line
 
 ---
 
@@ -623,7 +623,7 @@ Note:
 ## Key takeaways
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-1. Where an issue comes from decides how you fix it
+1. The layer an issue comes from decides how you fix it
 2. **Understand → Trace → Fix → Verify** works with any tool
 3. Fix at the source: one change can close hundreds of issues
 4. Verify with people, not just scanners
