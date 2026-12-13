@@ -356,7 +356,6 @@ Fixed by hand.
 Note:
 - Plugin told us where and how big
 - Now fix it where it starts
-- Trace 2: which line
 
 ---
 
@@ -373,6 +372,7 @@ Note:
 - Same color, every page → one cause
 
 Note:
+- Trace 2: which line
 - Read the code aloud
 - DevTools on footer, search theme for the slug
 - Query Monitor if it's not this easy
