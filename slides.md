@@ -171,7 +171,6 @@ Note:
   <div class="example-text">
     <p>One alt text is <code>IMG_4021-final-v2.png</code>. The other is <code>divider-wave-2.png</code>.</p>
     <p>The tool flags both the same way. <strong>They need different fixes.</strong></p>
-    <p><strong>→ Understand</strong></p>
   </div>
 </div>
 
@@ -249,7 +248,6 @@ Note:
   <div class="example-text">
     <p>Sort by <strong>count</strong>, then by <strong>pages affected</strong>.</p>
     <p>The shape of the report is the first clue.</p>
-    <p><strong>→ Understand</strong></p>
   </div>
 </div>
 
