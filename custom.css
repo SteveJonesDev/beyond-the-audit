@@ -321,3 +321,9 @@
 /* The audit report table has four columns: scale it so each row stays on one line. */
 .reveal .slides section.audit-table table { font-size: 0.7em; }
 .reveal .slides section.audit-table th { white-space: nowrap; }
+
+.example-row .example-text ol {
+  margin: 0;
+  padding-left: 1.4em;
+  display: block;
+}

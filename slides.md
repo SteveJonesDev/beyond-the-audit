@@ -220,11 +220,24 @@ Note:
 ## Verify it
 <!-- .slide: data-step="verify" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-1. Rerun WAVE: the alerts are gone
-2. Rescan: the divider no longer raises a warning, because it's marked **decorative**
-3. Listen with a screen reader: does the alt text say what the image is for?
+<div class="example-row">
+  <div class="example-image">
+    <div class="browser-frame">
+      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
+      <img src="img/01-wave-about-fixed.png" alt="The About page in WAVE after the fix. The photo now shows its alt text, Shelves of books at Harbor Public Library, with no alert icon. The divider shows an ARIA icon and role equals none, meaning it is marked decorative.">
+    </div>
+  </div>
+  <div class="example-text">
+    <ol>
+      <li>Rerun WAVE: the alerts are gone</li>
+      <li>Rescan: the divider is <strong>decorative</strong>, so no warning</li>
+      <li>Listen with a screen reader: does the alt say what the image is for?</li>
+    </ol>
+  </div>
+</div>
 
 Note:
+- WAVE: photo shows its alt, divider shows `role="none"`
 - Decorative is a person's call, never a way to lower the count
 - "image" passes the scan and is still useless
 - Extension sees one page, not the other 423
