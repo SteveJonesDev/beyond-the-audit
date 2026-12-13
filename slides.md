@@ -212,8 +212,9 @@ Note:
 - Fix the **process**, not just the page: who uploads, and what do they know?
 
 Note:
+- Fix the block (this page), then the Media Library (next insert)
 - Photo alt: "Shelves of books at Harbor Public Library"
-- Divider alt: leave empty
+- Divider alt: leave empty, in both
 - Dismiss reason: "Decorative divider: empty alt is intentional"
 
 ---
