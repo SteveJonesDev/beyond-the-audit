@@ -34,6 +34,8 @@ Note:
 ## Our audit report
 <!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
+<p><small>Target: <strong>WCAG 2.2 AA</strong></small></p>
+
 | WCAG | Where | Finding | Found by |
 | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan |
@@ -46,8 +48,9 @@ Note:
 Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
 Note:
-- Our audit report: we work through all six
-- Point at the last column: scan found 4, a person found 2
+- We'll work through all six
+- Target 2.2 AA: A and AA both count
+- Walk through the table row by row
 - Chat: "Most common issue in your last audit?"
 
 ---
