@@ -593,8 +593,15 @@ Note:
 - The two **ARIA hidden** warnings sit on the same icons
 - It works from scan data, not guesses
 
+```text
+Use the wp-a11y-remediation skill. Fix the Empty link
+issues on http://localhost:8900. Before you change
+anything, tell me the source of each and your plan.
+```
+
 Note:
-- One-sentence prompt, said out loud
+- Type this prompt, and read it out loud:
+  "Use the wp-a11y-remediation skill. Fix the Empty link issues on http://localhost:8900. Before you change anything, tell me the source of each and your plan."
 - Narrate each call: "It's asking the scanner what is wrong"
 - Show the result that matters, not the log
 
