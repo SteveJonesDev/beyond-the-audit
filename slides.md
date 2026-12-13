@@ -52,8 +52,8 @@ Note:
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Where WordPress accessibility issues actually come from
-2. A repeatable method for taking any audit item to a verified fix
-3. That method applied four ways: browser extension, plugin, by hand, and AI
+2. A repeatable framework for taking any audit item to a verified fix
+3. That framework applied four ways: browser extension, plugin, by hand, and AI
 
 Note:
 - Skip the why: they know
@@ -125,7 +125,7 @@ Note:
 
 Note:
 - Same four words as the talk description
-- "The tools change. The method doesn't." Repeat at the close
+- "The tools change. The framework doesn't." Repeat at the close
 
 ---
 
@@ -554,7 +554,7 @@ Note:
 ## How to judge any AI remediation tool
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-Does it **follow a method**, or just **patch symptoms**?
+Does it **follow the framework**, or just **patch symptoms**?
 
 - Does it understand the barrier?
 - Does it trace it to the source?
@@ -618,7 +618,7 @@ Note:
 - Every fix as its own commit, with how it was verified
 - The remediation Skill for your AI agent
 - Bonus: the mobile menu toggle fix, as its own commit
-- Acts 2 and 4 use Accessibility Checker Pro; the method works with any scanner
+- Acts 2 and 4 use Accessibility Checker Pro; the framework works with any scanner
 
 Note:
 - Link in chat again
