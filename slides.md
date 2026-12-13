@@ -295,29 +295,6 @@ Note:
 
 ---
 
-## Same flag, different cause
-<!-- .slide: data-step="trace" data-issue="Empty link" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
-    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
-    <p>Same rule. Two layers. Two different fixes.</p>
-  </div>
-</div>
-
-Note:
-- Why Trace comes before Fix
-- Content: edit in editor. Plugin: the ladder, soon
-
----
-
 ## <span class="r-fit-text">Remember this number: 855</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
@@ -434,6 +411,29 @@ Note:
 - Tab: nothing shows focus
 - Scan green, page unusable
 - Fix lives in the child theme
+
+---
+
+## Same flag, different cause
+<!-- .slide: data-step="trace" data-issue="Empty link" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+<div class="example-row stacked">
+  <div class="example-image">
+    <div class="browser-frame">
+      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
+      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
+    </div>
+  </div>
+  <div class="example-text">
+    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
+    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
+    <p>Same rule. Two layers. Two different fixes.</p>
+  </div>
+</div>
+
+Note:
+- Why Trace comes before Fix
+- Content: edit in editor. Plugin: the ladder, soon
 
 ---
 
