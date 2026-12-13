@@ -15,10 +15,10 @@ A fictional site, "Harbor", with accessibility issues planted on purpose.
 
 ### Read the fixes as a walkthrough
 
-The git history is the walkthrough. The `demo-start` tag is the broken site. Each commit after it is one fix: where the issue comes from, the fix, and how it was verified (including what was not checked).
+The `main` branch is the broken site. The `fixed` branch adds one commit per fix: where the issue comes from, the fix, and how it was verified.
 
 ```
-git log --oneline demo-start..main
+git log --oneline main..fixed
 ```
 
 ### Run it
@@ -30,11 +30,11 @@ npm install
 npm run env:up      # site at http://localhost:8900  (admin / password)
 npm run env:stop
 npm run env:reset   # rebuild from scratch
-npm run demo:start  # reset to the starting point: broken child theme, About page with file-name alt text
-npm run demo:fixed  # the finished state (child theme fixes)
+npm run demo:start  # back to the broken start (main): child theme as committed, About page with file-name alt text
+npm run demo:fixed  # the child theme from the fixed branch (every fix applied)
 ```
 
-`demo:start` refuses to run if the child theme has uncommitted changes. Run `npm run demo:fixed && npm run demo:start`. It resets the About page too (`npm run demo:reset-content` does only that). Run a Full Site Scan afterwards so the stored scan results match the site.
+Run these from `main`. `demo:start` discards edits in the child theme folder. It resets the About page too (`npm run demo:reset-content` does only that). Run a Full Site Scan afterwards so the stored scan results match the site.
 
 It installs the free Accessibility Checker, activates the `harbor-child` theme and both plugins, and seeds the content. The free plugin scans one post at a time in the editor.
 

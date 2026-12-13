@@ -1,14 +1,21 @@
 #!/usr/bin/env bash
-# Switch the child theme between the broken starting point and the fixed result.
-#   scripts/demo-state.sh start   -> harbor-child exactly as at the demo-start tag
-#   scripts/demo-state.sh fixed   -> harbor-child as committed on this branch (discards live edits)
-#   scripts/demo-state.sh content -> About page back to its seeded state (file-name alt text on both images)
-# 'start' also resets the About page, so one command puts the whole site back at the starting point.
+# Switch the demo site between the broken starting point and the fixed result.
+#   scripts/demo-state.sh start   -> harbor-child as on main (broken), and the About page reset
+#   scripts/demo-state.sh fixed   -> harbor-child with every fix from the 'fixed' branch
+#   scripts/demo-state.sh content -> only the About page, back to its seeded state
+# Run it from the main branch. Both 'start' and 'fixed' DISCARD edits in the child theme folder.
 # wp-env mounts the folder, so the running site changes immediately.
-# The folder is emptied, not removed: it is a Docker mount point.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 path=demo/themes/harbor-child
+
+require_main() {
+  local branch
+  branch=$(git branch --show-current)
+  if [ "$branch" != "main" ]; then
+    echo "Run this from the main branch (you are on '$branch')."; exit 1
+  fi
+}
 
 reset_content() {
   if npx --yes @wordpress/env run cli wp eval-file wp-content/plugins/demo-content/reset-about.php; then
@@ -20,19 +27,18 @@ reset_content() {
 
 case "${1:-}" in
   start)
-    if [ -n "$(git status --porcelain -- $path)" ]; then
-      echo "Uncommitted changes in $path. Run '$0 fixed' first (this discards them)."; exit 1
-    fi
-    find "$path" -mindepth 1 -delete   # empty it; the folder itself is a mount point
-    git checkout demo-start -- "$path"
-    echo "harbor-child is now at demo-start (broken). Staged in git; run '$0 fixed' to go back."
+    require_main
+    git reset -q HEAD -- "$path"
+    git checkout -q HEAD -- "$path"
+    git clean -fdq -- "$path"            # drop files added by the fixes
+    echo "harbor-child is back to the broken start (main)."
     reset_content
     ;;
   fixed)
-    git reset -q HEAD -- "$path" || true
-    find "$path" -mindepth 1 -delete   # empty it; the folder itself is a mount point
-    git checkout HEAD -- "$path"
-    echo "harbor-child is back to the committed fixed state."
+    require_main
+    git checkout -q fixed -- "$path"
+    git reset -q HEAD -- "$path"         # leave the fixes as plain edits, not staged
+    echo "harbor-child has every fix from the 'fixed' branch. 'start' goes back."
     ;;
   content)
     reset_content
