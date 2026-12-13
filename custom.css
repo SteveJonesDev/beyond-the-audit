@@ -317,3 +317,7 @@
 
 /* Keep the slide number clear of the nav buttons. */
 .reveal .slide-number { right: 116px; bottom: 22px; }
+
+/* The audit report table has four columns: scale it so each row stays on one line. */
+.reveal .slides section.audit-table table { font-size: 0.7em; }
+.reveal .slides section.audit-table th { white-space: nowrap; }

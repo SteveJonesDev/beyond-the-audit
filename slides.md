@@ -25,34 +25,30 @@ revealOptions:
 WordPress Accessibility Meetup
 
 Note:
-- Aiming for ~40 min across ~38 slides, then Q&A
-- Thank the organizers and the captioner
-- Drop the repo link in chat now: github.com/SteveJonesDev/beyond-the-audit
-- Describe the screen as I go: assume screen reader users are watching
+- Thank organizers and captioner
+- Repo link in chat
+- Describe the screen aloud
 
 ---
 
-## What an audit hands you
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## Our audit report
+<!-- .slide: class="audit-table" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-| WCAG | Where | Finding |
-| --- | --- | --- |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name (two images) |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 424 pages | Text contrast below 4.5:1 |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | Newsletter | Link has no text |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | Every page | No visible keyboard focus |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org, opens in a new window">2.1.1</a> | Every page | Menu button: no keyboard access |
+| WCAG | Where | Finding | Found by |
+| --- | --- | --- | --- |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 424 pages | Text contrast below 4.5:1 | Scan |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | Newsletter | Link has no text | Scan |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | All pages | No visible keyboard focus | Manual |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org, opens in a new window">2.1.1</a> | All pages | Menu button: no keyboard access | Manual |
 
 Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
 Note:
-- Chat prompt: "Drop in chat the most common issue from your last audit"
-- Every row is fixed on stage: alt text in Act 1, contrast, focus and the menu button in Act 3, the form and the link in the escalation ladder
-- A scan can't see the last two rows: a manual audit finds them. That is the gap Act 3's keyboard slide is about
-- Expect alt text, contrast, forms: that sets up Act 1
-- An audit is a list of symptoms, not a diagnosis
-- Each WCAG number links to the W3C Understanding page for that criterion: use them to show where the wording comes from
+- Our audit report: we work through all six
+- Point at the last column: scan found 4, a person found 2
+- Chat: "Most common issue in your last audit?"
 
 ---
 
@@ -64,8 +60,8 @@ Note:
 3. That method applied four ways: browser extension, plugin, by hand, and AI
 
 Note:
-- Audience already knows why accessibility matters: skip the why
-- The issues lead, the tools follow
+- Skip the why: they know
+- Issues lead, tools follow
 
 ---
 
@@ -77,8 +73,8 @@ Note:
 - Fixing the symptom page by page can take forever and still miss the cause
 
 Note:
-- Example to tease: one theme color = hundreds of contrast failures
-- Hold that thought for Act 3
+- Tease: one theme color, hundreds of failures
+- Hold it for Act 3
 
 ---
 
@@ -92,8 +88,8 @@ Note:
 5. **Core and the block editor**
 
 Note:
-- This is a map, not a model to memorize
-- Where it starts decides how you fix it
+- A map, not a model to memorize
+- Where it starts decides the fix
 
 ---
 
@@ -108,9 +104,8 @@ Note:
 - **Verify:** prove the barrier is gone, not just that the scan went green
 
 Note:
-- These are the same four words in the talk description
-- The audit already found it: we start at understanding
-- "The tools change. The method doesn't." Say it now, repeat at the close
+- Same four words as the talk description
+- "The tools change. The method doesn't." Repeat at the close
 
 ---
 
@@ -120,8 +115,8 @@ Note:
 With a browser extension.
 
 Note:
-- Free tools: keeps this vendor-neutral
-- Zoom browser to 150 to 200 percent before the demo
+- Free tools, vendor-neutral
+- Zoom browser to 150 to 200%
 
 ---
 
@@ -136,8 +131,7 @@ Note:
 All free, all in the browser, all scoped to **the page you're looking at**.
 
 Note:
-- Pick one for the demo; mention the rest
-- They differ in rules and presentation, not in purpose
+- Pick one to demo, mention the rest
 
 ---
 
@@ -159,9 +153,9 @@ Note:
 </div>
 
 Note:
-- Real audit pattern: say "I see this on most sites we audit"
-- Describe what a screen reader user hears: a file name read aloud
-- First is a photo that carries meaning. Second is a decorative divider.
+- "I see this on most sites we audit"
+- Screen reader reads the file name aloud
+- Photo carries meaning, divider is decoration
 
 ---
 
@@ -174,8 +168,8 @@ Note:
 - **Ask:** is it on one page, or every page?
 
 Note:
-- Class names are the fastest trace in WordPress
-- One page usually means content; every page usually means template
+- Class names are the fastest trace
+- One page = content, every page = template
 
 ---
 
@@ -188,9 +182,8 @@ Note:
 - Fix the **process**, not just the page: who uploads, and what do they know?
 
 Note:
-- A scanner can't make this call: only a person knows what the image is for
-- Media Library alt only fills in when the image is inserted
-- Editing it later doesn't update images already placed
+- Only a person knows what the image is for
+- Media Library alt fills in on insert only
 
 ---
 
@@ -201,8 +194,8 @@ Note:
 2. Listen with a screen reader: does the alt text say what the image is for?
 
 Note:
-- A scanner can't judge meaning: "image" passes the check and is still useless
-- Transition: an extension only sees this one page. It can't tell you the same issue is on 423 others.
+- "image" passes the scan and is still useless
+- Extension sees one page, not the other 423
 
 ---
 
@@ -212,7 +205,7 @@ Note:
 With a WordPress plugin.
 
 Note:
-- Many here know Accessibility Checker: skip what it is, focus on reading the report
+- Skip what it is: read the report
 
 ---
 
@@ -234,7 +227,7 @@ Note:
 </div>
 
 Note:
-- Describe the numbers out loud
+- Read the numbers aloud
 
 ---
 
@@ -248,8 +241,8 @@ Note:
 Confirm with Health Check &amp; Troubleshooting mode or a default theme.
 
 Note:
-- Troubleshooting mode disables plugins or switches themes for your session only
-- Nobody else sees the site change
+- Troubleshooting mode: your session only
+- Nobody else sees the change
 
 ---
 
@@ -271,8 +264,8 @@ Note:
 </div>
 
 Note:
-- This is why Trace comes before Fix
-- Content fix: edit the link in the editor. Plugin fix: coming up in the escalation ladder.
+- Why Trace comes before Fix
+- Content: edit in editor. Plugin: the ladder, soon
 
 ---
 
@@ -282,10 +275,10 @@ Note:
 One cause: text contrast. 854 failures on 424 pages.
 
 Note:
-- Real number: Pro full site scan of the demo site in its starting state: 854 contrast failures on 424 pages (two per page: the post meta line and the footer)
-- The whole scan: 862 issues. The other 8 are the planted ones, one each
-- The issue is the footer text color, from one palette value in the parent theme
-- Plant it and move on: Act 3 pays it off
+- 854 contrast failures, 424 pages
+- Whole scan: 862. The other 8 are planted
+- One parent theme palette value
+- Plant it, pay off in Act 3
 
 ---
 
@@ -300,9 +293,9 @@ Accessibility Checker can fix some common barriers directly:
 **When is that the right answer, and when is it a bandage?**
 
 Note:
-- Right answer: you don't control the theme and need the barrier gone now
-- Bandage: the root cause is still in the theme or plugin; report it upstream too
-- TODO: confirm the current list of automated fixes before the talk
+- Right answer: can't touch the theme, need it gone now
+- Bandage: root cause still there, report it upstream
+- TODO: confirm current list of fixes
 
 ---
 
@@ -312,7 +305,8 @@ Note:
 Fixed by hand.
 
 Note:
-- The plugin told us where and how big. Now fix it where it starts.
+- Plugin told us where and how big
+- Now fix it where it starts
 
 ---
 
@@ -329,9 +323,9 @@ Note:
 - Same color, every page → one cause
 
 Note:
-- Read the code aloud for screen reader users
-- DevTools on the footer, then search the theme for the slug
-- Query Monitor or "Show Current Template" if the trace isn't this easy
+- Read the code aloud
+- DevTools on footer, search theme for the slug
+- Query Monitor if it's not this easy
 
 ---
 
@@ -349,9 +343,9 @@ Note:
 - Parent theme and plugin files are overwritten on update
 
 Note:
-- Gotcha: a child palette replaces the parent's list, it does not merge. Copy all four colors, change one. With only `muted`, ink, paper and accent disappeared.
-- Ladder callback: rung 2. We'll walk the whole ladder in a minute
-- Check other places the muted color appears, not just the flagged one
+- Gotcha: child palette replaces, doesn't merge
+- Copy all four colors, change one
+- Ladder rung 2
 
 ---
 
@@ -364,9 +358,9 @@ Note:
 2. Tab through a page with the keyboard
 
 Note:
-- THE moment of the talk: pause after the rescan
-- Show before and after counts: 862 issues on 425 pages before, 5 issues on 2 pages after (contrast: 854 to 0)
-- Then tab through the page: set up the next slide
+- THE moment: pause after the rescan
+- 862 issues on 425 pages, then 5 on 2 (contrast 854 to 0)
+- Then tab through the page
 
 ---
 
@@ -387,10 +381,9 @@ Note:
 ```
 
 Note:
-- Tab through the page: nothing shows where focus is
-- The scan was green. A person still can't use the page.
-- Parent theme resets the outline. The fix lives in the child theme.
-- Verify with people, not just scanners
+- Tab: nothing shows focus
+- Scan green, page unusable
+- Fix lives in the child theme
 
 ---
 
@@ -412,8 +405,8 @@ Note:
 </div>
 
 Note:
-- Set up the ladder: this is a plugin we don't own
-- Next slide: the ladder tells us where to look first
+- Plugin we don't own
+- Next: where the ladder says to look
 
 ---
 
@@ -430,12 +423,10 @@ Note:
 Never edit parent theme or plugin files.
 
 Note:
-- Click once per rung: check it, say the result out loud, move down
-- Rung 1 is real: Accessibility Checker's one-click fix "Add Labels to Unlabelled Form Fields" labels the email field (tested). It does nothing for the icon-only link, and the vendor plugin has no option for either. So rung 2 does the link.
-- We use the filter for both so the code shows the pattern. Say so: in a real project, try the setting for the field first.
-- Rungs 1 and 3 dim. Rungs 2 and 4 stay lit: that's the path we took.
-- Reporting upstream fixes it for every site using that plugin
-- Callback: the contrast fix was also rung 2, an override from our own code
+- Click per rung: check, say the result
+- Rung 1 fixes the field (tested), not the link
+- Rungs 2 and 4 stay lit: our path
+- Real project: try the setting first
 
 ---
 
@@ -458,8 +449,8 @@ add_filter( 'tidewatch_signup_rss_label',
 
 Note:
 - Rescan, then screen reader: "Email address, edit text"
-- Fictional plugin, real pattern: placeholder is not a label
-- Upstream report fixes it for every site, and lets you delete this code later
+- Placeholder is not a label
+- Upstream report lets you delete this code later
 
 ---
 
@@ -471,8 +462,8 @@ Note:
 3. Report both issues upstream
 
 Note:
-- Placeholder is not a label: it vanishes when you type
-- Upstream report fixes it for every site, and lets you delete this code later
+- Placeholder vanishes when you type
+- Upstream fixes it for every site
 
 ---
 
@@ -482,8 +473,8 @@ Note:
 With AI and a remediation Skill.
 
 Note:
-- Chat prompt: "Who's tried AI for remediation? Did you trust it?"
-- Set up: same site, same prompt, run twice, once with the Skill and once without
+- Chat: "Who's tried AI for remediation? Trust it?"
+- Same site, same prompt, with and without the Skill
 
 ---
 
@@ -495,10 +486,9 @@ Same site, same prompt, no Skill. Errors after a full-site scan.
 It traced contrast to the parent theme, fixed it in the child theme, and found the invisible focus ring and the `<div>` menu button on its own.
 
 Note:
-- Honest result: a capable agent reading the theme source does most of this unaided
-- Both runs ended at 0 errors and 2 warnings, parent theme and plugins untouched, nothing dismissed
-- One run each, so don't oversell it
-- Say plainly that I expected it to patch the symptom, and it did not
+- Capable agent did most of it unaided
+- Both: 0 errors, nothing dismissed, parent untouched
+- One run each: don't oversell
 
 ---
 
@@ -518,10 +508,9 @@ Note:
 <small>One run each, same prompt, same starting site.</small>
 
 Note:
-- The Skill does not make the fix possible; it makes the work reviewable
-- Framework is what you check any agent against: this is the Understand, Trace, Fix, Verify loop
-- Caveat out loud: one run each, same prompt, same starting site, scored from the transcript and repo
-- Numbers: with Skill 858 to 0 in 4 commits; without 858 to 0 uncommitted
+- Skill makes work reviewable, not possible
+- With: 4 commits. Without: uncommitted
+- Say it: one run each, same prompt
 
 ---
 
@@ -533,7 +522,7 @@ Note:
 - Then a person checks with a keyboard and screen reader
 
 Note:
-- Talk about its role in the loop, not its exact commands; those may change
+- Role in the loop, not exact commands
 - Green scan is necessary, not sufficient
 
 ---
@@ -549,7 +538,7 @@ Does it **follow a method**, or just **patch symptoms**?
 - Does it verify, and leave room for a person to?
 
 Note:
-- Useful whether or not anyone uses my Skill
+- Useful with or without my Skill
 
 ---
 
@@ -564,7 +553,7 @@ Note:
 | AI + Skill | Scale, repetitive fixes | Needs human review |
 
 Note:
-- Read the table aloud row by row
+- Read the table row by row
 
 ---
 
@@ -577,7 +566,7 @@ Note:
 - Rescan after theme and plugin updates
 
 Note:
-- Remediation isn't done when the ticket closes
+- Done is not when the ticket closes
 
 ---
 
@@ -592,7 +581,7 @@ Note:
 ### <span class="r-fit-text">The framework is the expertise. The tools just apply it.</span>
 
 Note:
-- Call to action: pick one audit item this week and trace it to its root
+- Pick one audit item this week, trace it to its root
 
 ---
 
@@ -608,7 +597,7 @@ Note:
 - Acts 2 and 4 use Accessibility Checker Pro; the method works with any scanner
 
 Note:
-- Drop the link in chat again
+- Link in chat again
 - TODO: short URL
 
 ---
@@ -628,4 +617,4 @@ Podcast: <a href="https://accessibilitycraft.com" aria-label="Accessibility Craf
 
 Note:
 - Thank you
-- Hand it off to Q&A
+- Hand off to Q&A
