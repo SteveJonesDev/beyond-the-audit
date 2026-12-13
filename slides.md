@@ -257,15 +257,15 @@ Note:
 ## Reading the sitewide report
 <!-- .slide: data-step="understand" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row stacked">
+<div class="example-row">
   <div class="example-image">
     <div class="browser-frame">
       <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/02-sitewide-report.png" alt="Placeholder mockup of a site-wide report sorted by instance count. Insufficient color contrast has 420 instances across 420 pages, far above every other issue, which has one or two.">
+      <img src="img/02-sitewide-report.png" alt="The Accessibility Checker Issues Explorer grouped by check type. Insufficient Color Contrast has 855 instances on 425 pages. Empty Link has 2 instances, ARIA Hidden 2, Missing Form Label 1 and Empty Paragraph Tag 1.">
     </div>
   </div>
   <div class="example-text">
-    <p>Sort by <strong>count</strong>, then by <strong>pages affected</strong>.</p>
+    <p>Group by <strong>check type</strong>. Compare <strong>instances</strong> and <strong>pages</strong>.</p>
     <p>The shape of the report is the first clue.</p>
   </div>
 </div>
