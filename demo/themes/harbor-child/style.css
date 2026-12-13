@@ -5,14 +5,11 @@ Description: Where every fix for the Harbor demo lands. Parent theme files are n
 Version: 1.0.0
 */
 
-/* Fix: visible keyboard focus. Remove the comment markers around the rule to enable it. */
-
-/*
+/* Fix: visible keyboard focus. */
 :focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 2px;
 }
-*/
 
 /* The menu toggle looks the same whether it is a div or a button. */
 button.menu-toggle {
