@@ -213,8 +213,11 @@ Note:
 
 Note:
 - Only a person knows what the image is for
+- Photo alt: "Shelves of books at Harbor Public Library"
+- Divider alt: leave empty
+- Empty alt trips "needs review": dismiss it
+- Dismiss reason: "Decorative divider: empty alt is intentional"
 - Media Library alt fills in on insert only
-- Empty alt trips a "needs review" warning: that's the prompt to confirm
 
 ---
 
