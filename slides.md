@@ -287,11 +287,11 @@ Note:
 - Same issue on **pages using one block or form** → plugin
 
 Note:
-- Trace 1: which layer
-- Every page: theme. Ours: 425 pages of contrast
-- One page: content. Ours: the About image
-- One block or form: plugin. Ours: the newsletter
-- If asked to confirm: Health Check troubleshooting, session only
+- Question: where does this problem live?
+- On every page, like our contrast: the theme
+- On one page, like the About image: the content
+- On one form, like the newsletter: a plugin
+- Next slide: a second look, with a different issue
 
 ---
 
