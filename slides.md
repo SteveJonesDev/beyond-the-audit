@@ -31,6 +31,20 @@ Note:
 
 ---
 
+## <span class="r-fit-text">862 issues. 425 pages.</span>
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+This is our demo site, Harbor Fieldwork, as it stands today.
+
+By the end of the talk: **zero errors**.
+
+Note:
+- Real scan of the demo site, as it is now
+- We fix it live, one item at a time
+- Check the count at the end
+
+---
+
 ## What we'll cover
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
