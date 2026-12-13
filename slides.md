@@ -292,8 +292,36 @@ Note:
 - Question: where does this contrast problem live?
 - Every page, same text: theme
 - Say the number: 855
-- Plugin quick fixes are a bandage: the root stays in the theme
 - Next: the fix
+
+---
+
+## Fix it: hand off to the theme
+<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+- The plugin found the layer: **the theme**
+- It reports and measures. It doesn't edit your theme's colors
+- Its quick fixes are a bandage: the root stays in the theme
+- So the fix is a theme change: that's **Mode 3**
+
+Note:
+- The plugin finds and measures, you fix
+- Bandage: root cause still there, report it upstream
+- The fix itself comes next mode
+
+---
+
+## Verify it: rescan the whole site
+<!-- .slide: data-step="verify" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+1. Run the Full Site Scan again
+2. The plugin compares it with the previous scan
+3. Then check by hand: a green scan isn't proof
+
+Note:
+- One scan covers all 425 pages
+- Scan checks code, not people
+- We'll run it after the fix in Mode 3
 
 ---
 
