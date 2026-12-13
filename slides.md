@@ -94,7 +94,7 @@ Note:
 
 Note:
 - Tease: one theme color, hundreds of failures
-- Hold it for Part 3
+- Hold it for Part 3: The root
 
 ---
 
@@ -302,7 +302,7 @@ Note:
 - 854 contrast failures, 424 pages
 - Whole scan: 862. The other 8 are planted
 - One parent theme palette value
-- Plant it, pay off in Part 3
+- Plant it, pay off in Part 3: The root
 
 ---
 
