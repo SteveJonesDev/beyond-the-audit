@@ -206,28 +206,26 @@ Note:
 <!-- .slide: data-step="fix" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - **Photo that carries meaning:** describe what it shows
-- **Decorative divider:** empty alt, not missing alt
-- The scanner then asks you to **confirm** it: dismiss with a reason
+- **Decorative divider:** use **Mark as decorative**, not a missing alt
 - Block alt text vs. Media Library alt text
 - Fix the **process**, not just the page: who uploads, and what do they know?
 
 Note:
 - Fix the block (this page), then the Media Library (next insert)
 - Photo alt: "Shelves of books at Harbor Public Library"
-- Divider alt: leave empty, in both
-- Dismiss reason: "Decorative divider: empty alt is intentional"
+- Divider: Mark as decorative, then clear the Media Library alt
 
 ---
 
 ## Verify it
 <!-- .slide: data-step="verify" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-1. Rerun WAVE: the error is gone
-2. Accessibility Checker flags the empty alt as **needs review**: dismiss it, with the reason "decorative divider"
+1. Rerun WAVE: the alerts are gone
+2. Rescan: the divider no longer raises a warning, because it's marked **decorative**
 3. Listen with a screen reader: does the alt text say what the image is for?
 
 Note:
-- Dismissal needs a reason: a person's call, never to lower the count
+- Decorative is a person's call, never a way to lower the count
 - "image" passes the scan and is still useless
 - Extension sees one page, not the other 423
 
@@ -392,7 +390,7 @@ Note:
 
 Note:
 - THE moment: pause after the rescan
-- 862 issues on 425 pages, then 1 on 1 (contrast 854 to 0)
+- 862 issues on 425 pages, then zero
 - Then tab through the page
 
 ---
