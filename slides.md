@@ -643,11 +643,18 @@ Note:
 ## Verify: rescan through the MCP
 <!-- .slide: data-step="verify" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-### <span class="r-fit-text">Zero issues.</span>
-
-- The agent rescans through the Accessibility Checker MCP
-- Real key presses on the menu
-- Then a person with a screen reader
+<div class="example-row stacked">
+  <div class="example-image">
+    <div class="browser-frame">
+      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
+      <img style="max-height:230px;width:auto" src="img/05-zero-results.png" alt="Accessibility Checker after the fixes: 100% passed checks, 0 unique problems, 0 unique contrast problems, 0 unique items needing review, 0 dismissed issues.">
+    </div>
+  </div>
+  <div class="example-text">
+    <p><strong>Zero issues. Zero dismissed.</strong></p>
+    <p>Rescan through the MCP, real key presses, then a person with a screen reader.</p>
+  </div>
+</div>
 
 Note:
 - THE payoff for the hook: zero of both
