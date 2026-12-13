@@ -286,12 +286,11 @@ Note:
 - Same issue on **one page** → content
 - Same issue on **pages using one block or form** → plugin
 
-**Test your guess:** switch to a default theme, or turn off plugins one at a time with the Health Check plugin. If the problem disappears, you've found the layer.
-
 Note:
 - Trace 1: which layer
-- Health Check troubleshooting: your session only
-- Visitors don't see the change
+- If asked how to confirm: Health Check plugin's troubleshooting mode
+- It changes your session only, visitors see nothing
+- Never switch things off on a live site
 
 ---
 
