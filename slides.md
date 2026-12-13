@@ -170,7 +170,7 @@ Note:
   </div>
   <div class="example-text">
     <p>One alt text is <code>IMG_4021-final-v2.png</code>. The other is <code>divider-wave-2.png</code>.</p>
-    <p>The tool flags both the same way. <strong>They need different fixes.</strong></p>
+    <p>WAVE flags both the same way: <strong>Suspicious alternative text</strong>. <strong>They need different fixes.</strong></p>
   </div>
 </div>
 
@@ -178,6 +178,7 @@ Note:
 - "I see this on most sites we audit"
 - Screen reader reads the file name aloud
 - Photo carries meaning, divider is decoration
+- WAVE shows an alert, not an error: it asks you to judge
 
 ---
 
