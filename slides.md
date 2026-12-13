@@ -191,8 +191,12 @@ Note:
 - **Ask:** is it on one page, or every page?
 
 Note:
-- Class names are the fastest trace
-- One page = content, every page = template
+- Live: right-click the photo, Inspect
+- Find `<figure class="wp-block-image">`: a core block, so content
+- `wp-image-4`: it came from the Media Library
+- Read the `alt=`: it's the file name
+- Class names are a first clue, not proof
+- One page: likely content. Every page: likely template or plugin
 
 ---
 
