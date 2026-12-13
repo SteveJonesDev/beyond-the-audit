@@ -291,37 +291,9 @@ Note:
 Note:
 - Question: where does this contrast problem live?
 - Every page, same text: theme
-- Next: find the exact line
-
----
-
-## <span class="r-fit-text">Remember this number: 855</span>
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-One cause: text contrast. 855 failures on 425 pages.
-
-Note:
-- 855 contrast failures, 425 pages
-- Whole scan: 862. The other 7 are planted
-- One parent theme palette value
-- Plant it, pay off in Mode 3: The root
-
----
-
-## One-click fixes
-<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-Accessibility Checker can fix some common barriers directly:
-
-- Add skip links
-- Add focus outlines
-
-**When is that the right answer, and when is it a bandage?**
-
-Note:
-- Right answer: can't touch the theme, need it gone now
-- Bandage: root cause still there, report it upstream
-- TODO: confirm current list of fixes
+- Say the number: 855
+- Plugin quick fixes are a bandage: the root stays in the theme
+- Next: the fix
 
 ---
 
@@ -360,19 +332,25 @@ Note:
 <!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```json
-// Child theme.json: one value changed
-{ "slug": "muted", "color": "#595f66" }
+// harbor-child/theme.json
+"palette": [
+  { "slug": "ink",    "color": "#1b1f23" },
+  { "slug": "paper",  "color": "#ffffff" },
+  { "slug": "accent", "color": "#0b5fcc" },
+  { "slug": "muted",  "color": "#595f66" }  // was #9aa0a6
+]
 ```
 
-- New contrast: **6.5:1**
-- On the ladder: **rung 2**, an override from our own code
-- Child theme or `theme.json`, **never** the parent theme
-- Parent theme and plugin files are overwritten on update
+- Copy **all four** colors: the child palette replaces the parent's
+- Change one: `muted` goes from 2.6:1 to **6.5:1**
+- Child theme, **never** the parent: updates overwrite it
 
 Note:
-- Gotcha: child palette replaces, doesn't merge
-- Copy all four colors, change one
-- Ladder rung 2
+- Live: open the child theme.json
+- Copy the palette, change only `muted`
+- Reload: the footer text is darker
+- `#595f66` clears 4.5:1 and stays close to the design
+- Ladder rung 2: an override from our own code
 
 ---
 

@@ -217,25 +217,6 @@ With a WordPress plugin: **Accessibility Checker**.
 
 ---
 
-## <span class="r-fit-text">Remember this number: 855</span>
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-One cause: text contrast. 855 failures on 425 pages.
-
----
-
-## One-click fixes
-<!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-Accessibility Checker can fix some common barriers directly:
-
-- Add skip links
-- Add focus outlines
-
-**When is that the right answer, and when is it a bandage?**
-
----
-
 ## <span class="r-fit-text">Mode 3: The root</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
@@ -261,14 +242,18 @@ Fixed by hand.
 <!-- .slide: data-step="fix" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```json
-// Child theme.json: one value changed
-{ "slug": "muted", "color": "#595f66" }
+// harbor-child/theme.json
+"palette": [
+  { "slug": "ink",    "color": "#1b1f23" },
+  { "slug": "paper",  "color": "#ffffff" },
+  { "slug": "accent", "color": "#0b5fcc" },
+  { "slug": "muted",  "color": "#595f66" }  // was #9aa0a6
+]
 ```
 
-- New contrast: **6.5:1**
-- On the ladder: **rung 2**, an override from our own code
-- Child theme or `theme.json`, **never** the parent theme
-- Parent theme and plugin files are overwritten on update
+- Copy **all four** colors: the child palette replaces the parent's
+- Change one: `muted` goes from 2.6:1 to **6.5:1**
+- Child theme, **never** the parent: updates overwrite it
 
 ---
 
