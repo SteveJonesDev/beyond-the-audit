@@ -31,7 +31,7 @@ Note:
 
 ---
 
-## <span class="r-fit-text">861 issues. 425 pages.</span>
+## <span class="r-fit-text">862 issues. 425 pages.</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 This is our demo site, Harbor Public Library, as it stands today.
@@ -297,7 +297,7 @@ One cause: text contrast. 854 failures on 424 pages.
 
 Note:
 - 854 contrast failures, 424 pages
-- Whole scan: 861. The other 7 are planted
+- Whole scan: 862. The other 8 are planted
 - One parent theme palette value
 - Plant it, pay off in Act 3
 
@@ -380,7 +380,7 @@ Note:
 
 Note:
 - THE moment: pause after the rescan
-- 861 issues on 425 pages, then 4 on 1 (contrast 854 to 0)
+- 862 issues on 425 pages, then 1 on 1 (contrast 854 to 0)
 - Then tab through the page
 
 ---
