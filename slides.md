@@ -132,7 +132,7 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Mode 1: One page</span>
+## <span class="r-fit-text">Mode 1: Single page</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 With a browser extension.
