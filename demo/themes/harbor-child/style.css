@@ -4,3 +4,12 @@ Template: harbor
 Description: Where every fix for the Harbor demo lands. Parent theme files are never edited.
 Version: 1.0.0
 */
+
+/* Fix: visible keyboard focus. Remove the comment markers around the rule to enable it. */
+
+/*
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+*/
