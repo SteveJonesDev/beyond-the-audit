@@ -192,12 +192,13 @@ Note:
 
 Note:
 - Live: right-click the photo, Inspect
-- Find `<figure class="wp-block-image">`: a core block, so content
-- `wp-image-4`: it came from the Media Library
-- Read the `alt=`: it's the file name
-- Class names are a first clue, not proof
-- One page: likely content, e.g. `wp-block-image`
-- Every page: likely theme or plugin, e.g. `menu-toggle` (theme), `tidewatch-rss` (plugin)
+- `<figure class="wp-block-image">`: a block made it, so likely content
+- Theme or plugin class instead: look there
+- Inspect shows the layer, not where the alt is set
+- Editor: click the block, read its Alt field
+- Media Library: open the item, compare alt
+- Same in both: likely copied on insert
+- One page or every page? Search the content for the image
 
 ---
 
