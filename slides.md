@@ -124,7 +124,6 @@ Note:
 - **Verify:** prove the barrier is gone, not just that the scan went green
 
 Note:
-- Same four words as the talk description
 - "The tools change. The framework doesn't." Repeat at the close
 
 ---
