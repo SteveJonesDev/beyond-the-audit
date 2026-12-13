@@ -46,4 +46,12 @@ wp_update_post( [
 	'post_content' => '<!-- wp:paragraph --><p>Harbor Public Library lends books, runs programs and offers free internet access to everyone in our community.</p><!-- /wp:paragraph -->' . $photo . '<!-- wp:paragraph --><p>Our staff and volunteers help patrons every day of the week.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Visit us</h2><!-- /wp:heading -->' . $divider . '<!-- wp:paragraph --><p>Find us on the community map:</p><!-- /wp:paragraph -->' . $icon_link,
 ] );
 
+// Undo any Accessibility Checker "Fixes" settings changed during a run (only edac_fix_* options; the license is left alone).
+global $wpdb;
+$fix_options = $wpdb->get_col( "SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE 'edac\\_fix\\_%'" );
+foreach ( $fix_options as $name ) {
+	delete_option( $name );
+}
+WP_CLI::log( count( $fix_options ) . ' Accessibility Checker fix setting(s) cleared.' );
+
 WP_CLI::success( 'About page reset: both images have file-name alt text, no stray paragraph.' );
