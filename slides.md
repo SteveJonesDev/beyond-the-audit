@@ -69,7 +69,7 @@ Note:
 | WCAG | Where | Finding | Found by |
 | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 424 pages | Text contrast below 4.5:1 | Scan |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 425 pages | Text contrast below 4.5:1 | Scan |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | Newsletter | Link has no text | Scan |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | All pages | No visible keyboard focus | Manual |
@@ -240,7 +240,7 @@ Note:
 - WAVE: photo shows its alt, divider shows `role="none"`
 - Decorative is a person's call, never a way to lower the count
 - "image" passes the scan and is still useless
-- Extension sees one page, not the other 423
+- Extension sees one page, not the other 424
 
 ---
 
@@ -313,14 +313,14 @@ Note:
 
 ---
 
-## <span class="r-fit-text">Remember this number: 854</span>
+## <span class="r-fit-text">Remember this number: 855</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-One cause: text contrast. 854 failures on 424 pages.
+One cause: text contrast. 855 failures on 425 pages.
 
 Note:
-- 854 contrast failures, 424 pages
-- Whole scan: 862. The other 8 are planted
+- 855 contrast failures, 425 pages
+- Whole scan: 862. The other 7 are planted
 - One parent theme palette value
 - Plant it, pay off in Mode 3: The root
 
@@ -396,7 +396,7 @@ Note:
 ## Verify it
 <!-- .slide: data-step="verify" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-### <span class="r-fit-text">One change. 854 issues closed.</span>
+### <span class="r-fit-text">One change. 855 issues closed.</span>
 
 1. Rescan the site
 2. Tab through a page with the keyboard
@@ -562,7 +562,7 @@ Note:
 <!-- .slide: data-step="verify" data-issue="Contrast, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - The agent triggers a rescan through the Accessibility Checker MCP
-- The count drops again: contrast from 854 to 0
+- The count drops again: contrast from 855 to 0
 - Then a person checks with a keyboard and screen reader
 
 Note:
