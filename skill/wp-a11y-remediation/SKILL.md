@@ -1,6 +1,6 @@
 ---
 name: wp-a11y-remediation
-description: Remediate WordPress accessibility issues from an audit or scan. Trace each issue to its real source (content, theme, plugin), fix it at the right level without editing parent theme or plugin files, and verify the result. Use when asked to fix, remediate or work through accessibility issues on a WordPress site, to decide where a fix belongs, or to turn audit findings into changes. Pairs with the accessibility-checker-mcp skill for scan data but works from any scanner's output.
+description: Remediate WordPress accessibility issues from an audit or scan. Trace each issue to its real source (content, theme, plugin), fix it at the right level without editing parent theme or plugin files, and verify the result. Use when asked to fix, remediate or work through accessibility issues on a WordPress site, to decide where a fix belongs, or to turn audit findings into changes. Built around the Accessibility Checker MCP and its skill for scan data; if the MCP is not active it works from any scanner's output, with the operator re-running scans.
 argument-hint: "[audit | rule <rule-slug> | page <post-id>]"
 metadata:
   version: "0.1.0"
@@ -13,6 +13,15 @@ The method is **Understand, Trace, Fix, Verify**. A scanner tells you *what* is 
 The framework is the expertise. The tools, including you, just apply it.
 
 For scan tool mechanics (the `accessibility-checker-*` tools, the rescan recipe, rate limits, efficiency), use the `accessibility-checker-mcp` skill. Do not repeat it here.
+
+## If the Accessibility Checker MCP is not active
+
+Check first: are the `accessibility-checker-*` tools available? If they are not, say so at the start. Do not guess at scan data, and do not stop. The framework and the ground rules do not change. Only where the evidence comes from does.
+
+- **Understand.** Ask for the audit or scan results: an export, a pasted report, or the issue list from whichever scanner the site uses. Work from that. Never invent counts.
+- **Trace.** You have no `get-issue-details`. Ask for the failing HTML snippet and the page URL, or open the page and inspect the element yourself. The rule is the same: name the file and line, or the setting, before you fix.
+- **Verify.** You cannot rescan. Say so. Check what you can yourself (the rendered page, the keyboard checks in step 4), and ask the operator to run the scanner again and report the new count. Until they do, report the fix as unconfirmed by a scan.
+- **Dismissing.** Without the tools you cannot dismiss anything, and you still must not ask the operator to dismiss an issue to lower the count.
 
 ## Ground rules
 
@@ -33,14 +42,14 @@ Goal: know what you are dealing with before changing anything.
 - Run the audit (`get-audit`). Read the rule guidance it returns.
 - **Count causes, not instances.** One bad color can be 800 findings. Rules flagged `sitewide`, or present on most pages, point at shared markup: a template, a theme style, a block pattern.
 - Work sitewide rules first. They close the most issues per change.
-- Write a short table before moving on: rule, count, pages, WCAG criterion, who it affects, and a first guess at the layer (content, theme, plugin).
+- Write a short table before moving on: rule, count, pages, WCAG criterion, who it affects, and a first guess at the source (content, theme, plugin).
 
 ## 2. Trace
 
 Goal: name the exact place that produces the bad markup. Do this for **one representative page per rule**, then check the cause explains the rest.
 
 1. Get the failing element: the issue's HTML snippet (`get-issue-details`) and the rendered page.
-2. Decide the layer:
+2. Decide the source:
    - **Content**: only on one page, inside post content or blocks. Fix in the editor or the post data.
    - **Theme**: on every page, in the header, footer, menu, or a template. Look in templates, `style.css`, `theme.json`, and any scripts the theme enqueues.
    - **Plugin**: tied to a shortcode, block or widget. Look for the plugin that prints it.
@@ -99,7 +108,7 @@ Goal: show the fix worked **and** broke nothing.
 End with this, in this order:
 
 - **Before and after:** total issues and the count for each rule you worked.
-- **Changes:** each fix, its layer, the rung of the ladder, and the file or setting changed.
+- **Changes:** each fix, its source, the rung of the ladder, and the file or setting changed.
 - **Settings changed:** every site setting you changed, with its name and value, and whether you left it on or reverted it. Settings live in the database, not in code, so nothing else records them and they cannot be re-applied from the repository.
 - **Not checked:** screen reader, anything judged rather than measured.
 - **Still open:** issues you left, and why.
