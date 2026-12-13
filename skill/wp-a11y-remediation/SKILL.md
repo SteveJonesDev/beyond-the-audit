@@ -31,7 +31,7 @@ These hold in every situation. If a task seems to require breaking one, stop and
 2. **Never dismiss or ignore an issue to lower the count.** Dismiss only a confirmed false positive, with a `reason` and `comment`, and say you did it.
 3. **Do not invent meaning.** Alt text, link purpose and form labels depend on what the thing is *for*. Look at the surrounding content. If purpose is still unclear, propose text and mark it for human review instead of writing it as settled.
 4. **A green scan is not an accessible site.** Scanners cannot judge keyboard behavior, focus order, or what a screen reader announces. Say what you did not check.
-5. **One cause per change.** Fix one thing, verify it, and (if the project uses git) commit it alone with a message that says the source, the fix and how it was verified.
+5. **One cause per change.** Fix one thing and verify it. Do not run `git commit` (or add, stash, branch or push) unless the user asks you to. Leave the change in the working tree, and put the commit message you would use (the source, the fix and how it was verified) in your report.
 6. **Say the plan before you edit, and ask before touching a live or production site.** Local and staging sites you were told to use are fine.
 7. **If you cannot trace it, do not fix it.** A guess that happens to silence the scanner is worse than an open issue.
 

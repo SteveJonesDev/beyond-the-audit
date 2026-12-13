@@ -1,6 +1,6 @@
 # Four fixes, worked through
 
-From the demo site in this repository. Each is one commit in the git history, after the `demo-start` tag. The parent theme and plugin are never edited.
+From the demo site in this repository. Each is one commit on the `fixed` branch. The parent theme and plugin are never edited.
 
 ## 1. Low contrast on the muted text
 
