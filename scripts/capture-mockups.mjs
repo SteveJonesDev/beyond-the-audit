@@ -1,6 +1,7 @@
-// Re-captures the two annotated page screenshots used on the slides (img/01 and img/03)
+// Re-captures the annotated page screenshot used on the Missing label slide (img/03)
 // from the running demo site. Run with the site in the demo-start state:
 //   node scripts/capture-mockups.mjs [http://localhost:8900]
+// The About-page screenshot (img/01) is no longer used on the slides.
 import path from 'path';
 import { fileURLToPath } from 'url';
 import puppeteer from 'puppeteer-core';
@@ -44,15 +45,8 @@ async function shoot(url, items, out) {
   console.log('wrote img/' + out);
 }
 
-await shoot('/about/', [
-  { selector: 'figure:nth-of-type(1) img', text: 'alt="IMG_4021-final-v2.png"' },
-  { selector: 'figure:nth-of-type(2) img', text: 'alt="divider-wave-2.png"' },
-  { selector: '.entry-content a:has(svg)', text: 'link has no text', inline: true },
-], '01-filename-alt.png');
-
 await shoot('/newsletter/', [
   { selector: '#tw-email', text: '↑ placeholder only: no <label>' },
-  { selector: '.tidewatch-rss', text: '← link has no text', inline: true },
 ], '03-newsletter-form.png');
 
 await browser.close();

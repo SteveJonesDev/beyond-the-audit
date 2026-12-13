@@ -34,14 +34,24 @@ Note:
 ## <span class="r-fit-text">862 scanner issues. 425 pages.</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-This is our demo site, Harbor Public Library, as it stands today.
-
-Plus **2 more** that only a person can find.
-
-By the end of the talk: **zero of both**.
+<div class="example-row stacked">
+  <div class="example-image">
+    <div class="browser-frame">
+      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
+      <img src="img/00-scan-results.png" alt="Accessibility Checker's Latest scan results for the demo site: 858 problems, 4 needs review, and 425 pages with issues.">
+    </div>
+  </div>
+  <div class="example-text">
+    <p><strong>858 problems + 4 needs review = 862.</strong></p>
+    <p>Our demo site, Harbor Public Library, as it stands today.</p>
+    <p>Plus <strong>2 more</strong>, found only by a manual audit.</p>
+    <p>By the end of the talk: <strong>zero of both</strong>.</p>
+  </div>
+</div>
 
 Note:
 - Real scan of the demo site, as it is now
+- Read it: 858 problems, 4 needs review, 425 pages
 - The 2 by hand: keyboard focus, menu button
 - We fix it live, one item at a time
 - Check the count at the end
@@ -53,11 +63,11 @@ Note:
 
 1. Where WordPress accessibility issues actually come from
 2. A repeatable framework for taking any audit item to a verified fix
-3. That framework applied to each finding, with a browser extension, a plugin, by hand, and AI
+3. That framework applied to each finding, by hand and with AI
 
 Note:
 - Skip the why: they know
-- Issues lead, tools follow
+- One idea: the source decides the fix
 
 ---
 
@@ -70,36 +80,30 @@ Note:
 | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 425 pages | Text contrast below 4.5:1 | Scan |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | Newsletter | Link has no text | Scan |
-| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | All pages | No visible keyboard focus | Manual |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org, opens in a new window">2.1.1</a> | All pages | Menu button: no keyboard access | Manual |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan |
+| <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | 2 pages | Link has no text | Scan |
 
 Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
 Note:
-- We'll work through all six
+- We'll work through all six, in this order
+- Two are found by hand: keyboard focus and the menu button
+- Alt text and the label also need a person: judge the words, hear the field
 - Target 2.2 AA: A and AA both count
 - Walk through the table row by row
 - Chat: "Most common issue in your last audit?"
 
 ---
 
-## One issue, many causes
+## One issue, many sources
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - One audit item can have **many causes**
 - One cause can produce **hundreds of audit items**
-- Fixing the symptom page by page can take forever and still miss the cause
 
-Note:
-- Tease: one theme color, hundreds of failures
-- Hold it for the Contrast section
-
----
-
-## The five sources of issues
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+Every issue comes from one of five **sources**:
 
 1. **Content:** what editors type and upload
 2. **Theme:** templates, `theme.json`, CSS, JS
@@ -108,6 +112,7 @@ Note:
 5. **Core and the block editor**
 
 Note:
+- Tease: one theme color, hundreds of failures
 - A map, not a model to memorize
 - The source decides the fix
 
@@ -118,13 +123,13 @@ Note:
 
 ### <span class="r-fit-text">Understand → Trace → Fix → Verify</span>
 
-- **Understand:** what the barrier is and who it affects
+- **Understand:** what the barrier is, who it affects, and how many
 - **Trace:** which source it comes from
 - **Fix:** the fix closest to the source that survives updates
 - **Verify:** prove the barrier is gone, not just that the scan went green
 
 Note:
-- Understand: **who** (keyboard user)
+- Understand: **who** (keyboard user), **how many** (425 pages)
 - Trace: **where** (plugin)
 - Fix: **source** (filter)
 - Verify: **prove** (Tab key)
@@ -132,54 +137,29 @@ Note:
 
 ---
 
-## <span class="r-fit-text">1. Alt text</span>
+## 1. Alt text
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 1.1.1 · found with a browser extension: WAVE
+WCAG 1.1.1 · source: content
 
 Note:
-- One page, one tool
-- Free and vendor-neutral
+- Content: fixed in the editor, not in code
 - Zoom the browser to 150 to 200%
-
----
-
-## The tools
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-- **WAVE**
-- axe DevTools
-- Accessibility Insights
-- ANDI
-
-All free, all in the browser, all scoped to **the page you're looking at**.
-
-Note:
-- Demo WAVE; mention the rest
 
 ---
 
 ## Example: two images, same flag
 <!-- .slide: data-step="understand" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/01-wave-about.png" alt="The About page with WAVE icons. Under the bookshelf photo and under the divider, a yellow question-mark alert icon sits beside the alt text, which is a file name: IMG_4021-final-v2.png and divider-wave-2.png. Below, an icon-only link shows WAVE's empty-link error icons.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>One alt text is <code>IMG_4021-final-v2.png</code>. The other is <code>divider-wave-2.png</code>.</p>
-    <p>WAVE flags both the same way: <strong>Suspicious alternative text</strong>. <strong>They need different fixes.</strong></p>
-  </div>
-</div>
+- Accessibility Checker flags both images: **Low-quality Alternative Text**
+- One alt text is `IMG_4021-final-v2.png`. The other is `divider-wave-2.png`
+- **They need different fixes**
 
 Note:
-- "I see this on most sites we audit"
+- Live: About page, Accessibility Checker open
 - Screen reader reads the file name aloud
 - Photo carries meaning, divider is decoration
-- WAVE shows an alert, not an error: it asks you to judge
+- It's a warning, not an error: it asks you to judge
 
 ---
 
@@ -221,38 +201,25 @@ Note:
 ## Verify it
 <!-- .slide: data-step="verify" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/01-wave-about-fixed.png" alt="The About page in WAVE after the fix. The photo now shows its alt text, Shelves of books at Harbor Public Library, with no alert icon. The divider shows an ARIA icon and role equals none, meaning it is marked decorative.">
-    </div>
-  </div>
-  <div class="example-text">
-    <ol>
-      <li>Rerun WAVE: the alerts are gone</li>
-      <li>Rescan: the divider is <strong>decorative</strong>, so no warning</li>
-      <li>Listen with a screen reader: does the alt say what the image is for?</li>
-    </ol>
-  </div>
-</div>
+1. Rescan: **Low-quality Alternative Text** is gone
+2. The divider is **decorative** (`role="none"`), so no warning
+3. Listen with a screen reader: does the alt say what the image is for?
 
 Note:
-- WAVE: photo shows its alt, divider shows `role="none"`
+- Photo shows its alt, divider shows `role="none"`
 - Decorative is a person's call, never a way to lower the count
 - "image" passes the scan and is still useless
-- Extension sees one page, not the other 424
+- The scan checks this page. A person judges the words
 
 ---
 
-## <span class="r-fit-text">2. Contrast</span>
+## 2. Contrast
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 1.4.3 · found with a plugin: Accessibility Checker
+WCAG 1.4.3 · source: the theme
 
 Note:
 - Accessibility Checker Pro: Full Site Scan
-- Other scanners work too, same framework
 - Skip what it is: read the report
 
 ---
@@ -269,6 +236,7 @@ Note:
   </div>
   <div class="example-text">
     <p><strong>855 instances. 425 pages.</strong></p>
+    <p>Open one: the footer text fails the <strong>4.5:1</strong> minimum.</p>
     <p>Low-contrast text is hard to read for people with low vision.</p>
   </div>
 </div>
@@ -276,7 +244,9 @@ Note:
 Note:
 - Read the numbers aloud
 - 855 vs 1 or 2 for everything else
-- Ask: what does 425 pages tell you?
+- Open one issue: the footer text
+- The scanner says it fails, not by how much
+- Next: Trace shows the ratio
 
 ---
 
@@ -290,6 +260,7 @@ Note:
 - **Source: the theme**
 
 Note:
+- Ask the room: what does 425 of 425 pages tell you?
 - Question: where does this contrast problem live?
 - Every page, same text: theme
 - Say the number: 855
@@ -306,13 +277,15 @@ Note:
 ```
 
 - DevTools: the footer text uses `--wp--preset--color--muted`
-- On white: **2.6:1**. WCAG AA needs **4.5:1**
+- The parent theme sets it to `#9aa0a6`
+- The color picker shows **2.64:1**. AA needs **4.5:1**
 - Same color, every page → one cause
 
 Note:
 - Now the exact line
 - Read the code aloud
-- DevTools on footer, search theme for the slug
+- DevTools on footer: Styles pane, click the color swatch, read Contrast ratio (2.64)
+- Search the theme for the slug
 - Query Monitor if it's not this easy
 
 ---
@@ -331,7 +304,7 @@ Note:
 ```
 
 - Copy **all four** colors: the child palette replaces the parent's
-- Change one: `muted` goes from 2.6:1 to **6.5:1**
+- Change one: `muted` goes from 2.64:1 to **6.45:1**
 - Child theme, **never** the parent: updates overwrite it
 
 Note:
@@ -359,12 +332,13 @@ Note:
 
 ---
 
-## <span class="r-fit-text">3. Keyboard</span>
+## 3. No visible focus
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 2.4.7 and 2.1.1 · found by hand
+WCAG 2.4.7 and 2.1.1 · source: the theme · found by hand
 
 Note:
+- This is the manual audit
 - No scanner reports these
 - Resize the window narrow for the Menu button
 - Two people-found items from the audit
@@ -372,11 +346,11 @@ Note:
 ---
 
 ## A green scan. A broken keyboard.
-<!-- .slide: data-step="understand" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="understand" data-issue="No visible focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - Press **Tab** through the page: no visible focus
 - The **Menu** button never gets focus, so a keyboard user can't open the menu
-- No scanner reports either one
+- This is the **manual audit**: no scanner reports either one
 
 Note:
 - Do it live: Tab, nothing shows
@@ -387,7 +361,7 @@ Note:
 ---
 
 ## Trace it: two causes in the theme
-<!-- .slide: data-step="trace" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="trace" data-issue="No visible focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```css
 /* Parent style.css */
@@ -410,7 +384,7 @@ Note:
 ---
 
 ## Fix it in the child theme
-<!-- .slide: data-step="fix" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="fix" data-issue="No visible focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```css
 /* harbor-child/style.css */
@@ -438,7 +412,7 @@ Note:
 ---
 
 ## Verify it: use the keyboard
-<!-- .slide: data-step="verify" data-issue="Keyboard" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="verify" data-issue="No visible focus" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Tab through the page: every link and the Menu button shows a ring
 2. On Menu: Enter or Space opens it, and a screen reader says "expanded"
@@ -451,10 +425,10 @@ Note:
 
 ---
 
-## <span class="r-fit-text">4. Plugin form</span>
+## 4. Missing label
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-WCAG 3.3.2 and 2.4.4 · a plugin we can't edit
+WCAG 3.3.2 · source: a plugin we can't edit
 
 Note:
 - Third-party code
@@ -464,53 +438,53 @@ Note:
 ---
 
 ## Example: a plugin's form
-<!-- .slide: data-step="understand" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="understand" data-issue="Missing label" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <div class="example-row stacked">
   <div class="example-image">
     <div class="browser-frame">
       <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/03-newsletter-form.png" alt="The Newsletter page. An email field outlined in red has only placeholder text and no label. An RSS icon link below the Subscribe button is outlined in red and has no text.">
+      <img src="img/03-newsletter-form.png" alt="The Newsletter page. An email field outlined in red has only placeholder text and no label.">
     </div>
   </div>
   <div class="example-text">
-    <p>The email field has <strong>only a placeholder</strong>. The RSS icon has <strong>no text</strong>.</p>
-    <p>It's a plugin. We can't edit it, and an update would overwrite us.</p>
-    <p><strong>→ Check for a setting, then a filter</strong></p>
+    <p>The email field has <strong>only a placeholder</strong>.</p>
+    <p>A screen reader says "edit text" and nothing else. <strong>A placeholder is not a label.</strong></p>
   </div>
 </div>
 
 Note:
-- Plugin we don't own
-- Next: where the ladder says to look
+- Live: VoiceOver on the Newsletter page
+- Hear it first: "edit text", no name
+- The scan flags it too, but this is what the user hears
+- Next: where does this markup come from?
 
 ---
 
-## Same flag, different cause
-<!-- .slide: data-step="trace" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## Trace it: a plugin we can't edit
+<!-- .slide: data-step="trace" data-issue="Missing label" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row stacked">
-  <div class="example-image">
-    <div class="browser-frame">
-      <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img src="img/02-empty-link.png" alt="Placeholder mockup comparing two code snippets. On the About page an empty link was added in the page content. On the Newsletter page an empty link is printed by the signup plugin. Both have an icon and no text.">
-    </div>
-  </div>
-  <div class="example-text">
-    <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
-    <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
-    <p>Same rule. Two sources. Two different fixes.</p>
-  </div>
-</div>
+```html
+<!-- Printed by the Tidewatch Signup plugin -->
+<form class="tidewatch-signup">
+  <input id="tw-email" type="email"
+    placeholder="Email address">
+</form>
+```
+
+- The class names the plugin, and only the Newsletter page has it
+- **Source: a plugin.** An update would overwrite any edit we make
 
 Note:
-- Why Trace comes before Fix
-- Content: edit in editor. Plugin: the ladder, soon
+- Live: Inspect the field
+- Class `tidewatch-signup`, shortcode in the page content
+- Search the plugins folder for the class
+- Found in tidewatch-signup.php: not ours to edit
 
 ---
 
 ## The escalation ladder
-<!-- .slide: data-step="fix" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="fix" data-issue="Missing label" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 <ol class="ladder">
 <li class="fragment rung skipped"><strong>Setting:</strong> is there an option?<span class="rung-note">Labels the field, but not the icon link</span></li>
@@ -530,7 +504,7 @@ Note:
 ---
 
 ## Fix it from your own code
-<!-- .slide: data-step="fix" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="fix" data-issue="Missing label" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```php
 // Child theme: functions.php
@@ -539,8 +513,6 @@ add_filter( 'tidewatch_signup_fields',
     $fields[0]['label'] = 'Email address';
     return $fields;
   } );
-add_filter( 'tidewatch_signup_rss_label',
-  fn() => 'RSS feed' );
 ```
 
 - The plugin stays untouched, so updates are safe
@@ -554,75 +526,128 @@ Note:
 ---
 
 ## Verify it
-<!-- .slide: data-step="verify" data-issue="Plugin form" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+<!-- .slide: data-step="verify" data-issue="Missing label" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-1. Rescan: **Missing form label** and **Empty link** clear
-2. Screen reader: "Email address, edit text" and "RSS feed, link"
-3. Report both issues upstream
+1. Rescan: **Missing form label** clears
+2. Screen reader: "Email address, edit text"
+3. Report it upstream
 
 Note:
 - Placeholder vanishes when you type
+- The fix lives in the child theme, so a plugin update won't undo it
 - Upstream fixes it for every site
 
 ---
 
-## <span class="r-fit-text">5. At scale</span>
+## 5. Empty link, fixed by AI
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-All of it again, with AI and the Skill
+WCAG 2.4.4 · sources: content and a plugin
 
 Note:
 - Same framework, run by an agent
-- Plugin scan data through MCP
+- Four issues left: two empty links, two ARIA hidden warnings
+- I narrate every tool call out loud
 
 ---
 
-## <span class="r-fit-text">Without the Skill: 858 → 0</span>
+## What's in the Skill
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-Same site, same prompt, no Skill. Errors after a full-site scan.
+The framework, written down for an agent.
 
-It traced contrast to the parent theme, fixed it in the child theme, and found the invisible focus ring and the `<div>` menu button on its own.
+- **Understand, Trace, Fix, Verify:** each step has a goal
+- **Never** edit parent theme or plugin files
+- **Never** dismiss an issue to lower the count
+- **Never** invent alt text or labels
+- A green scan is **not** an accessible site
+- Can't trace it? **Don't fix it**
 
 Note:
-- Capable agent did most of it unaided
-- Both: 0 errors, nothing dismissed, parent untouched
-- One run each: don't oversell
+- Fix order: setting, filter or hook, replace, report upstream
+- Same rules we used for the first four issues
 
 ---
 
-## With the Skill
-<!-- .slide: data-step="all" data-issue="Contrast, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## What the MCP gives the agent
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-**Same result. A different handoff.**
-
-| | No Skill | With Skill |
-| --- | --- | --- |
-| Errors after scan | 0 | 0 |
-| Commits | 0 | 4 |
-| Settings checked first | No | Yes |
-| Upstream reports | None | 3 drafted |
-| Keyboard test | Simulated | Real keys |
-
-<small>One run each, same prompt, same starting site.</small>
+| Tool | It answers |
+| --- | --- |
+| `get-audit` | What is wrong, and how many? |
+| `get-issue-details` | What is the exact HTML that failed? |
+| `rescan-post` | Did the fix work? |
+| `dismiss-issue` | The one the Skill forbids using to lower the count |
 
 Note:
-- Skill makes work reviewable, not possible
-- With: 4 commits. Without: uncommitted
-- Say it: one run each, same prompt
+- Full names start with accessibility-checker-
+- This is how the agent reads the scan and rescans
+- Dismiss exists. The Skill says never to use it for the count
 
 ---
 
-## Verify: rescan through MCP
-<!-- .slide: data-step="verify" data-issue="Contrast, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## Understand: the agent reads the audit
+<!-- .slide: data-step="understand" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-- The agent triggers a rescan through the Accessibility Checker MCP
-- The count drops again: contrast from 855 to 0
-- Then a person checks with a keyboard and screen reader
+- Asks the scanner what is wrong: **Empty link** on About and on Newsletter
+- The two **ARIA hidden** warnings sit on the same icons
+- It works from scan data, not guesses
 
 Note:
-- Role in the loop, not exact commands
+- One-sentence prompt, said out loud
+- Narrate each call: "It's asking the scanner what is wrong"
+- Show the result that matters, not the log
+
+---
+
+## Trace: same flag, different cause
+<!-- .slide: data-step="trace" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+- **About:** an editor added an icon-only link. Source: **content**
+- **Newsletter:** the signup form's RSS icon. Source: **a plugin**
+- Same rule. Two sources. **Two different fixes**
+
+Note:
+- Why Trace comes before Fix
+- Narrate: "Now it's asking for the exact markup"
+- Content: edit in the editor. Plugin: the ladder
+
+---
+
+## Fix: two sources, two fixes
+<!-- .slide: data-step="fix" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+- **About (content):** give the link an accessible name, in the editor
+- **Newsletter (plugin):** the plugin's filter, from the child theme
+
+```php
+add_filter( 'tidewatch_signup_rss_label',
+  fn() => 'RSS feed' );
+```
+
+- One commit per fix. An upstream report drafted. **Nothing dismissed**
+
+Note:
+- Read the commit messages: source, fix, how verified
+- The plugin stays untouched
+
+---
+
+## Verify: rescan through the MCP
+<!-- .slide: data-step="verify" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+### <span class="r-fit-text">Zero issues.</span>
+
+- The agent rescans through the Accessibility Checker MCP
+- Real key presses on the menu
+- Then a person with a screen reader
+
+Note:
+- THE payoff for the hook: zero of both
 - Green scan is necessary, not sufficient
+- Without the Skill: I ran this once. It also reached zero, but with no commits, no settings check, simulated key presses
+- One run each, same prompt, same site: an anecdote
+- The Skill makes the work reviewable, not possible
 
 ---
 
@@ -638,21 +663,6 @@ Does it **follow the framework**, or just **patch symptoms**?
 
 Note:
 - Useful with or without my Skill
-
----
-
-## Choosing the tool
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-| Tool | Best for | Watch out for |
-| --- | --- | --- |
-| Browser extension | One page, quick diagnosis | Can't see patterns |
-| WordPress plugin | Sitewide patterns, monitoring | Auto-fixes can hide the cause |
-| By hand | Root-cause and template fixes | Slow; needs dev skill |
-| AI + Skill | Scale, repetitive fixes | Needs human review |
-
-Note:
-- Read the table row by row
 
 ---
 
@@ -692,7 +702,7 @@ Note:
 - The demo site's theme, plugin and content, to run in any WordPress install
 - Every fix as its own commit, with how it was verified
 - The remediation Skill for your AI agent
-- Contrast and AI use Accessibility Checker Pro. Any scanner works
+- The framework works with any scanner. The AI section uses Accessibility Checker Pro
 
 Note:
 - Link in chat again
@@ -716,3 +726,26 @@ Podcast: <a href="https://accessibilitycraft.com" aria-label="Accessibility Craf
 Note:
 - Thank you
 - Hand off to Q&A
+
+---
+
+## Backup: with and without the Skill
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+**Same result. A different handoff.**
+
+| | No Skill | With Skill |
+| --- | --- | --- |
+| Errors after scan | 0 | 0 |
+| Commits | 0 | 4 |
+| Settings checked first | No | Yes |
+| Upstream reports | None | 3 drafted |
+| Keyboard test | Simulated | Real keys |
+
+<small>One run each, same prompt, same starting site.</small>
+
+Note:
+- Show only if asked: does the Skill matter?
+- Both runs: 858 errors to 0, nothing dismissed, parent untouched
+- Without the Skill it traced contrast to the parent theme and fixed it in the child theme unaided
+- The Skill makes work reviewable, not possible
