@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Demo Content
- * Description: Seeds the "Beyond the Audit" demo site: an About page with filename alt text and 420 Field notes posts.
+ * Description: Seeds the "Beyond the Audit" demo site: an About page with filename alt text and 420 Library news posts.
  * Version: 1.0.0
  */
 
@@ -36,21 +36,21 @@ function demo_content_seed() {
 
 	wp_delete_post( 1, true ); // Default "Hello world!" post.
 	wp_delete_post( 2, true ); // Default sample page.
-	update_option( 'blogname', 'Harbor Fieldwork' );
-	update_option( 'blogdescription', 'Notes from the shoreline' );
+	update_option( 'blogname', 'Harbor Public Library' );
+	update_option( 'blogdescription', 'Books, programs and a place for everyone' );
 	update_option( 'permalink_structure', '/%postname%/' );
 
 	// Act 1: one page, two images whose alt text is a file name. One is
 	// informative, one is decorative, so the right fixes differ.
 	$photo   = demo_content_image( 'IMG_4021-final-v2.png' );
 	$divider = demo_content_image( 'divider-wave-2.png' );
-	$icon_link = '<!-- wp:html --><p><a href="https://example.com/harbor-fieldwork"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 10l16-8-6 16-2-6z"/></svg></a></p><!-- /wp:html -->';
+	$icon_link = '<!-- wp:html --><p><a href="https://example.com/harbor-library"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 10l16-8-6 16-2-6z"/></svg></a></p><!-- /wp:html -->';
 	wp_insert_post( [
 		'post_type'    => 'page',
 		'post_status'  => 'publish',
 		'post_title'   => 'About',
 		'post_name'    => 'about',
-		'post_content' => '<!-- wp:paragraph --><p>Harbor Fieldwork collects short notes from the shoreline: tides, birds and weather.</p><!-- /wp:paragraph -->' . $photo . '<!-- wp:paragraph --><p>Our volunteers log what they see at dawn, every day of the year.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>How we work</h2><!-- /wp:heading -->' . $divider . '<!-- wp:paragraph --><p>Follow along on our shared map:</p><!-- /wp:paragraph -->' . $icon_link,
+		'post_content' => '<!-- wp:paragraph --><p>Harbor Public Library lends books, runs programs and offers free internet access to everyone in our community.</p><!-- /wp:paragraph -->' . $photo . '<!-- wp:paragraph --><p>Our staff and volunteers help patrons every day of the week.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Visit us</h2><!-- /wp:heading -->' . $divider . '<!-- wp:paragraph --><p>Find us on the community map:</p><!-- /wp:paragraph -->' . $icon_link,
 	] );
 
 	// Ladder demo: a third-party plugin's form, fixed from our own code.
@@ -59,37 +59,37 @@ function demo_content_seed() {
 		'post_status'  => 'publish',
 		'post_title'   => 'Newsletter',
 		'post_name'    => 'newsletter',
-		'post_content' => '<!-- wp:paragraph --><p>Get the weekly tide report by email.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Sign up</h2><!-- /wp:heading --><!-- wp:shortcode -->[tidewatch_signup]<!-- /wp:shortcode -->',
+		'post_content' => '<!-- wp:paragraph --><p>Get our weekly new-books list by email.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Sign up</h2><!-- /wp:heading --><!-- wp:shortcode -->[tidewatch_signup]<!-- /wp:shortcode -->',
 	] );
 
-	$field_notes = wp_insert_post( [
+	$library_news = wp_insert_post( [
 		'post_type'    => 'page',
 		'post_status'  => 'publish',
-		'post_title'   => 'Field notes',
-		'post_name'    => 'field-notes',
-		'post_content' => '<!-- wp:paragraph --><p>Every note from the shoreline, newest first.</p><!-- /wp:paragraph -->',
+		'post_title'   => 'Library news',
+		'post_name'    => 'library-news',
+		'post_content' => '<!-- wp:paragraph --><p>Every announcement from the library, newest first.</p><!-- /wp:paragraph -->',
 	] );
 
 	// Act 2/3: hundreds of pages that all inherit the same theme-level cause.
-	$subjects = [ 'Low tide', 'Gull count', 'Fog bank', 'Driftwood', 'Salt marsh', 'Heron sighting', 'Storm swell', 'Sandbar', 'Kelp wrack', 'Tide pool' ];
+	$subjects = [ 'New arrivals', 'Book club pick', 'Story time', 'Author talk', 'Chess club', 'Resume help', 'Tax help', 'Teen night', 'Local history', 'Seed library' ];
 	for ( $i = 1; $i <= DEMO_POST_COUNT; $i++ ) {
 		$subject = $subjects[ $i % count( $subjects ) ];
 		wp_insert_post( [
 			'post_status'  => 'publish',
-			'post_title'   => sprintf( '%s, entry %d', $subject, $i ),
-			'post_content' => '<!-- wp:paragraph --><p>' . $subject . ' observed along the north shore.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Conditions</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Conditions were calm and visibility was good.</p><!-- /wp:paragraph -->',
+			'post_title'   => sprintf( '%s, update %d', $subject, $i ),
+			'post_content' => '<!-- wp:paragraph --><p>' . $subject . ' at the main branch.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Details</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Everyone is welcome and no registration is needed.</p><!-- /wp:paragraph -->',
 			'post_date'    => gmdate( 'Y-m-d H:i:s', strtotime( '-' . $i . ' days' ) ),
 		] );
 	}
 
 	update_option( 'show_on_front', 'page' );
-	update_option( 'page_for_posts', $field_notes );
+	update_option( 'page_for_posts', $library_news );
 	$home = wp_insert_post( [
 		'post_type'    => 'page',
 		'post_status'  => 'publish',
 		'post_title'   => 'Home',
 		'post_name'    => 'home',
-		'post_content' => '<!-- wp:paragraph --><p>Welcome to Harbor Fieldwork.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Recent field notes</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Observations from the north shore, updated weekly.</p><!-- /wp:paragraph -->',
+		'post_content' => '<!-- wp:paragraph --><p>Welcome to Harbor Public Library.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Recent news</h2><!-- /wp:heading --><!-- wp:paragraph --><p>What is new at the library, updated weekly.</p><!-- /wp:paragraph -->',
 	] );
 	update_option( 'page_on_front', $home );
 	flush_rewrite_rules();

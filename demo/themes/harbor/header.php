@@ -12,7 +12,7 @@
 	<div class="menu-toggle" id="menu-toggle">Menu</div>
 	<nav class="primary-nav" id="primary-menu" aria-label="Primary">
 		<?php wp_nav_menu( [ 'theme_location' => 'primary', 'container' => false, 'fallback_cb' => function () {
-			echo '<ul><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/about/' ) ) . '">About</a></li><li><a href="' . esc_url( home_url( '/field-notes/' ) ) . '">Field notes</a></li><li><a href="' . esc_url( home_url( '/newsletter/' ) ) . '">Newsletter</a></li></ul>';
+			echo '<ul><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li><li><a href="' . esc_url( home_url( '/about/' ) ) . '">About</a></li><li><a href="' . esc_url( home_url( '/library-news/' ) ) . '">Library news</a></li><li><a href="' . esc_url( home_url( '/newsletter/' ) ) . '">Newsletter</a></li></ul>';
 		} ] ); ?>
 	</nav>
 </header>
