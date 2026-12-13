@@ -31,12 +31,12 @@ Note:
 
 ---
 
-## <span class="r-fit-text">862 issues. 425 pages.</span>
+## <span class="r-fit-text">861 issues. 425 pages.</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 This is our demo site, Harbor Fieldwork, as it stands today.
 
-By the end of the talk: **zero errors**.
+By the end of the talk: **zero issues**.
 
 Note:
 - Real scan of the demo site, as it is now
@@ -195,12 +195,14 @@ Note:
 
 - **Photo that carries meaning:** describe what it shows
 - **Decorative divider:** empty alt, not missing alt
+- The scanner then asks you to **confirm** it: dismiss with a reason
 - Block alt text vs. Media Library alt text
 - Fix the **process**, not just the page: who uploads, and what do they know?
 
 Note:
 - Only a person knows what the image is for
 - Media Library alt fills in on insert only
+- Empty alt trips a "needs review" warning: that's the prompt to confirm
 
 ---
 
@@ -208,9 +210,11 @@ Note:
 <!-- .slide: data-step="verify" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. Rerun the extension: the error is gone
-2. Listen with a screen reader: does the alt text say what the image is for?
+2. Accessibility Checker flags the empty alt as **needs review**: dismiss it, with the reason "decorative divider"
+3. Listen with a screen reader: does the alt text say what the image is for?
 
 Note:
+- Dismissal needs a reason: a person's call, never to lower the count
 - "image" passes the scan and is still useless
 - Extension sees one page, not the other 423
 
@@ -293,7 +297,7 @@ One cause: text contrast. 854 failures on 424 pages.
 
 Note:
 - 854 contrast failures, 424 pages
-- Whole scan: 862. The other 8 are planted
+- Whole scan: 861. The other 7 are planted
 - One parent theme palette value
 - Plant it, pay off in Act 3
 
@@ -376,7 +380,7 @@ Note:
 
 Note:
 - THE moment: pause after the rescan
-- 862 issues on 425 pages, then 5 on 2 (contrast 854 to 0)
+- 861 issues on 425 pages, then 4 on 1 (contrast 854 to 0)
 - Then tab through the page
 
 ---
