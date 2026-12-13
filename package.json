@@ -12,6 +12,7 @@
     "env:reset": "npx --yes @wordpress/env clean all && bash scripts/env-up.sh",
     "demo:start": "bash scripts/demo-state.sh start",
     "demo:fixed": "bash scripts/demo-state.sh fixed",
+    "demo:reset-content": "bash scripts/demo-state.sh content",
     "mcp:connect": "bash scripts/mcp-connect.sh"
   },
   "repository": {

@@ -30,7 +30,11 @@ npm install
 npm run env:up      # site at http://localhost:8900  (admin / password)
 npm run env:stop
 npm run env:reset   # rebuild from scratch
+npm run demo:start  # reset to the starting point: broken child theme, About page with file-name alt text
+npm run demo:fixed  # the finished state (child theme fixes)
 ```
+
+`demo:start` refuses to run if the child theme has uncommitted changes. Run `npm run demo:fixed && npm run demo:start`. It resets the About page too (`npm run demo:reset-content` does only that). Run a Full Site Scan afterwards so the stored scan results match the site.
 
 It installs the free Accessibility Checker, activates the `harbor-child` theme and both plugins, and seeds the content. The free plugin scans one post at a time in the editor.
 
