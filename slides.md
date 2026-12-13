@@ -247,9 +247,11 @@ Note:
 ## <span class="r-fit-text">Mode 2: The whole site</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-With a WordPress plugin.
+With a WordPress plugin: **Accessibility Checker**.
 
 Note:
+- Accessibility Checker Pro: Full Site Scan
+- Other scanners work too, same framework
 - Skip what it is: read the report
 
 ---
