@@ -31,15 +31,18 @@ Note:
 
 ---
 
-## <span class="r-fit-text">862 issues. 425 pages.</span>
+## <span class="r-fit-text">862 scanner issues. 425 pages.</span>
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 This is our demo site, Harbor Public Library, as it stands today.
 
-By the end of the talk: **zero issues**.
+Plus **2 more** that only a person can find.
+
+By the end of the talk: **zero of both**.
 
 Note:
 - Real scan of the demo site, as it is now
+- The 2 by hand: keyboard focus, menu button
 - We fix it live, one item at a time
 - Check the count at the end
 
