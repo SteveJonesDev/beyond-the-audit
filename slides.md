@@ -98,7 +98,7 @@ Note:
 
 ---
 
-## The layers where issues start
+## The five sources of issues
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 1. **Content:** what editors type and upload
@@ -109,7 +109,7 @@ Note:
 
 Note:
 - A map, not a model to memorize
-- The layer decides the fix
+- The source decides the fix
 
 ---
 
@@ -119,7 +119,7 @@ Note:
 ### <span class="r-fit-text">Understand → Trace → Fix → Verify</span>
 
 - **Understand:** what the barrier is and who it affects
-- **Trace:** which layer it comes from
+- **Trace:** which source it comes from
 - **Fix:** the fix closest to the source that survives updates
 - **Verify:** prove the barrier is gone, not just that the scan went green
 
@@ -195,7 +195,7 @@ Note:
 - Live: right-click the photo, Inspect
 - `<figure class="wp-block-image">`: a block made it, so likely content
 - Theme or plugin class instead: look there
-- Inspect shows the layer, not where the alt is set
+- Inspect shows the source, not where the alt is set
 - Editor: click the block, read its Alt field
 - Media Library: open the item, compare alt
 - Same in both: likely copied on insert
@@ -280,24 +280,24 @@ Note:
 
 ---
 
-## Trace it: which layer?
+## Trace it: which source?
 <!-- .slide: data-step="trace" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - Contrast fails on **425 of 425 pages**
 - Not one page, so **not content**
 - Pages with no form or special block fail too, so **not a plugin**
 - The failing text is the same on every page: footer, post date
-- **Layer: the theme**
+- **Source: the theme**
 
 Note:
 - Question: where does this contrast problem live?
 - Every page, same text: theme
 - Say the number: 855
-- Layer first, then the exact line
+- Source first, then the exact line
 
 ---
 
-## Trace it to the source
+## Trace it to the exact line
 <!-- .slide: data-step="trace" data-issue="Contrast" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 ```json
@@ -403,7 +403,7 @@ Note:
 - A `<div>` has no keyboard access and no expanded state
 
 Note:
-- Layer: the theme
+- Source: the theme
 - Inspect the Menu: it's a div
 - Both fixes go in the child theme
 
@@ -499,7 +499,7 @@ Note:
   <div class="example-text">
     <p>"Empty link" on <strong>About</strong>: an editor added an icon-only link. <strong>Content.</strong></p>
     <p>"Empty link" on <strong>Newsletter</strong>: the signup form's RSS icon. <strong>Plugin.</strong></p>
-    <p>Same rule. Two layers. Two different fixes.</p>
+    <p>Same rule. Two sources. Two different fixes.</p>
   </div>
 </div>
 
@@ -672,7 +672,7 @@ Note:
 ## Key takeaways
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-1. The layer an issue comes from decides how you fix it
+1. The source of an issue decides how you fix it
 2. **Understand → Trace → Fix → Verify** works with any tool
 3. Fix at the source: one change can close hundreds of issues
 4. Verify with people, not just scanners
