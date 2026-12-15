@@ -365,12 +365,6 @@ Shelves of books at Harbor Public Library
 - The class names the plugin, and only the Newsletter page has it
 - **Source: a plugin.** An update would overwrite any edit we make
 
-Note:
-- Live: Inspect the field
-- Class `tidewatch-signup`, shortcode in the page content
-- Search the plugins folder for the class
-- Found in tidewatch-signup.php: not ours to edit
-
 ---
 
 ## The escalation ladder
