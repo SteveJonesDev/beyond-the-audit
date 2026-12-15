@@ -608,12 +608,13 @@ Note:
 
 ---
 
-## Understand: the agent reads the audit
-<!-- .slide: data-step="understand" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+## Watch the agent run
+<!-- .slide: data-step="all" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-- Asks the scanner what is wrong: **Empty link** on About and on Newsletter
-- The two **ARIA hidden** warnings sit on the same icons
-- It works from scan data, not guesses
+- **Understand:** does it read the scan first?
+- **Trace:** does it name the source of each link?
+- **Fix:** which rung, and does it stay out of third-party files?
+- **Verify:** does it rescan, and say what it didn't check?
 
 ```text
 Use the wp-a11y-remediation skill. Fix the Empty link
@@ -624,41 +625,22 @@ anything, tell me the source of each and your plan.
 Note:
 - Type this prompt, and read it out loud:
   "Use the wp-a11y-remediation skill. Fix the Empty link issues on http://localhost:8900. Before you change anything, tell me the source of each and your plan."
-- Narrate each call: "It's asking the scanner what is wrong"
-- Show the result that matters, not the log
+- Narrate each call out loud, and show the result that matters, not the log
+- Four issues left: two empty links, two ARIA hidden warnings
 
 ---
 
-## Trace: same flag, different cause
-<!-- .slide: data-step="trace" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-- **About:** an editor added an icon-only link. Source: **content**
-- **Newsletter:** the signup form's RSS icon. Source: **a plugin**
-- Same rule. Two sources. **Two different fixes**
-
-Note:
-- Why Trace comes before Fix
-- Narrate: "Now it's asking for the exact markup"
-- Content: edit in the editor. Plugin: the ladder
-
----
-
-## Fix: two sources, two fixes
+## Same flag. Two sources. Two fixes.
 <!-- .slide: data-step="fix" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-- **About (content):** give the link an accessible name, in the editor
-- **Newsletter (plugin):** the plugin's filter, from the child theme
-
-```php
-add_filter( 'tidewatch_signup_rss_label',
-  fn() => 'RSS feed' );
-```
-
-- One commit per fix. An upstream report drafted. **Nothing dismissed**
+- **About:** an editor's icon-only link. Source: **content**. Fix: a name, in the editor
+- **Newsletter:** the signup form's RSS icon. Source: **a plugin**. Fix: its own filter, from the child theme
+- The plugin stays untouched. An upstream report drafted. **Nothing dismissed**
 
 Note:
-- Read the commit messages: source, fix, how verified
-- The plugin stays untouched
+- Same rule, two causes: why Trace comes before Fix
+- Read the agent's own report: source, rung, what it did not check
+- It leaves the changes uncommitted and gives a commit message
 
 ---
 
