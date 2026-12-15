@@ -466,12 +466,6 @@ issues on http://localhost:8900. Before you change
 anything, tell me the source of each and your plan.
 ```
 
-Note:
-- Type this prompt, and read it out loud:
-  "Use the wp-a11y-remediation skill. Fix the Empty link issues on http://localhost:8900. Before you change anything, tell me the source of each and your plan."
-- Narrate each call out loud, and show the result that matters, not the log
-- Four issues left: two empty links, two ARIA hidden warnings
-
 ---
 
 ## Same flag. Two sources. Two fixes.
