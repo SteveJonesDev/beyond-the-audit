@@ -493,12 +493,6 @@ anything, tell me the source of each and your plan.
   </div>
 </div>
 
-Note:
-- THE payoff for the hook: zero of both
-- Green scan is necessary, not sufficient
-- If asked: I ran it once without the Skill and it also reached zero. One run, an anecdote
-- The Skill makes the work reviewable, not possible
-
 ---
 
 ## How to judge any AI remediation tool
