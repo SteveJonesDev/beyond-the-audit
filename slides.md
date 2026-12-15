@@ -478,15 +478,6 @@ anything, tell me the source of each and your plan.
 
 ---
 
-## Same flag. Two sources. Two fixes.
-<!-- .slide: data-step="fix" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-- **About:** an editor's icon-only link. Source: **content**. Fix: a name, in the editor
-- **Newsletter:** the signup form's RSS icon. Source: **a plugin**. Fix: its own filter, from the child theme
-- The plugin stays untouched. An upstream report drafted. **Nothing dismissed**
-
----
-
 ## Verify: rescan through the MCP
 <!-- .slide: data-step="verify" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
