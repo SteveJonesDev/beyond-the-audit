@@ -61,6 +61,8 @@ Goal: name the exact place that produces the bad markup. Do this for **one repre
 
 Start at the lowest rung that works. Skip a rung only with a reason you can state.
 
+Whenever you name a rung, in your plan, task list, progress notes or report, write its number and its name: **Rung 1: Setting**, **Rung 2: Filter, hook or override**, **Rung 3: Replace**, **Rung 4: Report upstream**. Never write "rung 1" or "the rung 1 check" on its own. Say how it went after the name, for example "Rung 1: Setting (checked, nothing fit)".
+
 1. **Setting.** A plugin or theme option, the Customizer, or Global Styles. Cheapest, and survives updates.
 2. **Filter, hook or override from your own code.** In a child theme, a small plugin, or an mu-plugin: a filter the plugin exposes, a template override, a `theme.json` override, extra CSS.
 3. **Replace.** Swap the plugin, block or component for an accessible one. Costs more and changes behavior; weigh it and ask.
