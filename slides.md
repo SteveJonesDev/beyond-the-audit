@@ -475,11 +475,6 @@ anything, tell me the source of each and your plan.
 - **Newsletter:** the signup form's RSS icon. Source: **a plugin**. Fix: its own filter, from the child theme
 - The plugin stays untouched. An upstream report drafted. **Nothing dismissed**
 
-Note:
-- Same rule, two causes: why Trace comes before Fix
-- Read the agent's own report: source, rung, what it did not check
-- It leaves the changes uncommitted and gives a commit message
-
 ---
 
 ## Verify: rescan through the MCP
