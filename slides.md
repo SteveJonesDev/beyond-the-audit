@@ -130,12 +130,6 @@ Every issue comes from one of five **sources**:
 - One alt text is `IMG_4021-final-v2.png`. The other is `divider-wave-2.png`
 - **They need different fixes**
 
-Note:
-- Live: About page, Accessibility Checker open
-- Screen reader reads the file name aloud
-- Photo carries meaning, divider is decoration
-- It's a warning, not an error: it asks you to judge
-
 ---
 
 ## Trace it: content or template?
