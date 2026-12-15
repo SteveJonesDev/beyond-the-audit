@@ -331,11 +331,6 @@ Shelves of books at Harbor Public Library
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan | Plugin |
 
-Note:
-- Third-party code
-- Never edit third-party files
-- Use its own hooks
-
 ---
 
 ## Example: a plugin's form
