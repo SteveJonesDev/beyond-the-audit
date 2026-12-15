@@ -349,12 +349,6 @@ Shelves of books at Harbor Public Library
   </div>
 </div>
 
-Note:
-- Live: VoiceOver on the Newsletter page
-- Hear it first: "edit text", no name
-- The scan flags it too, but this is what the user hears
-- Next: where does this markup come from?
-
 ---
 
 ## Trace it: a plugin we can't edit
