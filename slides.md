@@ -377,12 +377,6 @@ Shelves of books at Harbor Public Library
 <li class="fragment rung chosen"><strong>Report upstream:</strong> always<span class="rung-note">Fixes it for every site using the plugin</span></li>
 </ol>
 
-Note:
-- Click per rung: check, say the result
-- Rung 1 fixes the field (tested), not the link
-- Rungs 2 and 4 stay lit: our path
-- Real project: try the setting first
-
 ---
 
 ## Fix it from your own code
