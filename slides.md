@@ -121,6 +121,8 @@ Every issue comes from one of five **sources**:
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan | Content |
 
+<div class="browser-frame issue-shot"><div class="browser-frame-bar"><span></span><span></span><span></span></div><img src="img/issue-alt-text.png" alt="The About page. The photo's alt text is IMG_4021-final-v2.png and the divider's alt text is divider-wave-2.png, both file names."></div>
+
 ---
 
 ## Example: two images, same flag
@@ -174,6 +176,8 @@ Shelves of books at Harbor Public Library
 | WCAG | Where | Finding | Found by | Source |
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 425 pages | Text contrast below 4.5:1 | Scan | Theme |
+
+<div class="browser-frame issue-shot"><div class="browser-frame-bar"><span></span><span></span><span></span></div><img src="img/issue-contrast.png" alt="The footer text on the home page, outlined in red: pale gray text on white that is hard to read."></div>
 
 ---
 
@@ -261,6 +265,8 @@ Shelves of books at Harbor Public Library
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | All pages | No visible keyboard focus | Manual | Theme |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org, opens in a new window">2.1.1</a> | All pages | Menu button: no keyboard access | Manual | Theme |
 
+<div class="browser-frame issue-shot"><div class="browser-frame-bar"><span></span><span></span><span></span></div><img style="max-height:150px" src="img/issue-focus.png" alt="The site header with keyboard focus on the Home link. Nothing shows which link has focus."></div>
+
 ---
 
 ## A green scan. A broken keyboard.
@@ -330,6 +336,8 @@ Shelves of books at Harbor Public Library
 | WCAG | Where | Finding | Found by | Source |
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html" aria-label="WCAG 3.3.2 Labels or Instructions, on w3.org, opens in a new window">3.3.2</a> | Newsletter | Email field has no label | Scan | Plugin |
+
+<div class="browser-frame issue-shot"><div class="browser-frame-bar"><span></span><span></span><span></span></div><img src="img/issue-label.png" alt="The Newsletter sign up form. The email field, outlined in red, has only placeholder text and no label."></div>
 
 ---
 
@@ -413,6 +421,8 @@ add_filter( 'tidewatch_signup_fields',
 | WCAG | Where | Finding | Found by | Source |
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | 2 pages | Link has no text | Scan | Content and plugin |
+
+<div class="issue-row"><div class="browser-frame issue-shot"><div class="browser-frame-bar"><span></span><span></span><span></span></div><img src="img/issue-empty-link-about.png" alt="On the About page, an icon-only link, outlined in red, with no text."></div><div class="browser-frame issue-shot"><div class="browser-frame-bar"><span></span><span></span><span></span></div><img src="img/issue-empty-link-newsletter.png" alt="On the Newsletter page, the RSS icon link, outlined in red, with no text."></div></div>
 
 ---
 

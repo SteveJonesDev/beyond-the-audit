@@ -344,3 +344,7 @@
   transition: opacity 200ms ease;
 }
 .audit-strip.is-hidden { opacity: 0; }
+
+/* Screenshot of the issue under each fix's audit row (divider slides) */
+.issue-shot img { max-height: 190px; width: auto; margin: 0; }
+.issue-row { display: flex; gap: 20px; align-items: flex-start; }
