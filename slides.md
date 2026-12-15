@@ -198,11 +198,6 @@ Note:
   </div>
 </div>
 
-Note:
-- Open one issue: the footer text
-- The scanner says it fails, not by how much
-- Next: Trace shows the ratio
-
 ---
 
 ## Trace it: which source?
