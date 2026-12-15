@@ -311,11 +311,6 @@ Shelves of books at Harbor Public Library
 - A real `<button>` gets Tab, Enter and Space for free
 - A small script keeps `aria-expanded` current
 
-Note:
-- Child header.php replaces the parent's
-- Never edit third-party files
-- Ladder rung 2: an override from our own code
-
 ---
 
 ## Verify it: use the keyboard
