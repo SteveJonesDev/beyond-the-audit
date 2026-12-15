@@ -104,17 +104,14 @@ Note:
 
 ### <span class="r-fit-text">Understand → Trace → Fix → Verify</span>
 
-- **Understand:** what the barrier is, who it affects, and how many
-- **Trace:** which source it comes from
-- **Fix:** the fix closest to the source that survives updates
-- **Verify:** prove the barrier is gone, not just that the scan went green
+<div style="font-size:0.78em">
 
-Note:
-- Understand: **who** (keyboard user), **how many** (425 pages)
-- Trace: **where** (plugin)
-- Fix: **source** (filter)
-- Verify: **prove** (Tab key)
-- "The tools change. The framework doesn't." Repeat at the close
+- **Understand:** what the barrier is, who it affects, and how many<br><small>e.g. keyboard users, 425 pages</small>
+- **Trace:** which source it comes from<br><small>e.g. a plugin we can't edit</small>
+- **Fix:** the fix closest to the source that survives updates<br><small>e.g. the plugin's own filter, from the child theme</small>
+- **Verify:** prove the barrier is gone, not just that the scan went green<br><small>e.g. press Tab and watch the focus</small>
+
+</div>
 
 ---
 
