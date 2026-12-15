@@ -270,12 +270,6 @@ Shelves of books at Harbor Public Library
 - The **Menu** button never gets focus, so a keyboard user can't open the menu
 - This is the **manual audit**: no scanner reports either one
 
-Note:
-- Do it live: Tab, nothing shows
-- Narrow window: Tab skips Menu
-- 2.4.7 focus visible, 2.1.1 keyboard
-- Found by hand, not by the scan
-
 ---
 
 ## Trace it: two causes in the theme
