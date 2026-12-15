@@ -175,10 +175,6 @@ Shelves of books at Harbor Public Library
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" aria-label="WCAG 1.4.3 Contrast (Minimum), on w3.org, opens in a new window">1.4.3</a> | 425 pages | Text contrast below 4.5:1 | Scan | Theme |
 
-Note:
-- Accessibility Checker Pro: Full Site Scan
-- Skip what it is: read the report
-
 ---
 
 ## Reading the sitewide report
