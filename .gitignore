@@ -7,3 +7,6 @@ pro/*
 .wp-env.override.json
 
 .DS_Store
+
+# Local IDE config
+phpcs.xml
