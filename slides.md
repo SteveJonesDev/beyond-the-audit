@@ -49,10 +49,6 @@ Note:
   </div>
 </div>
 
-Note:
-- Pause after "Where do you start?" Take one answer from the chat
-- Describe the screenshot aloud: 858 problems, 4 needs review, 425 pages
-- The 2 by hand: keyboard focus, menu button
 
 ---
 
