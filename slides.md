@@ -663,8 +663,7 @@ Note:
 Note:
 - THE payoff for the hook: zero of both
 - Green scan is necessary, not sufficient
-- Without the Skill: I ran this once. It also reached zero, but with no commits, no settings check, simulated key presses
-- One run each, same prompt, same site: an anecdote
+- If asked: I ran it once without the Skill and it also reached zero. One run, an anecdote
 - The Skill makes the work reviewable, not possible
 
 ---
@@ -746,26 +745,3 @@ Podcast: <a href="https://accessibilitycraft.com" aria-label="Accessibility Craf
 Note:
 - Thank you
 - Hand off to Q&A
-
----
-
-## Backup: with and without the Skill
-<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
-
-**Same result. A different handoff.**
-
-| | No Skill | With Skill |
-| --- | --- | --- |
-| Errors after scan | 0 | 0 |
-| Commits | 0 | 4 |
-| Settings checked first | No | Yes |
-| Upstream reports | None | 3 drafted |
-| Keyboard test | Simulated | Real keys |
-
-<small>One run each, same prompt, same starting site.</small>
-
-Note:
-- Show only if asked: does the Skill matter?
-- Both runs: 858 errors to 0, nothing dismissed, parent untouched
-- Without the Skill it traced contrast to the parent theme and fixed it in the child theme unaided
-- The Skill makes work reviewable, not possible
