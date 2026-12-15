@@ -146,16 +146,6 @@ Note:
 - Theme slug in the path or a plugin prefix → look elsewhere
 - **Ask:** is it on one page, or every page?
 
-Note:
-- Live: right-click the photo, Inspect
-- `<figure class="wp-block-image">`: a block made it, so likely content
-- Theme or plugin class instead: look there
-- Inspect shows the source, not where the alt is set
-- Editor: click the block, read its Alt field
-- Media Library: open the item, compare alt
-- Same in both: likely copied on insert
-- One page or every page? Search the content for the image
-
 ---
 
 ## Fix it: what is each image for?
