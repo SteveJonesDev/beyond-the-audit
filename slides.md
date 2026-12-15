@@ -238,13 +238,6 @@ Shelves of books at Harbor Public Library
 - Change one: `muted` goes from 2.64:1 to **6.45:1**
 - Child theme, **never** the parent: updates overwrite it
 
-Note:
-- Live: open the child theme.json
-- Copy the palette, change only `muted`
-- Reload: the footer text is darker
-- `#595f66` clears 4.5:1 and stays close to the design
-- Ladder rung 2: an override from our own code
-
 ---
 
 ## Verify it
