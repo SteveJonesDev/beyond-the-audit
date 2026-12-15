@@ -518,10 +518,6 @@ Our Skill answers these. The MCP gives it the scan data to answer with.
 - Rescan after theme and plugin updates
 - **Ongoing monitoring:** scheduled full-site scans, and a manual audit on a schedule
 
-Note:
-- Done is not when the ticket closes
-- Scans catch new content and regressions. Only a person catches keyboard and screen reader problems
-
 ---
 
 ## Key takeaways
@@ -533,9 +529,6 @@ Note:
 4. Verify with people, not just scanners
 
 ### <span class="r-fit-text">The framework is the expertise. The tools just apply it.</span>
-
-Note:
-- Pick one audit item this week, trace it to its root
 
 ---
 
