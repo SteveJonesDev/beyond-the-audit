@@ -219,13 +219,6 @@ Shelves of books at Harbor Public Library
 - The color picker shows **2.64:1**. AA needs **4.5:1**
 - Same color, every page → one cause
 
-Note:
-- Now the exact line
-- Read the code aloud
-- DevTools on footer: Styles pane, click the color swatch, read Contrast ratio (2.64)
-- Search the theme for the slug
-- Query Monitor if it's not this easy
-
 ---
 
 ## Fix it once, at the source
