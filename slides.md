@@ -204,12 +204,6 @@ Shelves of books at Harbor Public Library
 - The failing text is the same on every page: footer, post date
 - **Source: the theme**
 
-Note:
-- Ask the room: what does 425 of 425 pages tell you?
-- Question: where does this contrast problem live?
-- Every page, same text: theme
-- Source first, then the exact line
-
 ---
 
 ## Trace it to the exact line
