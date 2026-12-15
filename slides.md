@@ -403,11 +403,6 @@ add_filter( 'tidewatch_signup_fields',
 2. Screen reader: "Email address, edit text"
 3. Report it upstream
 
-Note:
-- Placeholder vanishes when you type
-- The fix lives in the child theme, so a plugin update won't undo it
-- Upstream fixes it for every site
-
 ---
 
 ## 5. Empty link, fixed by AI
