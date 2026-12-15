@@ -13,3 +13,10 @@ Version: 1.0.0
   outline-offset: 2px;
 }
 */
+
+/* The menu toggle looks the same whether it is a div or a button. */
+button.menu-toggle {
+  background: none;
+  color: inherit;
+  font: inherit;
+}
