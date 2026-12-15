@@ -42,15 +42,16 @@ Note:
     </div>
   </div>
   <div class="example-text">
-    <p><strong>858 problems + 4 needs review = 862.</strong></p>
-    <p>Our demo site, Harbor Public Library, as it stands today.</p>
-    <p>Plus <strong>2 more</strong>, found only by a manual audit.</p>
+    <p>Your client forwards this scan. <strong>It's due Friday.</strong></p>
+    <p style="font-size:1.25em"><strong>Where do you start?</strong></p>
+    <p>858 problems + 4 to review = 862. Plus <strong>2</strong> found by hand.</p>
     <p>By the end of the talk: <strong>zero of both</strong>.</p>
   </div>
 </div>
 
 Note:
-- Real scan of the demo site, as it is now
+- Hook: pause after "Where do you start?" Ask the chat for one answer, then move on
+- Real scan of our demo site, Harbor Public Library, as it is now
 - Read it: 858 problems, 4 needs review, 425 pages
 - The 2 by hand: keyboard focus, menu button
 - We fix it live, one item at a time
