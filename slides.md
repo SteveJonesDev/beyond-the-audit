@@ -94,9 +94,6 @@ Every issue comes from one of five **sources**:
 4. **Third-party embeds:** video, maps, booking widgets
 5. **Core and the block editor**
 
-Note:
-- The source decides the fix
-
 ---
 
 ## The framework
