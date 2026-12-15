@@ -59,9 +59,7 @@ Note:
 2. A repeatable framework for taking any audit item to a verified fix
 3. That framework applied to each finding, by hand and with AI
 
-Note:
-- Skip the why: they know
-- One idea: the source decides the fix
+**One idea:** the source decides the fix.
 
 ---
 
