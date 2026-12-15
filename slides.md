@@ -164,12 +164,6 @@ Shelves of books at Harbor Public Library
 2. The divider is **decorative** (`role="none"`), so no warning
 3. Listen with a screen reader: does the alt say what the image is for?
 
-Note:
-- Photo shows its alt, divider shows `role="none"`
-- Decorative is a person's call, never a way to lower the count
-- "image" passes the scan and is still useless
-- The scan checks this page. A person judges the words
-
 ---
 
 ## 2. Contrast
