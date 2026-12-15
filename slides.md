@@ -480,11 +480,11 @@ anything, tell me the source of each and your plan.
 ## Verify: rescan through the MCP
 <!-- .slide: data-step="verify" data-issue="Empty link, with AI" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
-<div class="example-row stacked">
+<div class="example-row">
   <div class="example-image">
     <div class="browser-frame">
       <div class="browser-frame-bar"><span></span><span></span><span></span></div>
-      <img style="max-height:230px;width:auto" src="img/05-zero-results.png" alt="Accessibility Checker after the fixes: 100% passed checks, 0 unique problems, 0 unique contrast problems, 0 unique items needing review, 0 dismissed issues.">
+      <img style="max-height:260px;width:auto" src="img/05-zero-results.png" alt="Accessibility Checker after the fixes: 100% passed checks, 0 unique problems, 0 unique contrast problems, 0 unique items needing review, 0 dismissed issues.">
     </div>
   </div>
   <div class="example-text">
