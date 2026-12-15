@@ -656,7 +656,7 @@ Note:
   </div>
   <div class="example-text">
     <p><strong>Zero issues. Zero dismissed.</strong></p>
-    <p>Rescan through the MCP, a focus check in the browser, then a person with a screen reader.</p>
+    <p>Then a focus check in the browser, and a person with a screen reader.</p>
   </div>
 </div>
 
