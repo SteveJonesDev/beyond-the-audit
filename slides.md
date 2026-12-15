@@ -691,9 +691,11 @@ Note:
 - Checks in the editor for content authors
 - Automated tests in CI
 - Rescan after theme and plugin updates
+- **Ongoing monitoring:** scheduled full-site scans, and a manual audit on a schedule
 
 Note:
 - Done is not when the ticket closes
+- Scans catch new content and regressions. Only a person catches keyboard and screen reader problems
 
 ---
 
