@@ -563,15 +563,17 @@ Note:
 The framework, written down for an agent.
 
 - **Understand, Trace, Fix, Verify:** each step has a goal
-- **Never** edit third-party theme or plugin files
-- **Never** dismiss an issue to lower the count
-- **Never** invent alt text or labels
-- A green scan is **not** an accessible site
+- **Ladder:** setting, filter, replace, report
+- **Plan first.** No commits unless you ask
+- **Never** edit third-party files or dismiss to lower the count
+- **Don't guess meaning:** propose, mark for review
 - Can't trace it? **Don't fix it**
 
 Note:
-- Fix order: setting, filter or hook, replace, report upstream
 - Same rules we used for the first four issues
+- Ladder in full: setting, filter or override, replace, report upstream
+- Propose, don't guess: alt text, labels, link names
+- Always say what it did not check: a green scan is not an accessible site
 
 ---
 
