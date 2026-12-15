@@ -236,7 +236,7 @@ Shelves of books at Harbor Public Library
 
 - Copy **all four** colors: the child palette replaces the parent's
 - Change one: `muted` goes from 2.64:1 to **6.45:1**
-- Child theme, **never** the parent: updates overwrite it
+- Override in the child theme. **Never** edit third-party files: updates overwrite them
 
 ---
 
@@ -335,7 +335,7 @@ Note:
 
 Note:
 - Child header.php replaces the parent's
-- Never edit the parent
+- Never edit third-party files
 - Ladder rung 2: an override from our own code
 
 ---
@@ -365,7 +365,7 @@ Note:
 
 Note:
 - Third-party code
-- Never edit the plugin
+- Never edit third-party files
 - Use its own hooks
 
 ---
