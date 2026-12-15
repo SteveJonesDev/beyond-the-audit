@@ -261,12 +261,6 @@ Shelves of books at Harbor Public Library
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" aria-label="WCAG 2.4.7 Focus Visible, on w3.org, opens in a new window">2.4.7</a> | All pages | No visible keyboard focus | Manual | Theme |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html" aria-label="WCAG 2.1.1 Keyboard, on w3.org, opens in a new window">2.1.1</a> | All pages | Menu button: no keyboard access | Manual | Theme |
 
-Note:
-- This is the manual audit
-- No scanner reports these
-- Resize the window narrow for the Menu button
-- Two people-found items from the audit
-
 ---
 
 ## A green scan. A broken keyboard.
