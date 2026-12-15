@@ -505,8 +505,7 @@ Does it **follow the framework**, or just **patch symptoms**?
 - Does it choose a fix that survives updates?
 - Does it verify, and leave room for a person to?
 
-Note:
-- Useful with or without my Skill
+Our Skill answers these. The MCP gives it the scan data to answer with.
 
 ---
 
