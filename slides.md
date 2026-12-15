@@ -394,11 +394,6 @@ add_filter( 'tidewatch_signup_fields',
 - The plugin stays untouched, so updates are safe
 - Then **report it upstream**
 
-Note:
-- Rescan, then screen reader: "Email address, edit text"
-- Placeholder is not a label
-- Upstream report lets you delete this code later
-
 ---
 
 ## Verify it
