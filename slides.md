@@ -377,8 +377,6 @@ Shelves of books at Harbor Public Library
 <li class="fragment rung chosen"><strong>Report upstream:</strong> always<span class="rung-note">Fixes it for every site using the plugin</span></li>
 </ol>
 
-Never edit third-party theme or plugin files.
-
 Note:
 - Click per rung: check, say the result
 - Rung 1 fixes the field (tested), not the link
