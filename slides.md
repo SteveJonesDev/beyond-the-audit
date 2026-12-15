@@ -424,10 +424,6 @@ add_filter( 'tidewatch_signup_fields',
 
 The Skill is what it **knows**. The MCP is what it can **see**.
 
-Note:
-- Skill: a folder of instructions. MCP: a connection to a tool
-- Neither works alone: method without data guesses, data without method wanders
-
 ---
 
 ## What's in the Skill
