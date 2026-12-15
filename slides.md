@@ -438,12 +438,6 @@ The framework, written down for an agent.
 - **Don't guess meaning:** propose, mark for review
 - Can't trace it? **Don't fix it**
 
-Note:
-- Same rules we used for the first four issues
-- Ladder in full: setting, filter or override, replace, report upstream
-- Propose, don't guess: alt text, labels, link names
-- Always say what it did not check: a green scan is not an accessible site
-
 ---
 
 ## What the MCP gives the agent
