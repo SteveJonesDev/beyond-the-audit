@@ -450,11 +450,6 @@ The framework, written down for an agent.
 | `rescan-post` | Did the fix work? |
 | `dismiss-issue` | The one the Skill forbids using to lower the count |
 
-Note:
-- Full names start with accessibility-checker-
-- This is how the agent reads the scan and rescans
-- Dismiss exists. The Skill says never to use it for the count
-
 ---
 
 ## Watch the agent run
