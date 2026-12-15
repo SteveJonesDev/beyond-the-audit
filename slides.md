@@ -288,11 +288,6 @@ Shelves of books at Harbor Public Library
 - A reset removes the focus ring on **every** element
 - A `<div>` has no keyboard access and no expanded state
 
-Note:
-- Source: the theme
-- Inspect the Menu: it's a div
-- Both fixes go in the child theme
-
 ---
 
 ## Fix it in the child theme
