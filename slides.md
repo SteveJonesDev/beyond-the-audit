@@ -320,11 +320,6 @@ Shelves of books at Harbor Public Library
 2. On Menu: Enter or Space opens it, and a screen reader says "expanded"
 3. Don't trust the scan here: use the keys
 
-Note:
-- Real key presses, not clicks
-- Screen reader: "Menu, button, collapsed"
-- The scan was green before and after
-
 ---
 
 ## 4. Missing label
