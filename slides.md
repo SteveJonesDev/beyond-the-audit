@@ -414,11 +414,6 @@ add_filter( 'tidewatch_signup_fields',
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html" aria-label="WCAG 2.4.4 Link Purpose (In Context), on w3.org, opens in a new window">2.4.4</a> | 2 pages | Link has no text | Scan | Content and plugin |
 
-Note:
-- Same framework, run by an agent
-- Four issues left: two empty links, two ARIA hidden warnings
-- I narrate every tool call out loud
-
 ---
 
 ## Two pieces: a Skill and an MCP
