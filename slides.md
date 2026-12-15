@@ -249,11 +249,6 @@ Shelves of books at Harbor Public Library
 2. The plugin compares it with the previous scan
 3. Then check by hand: a green scan isn't proof
 
-Note:
-- THE moment: pause after the rescan
-- One scan, 425 pages, contrast to zero
-- Next: what a scan can't see
-
 ---
 
 ## 3. No visible focus
