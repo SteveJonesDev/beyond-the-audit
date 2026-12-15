@@ -86,7 +86,9 @@ Note:
 - Two are found by hand: keyboard focus and the menu button
 - Alt text and the label also need a person: judge the words, hear the field
 - Target 2.2 AA: A and AA both count
-- Walk through the table row by row
+- Don't read the rows: each comes back on its divider
+- Say the columns once: WCAG number, where, finding, found by
+- Land the line under the table: what, not why or where to fix
 - Chat: "Most common issue in your last audit?"
 
 ---
