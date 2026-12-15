@@ -121,10 +121,6 @@ Every issue comes from one of five **sources**:
 | --- | --- | --- | --- | --- |
 | <a target="_blank" rel="noopener" href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html" aria-label="WCAG 1.1.1 Non-text Content, on w3.org, opens in a new window">1.1.1</a> | About | Alt text is a file name | Scan | Content |
 
-Note:
-- Content: fixed in the editor, not in code
-- Zoom the browser to 150 to 200%
-
 ---
 
 ## Example: two images, same flag
