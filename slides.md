@@ -50,12 +50,9 @@ Note:
 </div>
 
 Note:
-- Hook: pause after "Where do you start?" Ask the chat for one answer, then move on
-- Real scan of our demo site, Harbor Public Library, as it is now
-- Read it: 858 problems, 4 needs review, 425 pages
+- Pause after "Where do you start?" Take one answer from the chat
+- Describe the screenshot aloud: 858 problems, 4 needs review, 425 pages
 - The 2 by hand: keyboard focus, menu button
-- We fix it live, one item at a time
-- Check the count at the end
 
 ---
 
