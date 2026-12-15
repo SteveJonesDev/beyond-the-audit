@@ -146,13 +146,14 @@ Every issue comes from one of five **sources**:
 <!-- .slide: data-step="fix" data-issue="Alt text" data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
 - **Photo that carries meaning:** describe what it shows
+
+```text
+Shelves of books at Harbor Public Library
+```
+
 - **Decorative divider:** use **Mark as decorative**, not a missing alt
 - Block alt text vs. Media Library alt text
 - Fix the **process**, not just the page: who uploads, and what do they know?
-
-Note:
-- Photo alt: "Shelves of books at Harbor Public Library"
-- Divider: Mark as decorative, then clear the Media Library alt
 
 ---
 
