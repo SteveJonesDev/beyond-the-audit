@@ -557,6 +557,20 @@ Note:
 
 ---
 
+## Two pieces: a Skill and an MCP
+<!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
+
+- **A Skill:** written instructions the agent loads when the task fits. **The method**
+- **An MCP:** a connection that lets the agent ask the scanner questions. **The data**
+
+The Skill is what it **knows**. The MCP is what it can **see**.
+
+Note:
+- Skill: a folder of instructions. MCP: a connection to a tool
+- Neither works alone: method without data guesses, data without method wanders
+
+---
+
 ## What's in the Skill
 <!-- .slide: data-background-image="img/bg-hero.jpg" data-background-size="100% auto" data-background-position="bottom" data-background-opacity="0.5" -->
 
