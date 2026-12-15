@@ -103,6 +103,7 @@
 .browser-frame img {
   display: block;
   max-width: 100%;
+  margin: 0; /* reveal.js adds 20px above and below images: white bars inside the frame */
 }
 
 .example-row {
