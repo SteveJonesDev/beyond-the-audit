@@ -194,7 +194,6 @@ Note:
   <div class="example-text">
     <p><strong>855 instances. 425 pages.</strong></p>
     <p>Open one: the footer text fails the <strong>4.5:1</strong> minimum.</p>
-    <p>Low-contrast text is hard to read for people with low vision.</p>
   </div>
 </div>
 
