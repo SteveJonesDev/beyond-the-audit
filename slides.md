@@ -82,13 +82,8 @@ Note:
 Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
 Note:
-- We'll work through all six, in this order
-- Two are found by hand: keyboard focus and the menu button
-- Alt text and the label also need a person: judge the words, hear the field
-- Target 2.2 AA: A and AA both count
-- Don't read the rows: each comes back on its divider
-- Say the columns once: WCAG number, where, finding, found by
-- Land the line under the table: what, not why or where to fix
+- Say column headers
+- Note: Two manual issues
 - Chat: "Most common issue in your last audit?"
 
 ---
@@ -108,8 +103,6 @@ Every issue comes from one of five **sources**:
 5. **Core and the block editor**
 
 Note:
-- Tease: one theme color, hundreds of failures
-- A map, not a model to memorize
 - The source decides the fix
 
 ---
@@ -192,7 +185,6 @@ Note:
 - Fix the **process**, not just the page: who uploads, and what do they know?
 
 Note:
-- Fix the block (this page), then the Media Library (next insert)
 - Photo alt: "Shelves of books at Harbor Public Library"
 - Divider: Mark as decorative, then clear the Media Library alt
 
@@ -246,8 +238,6 @@ Note:
 </div>
 
 Note:
-- Read the numbers aloud
-- 855 vs 1 or 2 for everything else
 - Open one issue: the footer text
 - The scanner says it fails, not by how much
 - Next: Trace shows the ratio
@@ -267,7 +257,6 @@ Note:
 - Ask the room: what does 425 of 425 pages tell you?
 - Question: where does this contrast problem live?
 - Every page, same text: theme
-- Say the number: 855
 - Source first, then the exact line
 
 ---
@@ -462,7 +451,7 @@ Note:
   </div>
   <div class="example-text">
     <p>The email field has <strong>only a placeholder</strong>.</p>
-    <p>A screen reader says "edit text" and nothing else. <strong>A placeholder is not a label.</strong></p>
+    <p>A screen reader says "edit text". <strong>A placeholder is not a label.</strong></p>
   </div>
 </div>
 
@@ -506,7 +495,7 @@ Note:
 <li class="fragment rung chosen"><strong>Report upstream:</strong> always<span class="rung-note">Fixes it for every site using the plugin</span></li>
 </ol>
 
-Never edit parent theme or plugin files.
+Never edit third-party theme or plugin files.
 
 Note:
 - Click per rung: check, say the result
@@ -574,7 +563,7 @@ Note:
 The framework, written down for an agent.
 
 - **Understand, Trace, Fix, Verify:** each step has a goal
-- **Never** edit parent theme or plugin files
+- **Never** edit third-party theme or plugin files
 - **Never** dismiss an issue to lower the count
 - **Never** invent alt text or labels
 - A green scan is **not** an accessible site
@@ -669,7 +658,7 @@ Note:
   </div>
   <div class="example-text">
     <p><strong>Zero issues. Zero dismissed.</strong></p>
-    <p>Rescan through the MCP, real key presses, then a person with a screen reader.</p>
+    <p>Rescan through the MCP, a focus check in the browser, then a person with a screen reader.</p>
   </div>
 </div>
 

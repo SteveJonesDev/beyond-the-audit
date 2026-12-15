@@ -27,7 +27,7 @@ Check first: are the `accessibility-checker-*` tools available? If they are not,
 
 These hold in every situation. If a task seems to require breaking one, stop and ask.
 
-1. **Never edit parent theme or plugin files.** An update overwrites the change, and you will have forked someone else's code. Fix from a child theme, a small plugin of your own, `theme.json`, or the content itself.
+1. **Never edit third-party theme or plugin files.** An update overwrites the change, and you will have forked someone else's code. Fix from a child theme, a small plugin of your own, `theme.json`, or the content itself.
 2. **Never dismiss or ignore an issue to lower the count.** Dismiss only a confirmed false positive, with a `reason` and `comment`, and say you did it.
 3. **Do not invent meaning.** Alt text, link purpose and form labels depend on what the thing is *for*. Look at the surrounding content. If purpose is still unclear, propose text and mark it for human review instead of writing it as settled.
 4. **A green scan is not an accessible site.** Scanners cannot judge keyboard behavior, focus order, or what a screen reader announces. Say what you did not check.
@@ -64,14 +64,14 @@ Start at the lowest rung that works. Skip a rung only with a reason you can stat
 1. **Setting.** A plugin or theme option, the Customizer, or Global Styles. Cheapest, and survives updates.
 2. **Filter, hook or override from your own code.** In a child theme, a small plugin, or an mu-plugin: a filter the plugin exposes, a template override, a `theme.json` override, extra CSS.
 3. **Replace.** Swap the plugin, block or component for an accessible one. Costs more and changes behavior; weigh it and ask.
-4. **Report upstream.** Do this **in addition** to rungs 1 to 3, every time, so the next site does not hit the same issue. Draft the report: what is wrong, the WCAG criterion, steps to reproduce, and a suggested change.
+4. **Report upstream.** Do this **in addition** to the setting, filter and replace rungs, every time, so the next site does not hit the same issue. Draft the report: what is wrong, the WCAG criterion, steps to reproduce, and a suggested change.
 
-**Do the rung 1 check before you write any code.** It is not optional, and "I know the plugin has a filter" is not a reason to skip it.
+**Do the settings check (rung 1) before you write any code.** It is not optional, and "I know the plugin has a filter" is not a reason to skip it.
 
 1. Look in the settings of whatever prints the markup: the plugin's settings page, theme options, the Site Editor or Customizer.
 2. Look at the scanner's own one-click fixes for this rule. In Accessibility Checker they are under its Fixes settings; for example "Add Labels to Unlabelled Form Fields" and the fixes for empty links and missing alt text.
 3. If one fits, **try it on the local site and look at the result**: the rendered page, then a rescan. These fixes infer what to write, and some work in the browser with JavaScript, so check what they actually produced.
-4. Then say which of three it was: it solved the issue; it solved part (name what remains); or nothing fit. Only then go up to rung 2, for what is left.
+4. Then say which of three it was: it solved the issue; it solved part (name what remains); or nothing fit. Only then go up to the filter, hook or override rung (rung 2), for what is left.
 5. Settings are site configuration, not code. Say you changed one, and put it back if you decide against it.
 
 More on each rung, with examples: `references/ladder.md`.
@@ -105,10 +105,12 @@ Goal: show the fix worked **and** broke nothing.
 
 ## Final report
 
+Name each fix by what it is, for example "Newsletter RSS link, filter". In your plan and your report, use list numbers only for position, never as a label, and put scanner issue IDs in brackets after the name.
+
 End with this, in this order:
 
 - **Before and after:** total issues and the count for each rule you worked.
-- **Changes:** each fix, its source, the rung of the ladder, and the file or setting changed.
+- **Changes:** each fix, its source, the rung of the ladder by name (setting, filter or override, replace, report upstream), and the file or setting changed.
 - **Settings changed:** every site setting you changed, with its name and value, and whether you left it on or reverted it. Settings live in the database, not in code, so nothing else records them and they cannot be re-applied from the repository.
 - **Not checked:** screen reader, anything judged rather than measured.
 - **Still open:** issues you left, and why.
