@@ -77,10 +77,6 @@ Note:
 
 Every row says **what** is wrong. None says **why**, or **where to fix it**.
 
-Note:
-- Say column headers
-- Note: Two manual issues
-- Chat: "Most common issue in your last audit?"
 
 ---
 
